@@ -3043,5 +3043,63 @@ const ORACOES = [
         "pr": "et kum grátsiis kuas ab‿éo pétimus, korónam víte etérne nóbis lardjíri dinhétur. Ámen."
       }
     ]
+  },
+  {
+    "id": "magnificat",
+    "titulo": "Magnificat",
+    "tituloLatim": "Canticum Beatae Mariae Virginis",
+    "nota": "Lc 1,46-55",
+    "versos": [
+      {
+        "pt": "A minh'alma engrandece o Senhor\ne se alegrou o meu espírito em Deus, meu Salvador;",
+        "la": "Magnificat\nanima mea Dominum,\net exsultavit spiritus meus\nin Deo salvatore meo,",
+        "pr": "Manhífikat\nánima méa Dóminum,\net‿eksultávit spíritus méus\nin Déo salvatóre méo,"
+      },
+      {
+        "pt": "pois ele viu a pequenez de sua serva,\ndesde agora as gerações hão de chamar-me de bendita.",
+        "la": "quia respexit humilitatem ancillae suae.\nEcce enim ex hoc beatam me dicent omnes generationes,",
+        "pr": "kuía respéksit umilitátem antchílle súe.\nÉttche‿énim eks‿ok beátam me dítchent ómnes djeneratsiónes,"
+      },
+      {
+        "pt": "O Poderoso fez em mim maravilhas\ne Santo é o seu nome!",
+        "la": "quia fecit mihi magna, qui potens est,\net sanctum nomen eius,",
+        "pr": "kuía fétchit míki mánha, kui pótens est,\net sánktum nómen éius,"
+      },
+      {
+        "pt": "Seu amor, de geração em geração,\nchega a todos que o respeitam;",
+        "la": "et misericordia eius in progenies et progenies\ntimentibus eum.",
+        "pr": "et mizerikórdia‿éius in prodjénies et prodjénies\ntiméntibus éum."
+      },
+      {
+        "pt": "Demonstrou o poder de seu braço,\ndispersou os orgulhosos.",
+        "la": "Fecit potentiam in brachio suo,\ndispersit superbos mente cordis sui;",
+        "pr": "Fétchit poténtsiam in brákio súo,\ndispérsit supérbos ménte kórdis súi;"
+      },
+      {
+        "pt": "Derrubou os poderosos de seus tronos\ne os humildes exaltou.",
+        "la": "deposuit potentes de sede\net exaltavit humiles;",
+        "pr": "depózuit poténtes de séde\net‿eksaltávit úmiles;"
+      },
+      {
+        "pt": "De bens saciou os famintos,\ne despediu, sem nada, os ricos.",
+        "la": "esurientes implevit bonis\net divites dimisit inanes.",
+        "pr": "ezuriéntes implévit bónis\net dívites dimízit inánes."
+      },
+      {
+        "pt": "Acolheu Israel, seu servidor,\nfiel ao seu amor,",
+        "la": "Suscepit Israel puerum suum,\nrecordatus misericordiae,",
+        "pr": "Suchépit Ízrael púerum súum,\nrekordátus mizerikórdie,"
+      },
+      {
+        "pt": "como havia prometido aos nossos pais,\nem favor de Abraão e de seus filhos para sempre.",
+        "la": "sicut locutus est ad patres nostros,\nAbraham et semini eius in saecula.",
+        "pr": "sícut lokútus‿est ad pátres nóstros,\nÁbraam et sémini‿éius in sékula."
+      },
+      {
+        "pt": "Glória ao Pai e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre. Amém.",
+        "la": "Gloria Patri et Filio\net Spiritui Sancto.\nSicut erat in principio, et nunc et semper,\net in saecula saeculorum. Amen.",
+        "pr": "Glória Pátri‿et Fílio\net Spirítui Sánkto.\nSícut‿érat‿in printchípio, et nunk‿et sémper,\net‿in sékula sekulórum. Ámen."
+      }
+    ]
   }
 ];
