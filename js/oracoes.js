@@ -1257,8 +1257,8 @@ const ORACOES = [
       },
       {
         "pt": "não desprezeis as nossas súplicas em nossas necessidades;",
-        "la": "nostras deprecationes ne despicias in necessitatibus;",
-        "pr": "nóstras deprekatsiónes ne despítchias‿in netchessitátibus;"
+        "la": "nostras deprecationes ne despicias in necessitatibus nostris;",
+        "pr": "nóstras deprekatsiónes ne despítchias‿in netchessitátibus nóstris;"
       },
       {
         "pt": "mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita. Amém.",
@@ -3804,6 +3804,35 @@ const ORACOES = [
         "pt": "Em nome do Pai, do Filho e do Espírito Santo. Amém.",
         "la": "In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
         "pr": "In nómine Pátris, et Fílii, et Spíritus Sánkti. Ámen."
+      }
+    ]
+  },
+  {
+    "id": "sub-tuum",
+    "titulo": "Sub tuum praesidium",
+    "tituloLatim": "À vossa proteção",
+    "curta": true,
+    "versos": [
+      {
+        "pt": "À vossa proteção recorremos, Santa Mãe de Deus;",
+        "la": "Sub tuum praesidium confugimus, sancta Dei Genetrix;",
+        "pr": "Sub túum prezídium konfúdjimus, sánkta Déi Djenétriks;"
+      },
+      {
+        "pt": "não desprezeis as nossas súplicas em nossas necessidades;",
+        "la": "nostras deprecationes ne despicias in necessitatibus nostris;",
+        "pr": "nóstras deprekatsiónes ne despítchias‿in netchessitátibus nóstris;"
+      },
+      {
+        "pt": "mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita.",
+        "la": "sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta.",
+        "pr": "sed‿a perículis kúnktis líbera nos sémper, Vírdjo glorióza‿et benedíkta."
+      },
+      {
+        "pt": "Amém.",
+        "la": "Amen.",
+        "pr": "Ámen.",
+        "vr": "R"
       }
     ]
   }
