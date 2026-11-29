@@ -18,6 +18,11 @@ const INTENCOES = {
     la: "Oremus pro familiis quae patris vel matris absentiam patiuntur, ut in Ecclesia auxilium et comitatum, et in fide adiumentum et robur in arduis temporibus inveniant.",
     pr: "Orémus pro famíliis kue pátris vel mátris abséntsiam patsiúntur, ut‿in Eklézia‿auksílium et komitátum, et‿in fíde‿adiuméntum et róbur in‿árduis témporibus invéniant."
   },
+  "2027-10": {
+    pt: "Pelas comunidades cristãs. Rezemos para que cada paróquia, comunidade ou grupo cristão seja um centro de irradiação missionária que forme novos discípulos ao serviço do Evangelho.",
+    la: "Pro communitatibus christianis. Oremus ut quaeque paroecia, communitas vel coetus christianus sit centrum unde missio irradiet, novos discipulos ad Evangelii servitium formans.",
+    pr: "Pro kommunitátibus kristiánis. Orémus ut kuékue parétchia, kommúnitas vel tchétus kristiánus sit tchéntrum únde míssio irrádiet, nóvos dichípulos ad Evandjélii servítsium fórmans."
+  },
   "2027-11": {
     pt: "Pela integração dos migrantes. Rezemos para que os migrantes e deslocados, acompanhados e consolados pela Sagrada Família no seu caminho de desenraizamento, encontrem comunidades que os acolham com dignidade, solidariedade e verdadeira integração.",
     la: "Pro migrantium integratione. Oremus ut migrantes et profugi, a Sacra Familia in via eradicationis suae comitati et consolati, communitates inveniant quae eos cum dignitate, solidarietate et vera integratione suscipiant.",
@@ -29,11 +34,3 @@ const INTENCOES = {
     pr: "Pro kristiána famílie vokatsióne. Orémus ut famílie kristiáne vívi Evandjélii téstes in sotchietáte sint, mádjis madjískue dichéntes ésse dómus úbi fídes, spes et káritas kolántur."
   }
 };
-
-/* Intenção do ano que vem ainda sem mês definido:
-  "2027-??": {
-    pt: "Rezemos para que cada paróquia, comunidade ou grupo cristão seja um centro de irradiação missionária que forme novos discípulos ao serviço do Evangelho.",
-    la: "Oremus ut quaeque paroecia, communitas vel coetus christianus sit centrum unde missio irradiet, novos discipulos ad Evangelii servitium formans.",
-    pr: "Orémus ut kuékue parétchia, kommúnitas vel tchétus kristiánus sit tchéntrum únde míssio irrádiet, nóvos dichípulos ad Evandjélii servítsium fórmans."
-  },
-*/
