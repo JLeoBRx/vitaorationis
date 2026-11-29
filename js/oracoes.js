@@ -13,6 +13,8 @@
  *   - { rubrica: "…" } é uma indicação, não rezada em três línguas
  *   - { secao: "…", secaoLatim: "…" } é um subtítulo dentro da oração
  *   - { intencao: true } mostra a intenção do mês atual (ver js/intencoes.js)
+ *   - { incluir: "id" } repete aqui outra oração inteira (vezes: "10 vezes" opcional)
+ *   - { misterio: "título", ordem: "1º Mistério Gozoso" } é uma dezena do Rosário
  *   - nota: frase opcional sob o título (origem da oração)
  *   - o sinal ‿ junta palavras que se dizem numa emissão só: "kui‿és"
  *
@@ -2737,6 +2739,154 @@ const ORACOES = [
       },
       {
         "rubrica": "Pai Nosso… Ave Maria… Glória ao Pai…"
+      }
+    ]
+  },
+  {
+    "id": "rosario",
+    "titulo": "Rosário",
+    "tituloLatim": "Rosarium Beatae Mariae Virginis",
+    "nota": "Rosário completo: os vinte mistérios.",
+    "dezena": [
+      {
+        "incluir": "pai-nosso"
+      },
+      {
+        "incluir": "ave-maria",
+        "vezes": "10 vezes"
+      },
+      {
+        "incluir": "gloria"
+      },
+      {
+        "pt": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno; levai as almas todas para o céu e socorrei principalmente as que mais precisarem da vossa misericórdia.",
+        "la": "O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, perduc in caelum omnes animas, praesertim illas quae misericordiae tuae maxime indigent.",
+        "pr": "O mi Iézu, dimítte nóbis débita nóstra, líbera nos ab‿ínhe inférni, perdúk in tchélum ómnes ánimas, prezértim íllas kue mizerikórdie túe máksime indídjent."
+      }
+    ],
+    "versos": [
+      {
+        "secao": "Início",
+        "secaoLatim": "Initium"
+      },
+      {
+        "incluir": "sinal-da-cruz"
+      },
+      {
+        "incluir": "credo"
+      },
+      {
+        "incluir": "pai-nosso"
+      },
+      {
+        "incluir": "ave-maria",
+        "vezes": "3 vezes — pela fé, pela esperança e pela caridade"
+      },
+      {
+        "incluir": "gloria"
+      },
+      {
+        "secao": "Mistérios Gozosos",
+        "secaoLatim": "Mysteria Gaudiosa"
+      },
+      {
+        "misterio": "A Anunciação do Anjo Gabriel a Nossa Senhora",
+        "ordem": "1º Mistério Gozoso"
+      },
+      {
+        "misterio": "A Visitação de Nossa Senhora a sua prima Santa Isabel",
+        "ordem": "2º Mistério Gozoso"
+      },
+      {
+        "misterio": "O Nascimento de Jesus em Belém",
+        "ordem": "3º Mistério Gozoso"
+      },
+      {
+        "misterio": "A Apresentação do Menino Jesus no Templo",
+        "ordem": "4º Mistério Gozoso"
+      },
+      {
+        "misterio": "A Perda e o Encontro do Menino Jesus no Templo",
+        "ordem": "5º Mistério Gozoso"
+      },
+      {
+        "secao": "Mistérios Luminosos",
+        "secaoLatim": "Mysteria Luminosa"
+      },
+      {
+        "misterio": "O Batismo de Jesus no Rio Jordão",
+        "ordem": "1º Mistério Luminoso"
+      },
+      {
+        "misterio": "A Autorrevelação de Jesus nas Bodas de Caná",
+        "ordem": "2º Mistério Luminoso"
+      },
+      {
+        "misterio": "O Anúncio do Reino de Deus e o convite à conversão",
+        "ordem": "3º Mistério Luminoso"
+      },
+      {
+        "misterio": "A Transfiguração de Jesus",
+        "ordem": "4º Mistério Luminoso"
+      },
+      {
+        "misterio": "A Instituição da Eucaristia",
+        "ordem": "5º Mistério Luminoso"
+      },
+      {
+        "secao": "Mistérios Dolorosos",
+        "secaoLatim": "Mysteria Dolorosa"
+      },
+      {
+        "misterio": "A Agonia de Jesus no Horto das Oliveiras",
+        "ordem": "1º Mistério Doloroso"
+      },
+      {
+        "misterio": "A Flagelação de Jesus",
+        "ordem": "2º Mistério Doloroso"
+      },
+      {
+        "misterio": "A Coroação de Espinhos",
+        "ordem": "3º Mistério Doloroso"
+      },
+      {
+        "misterio": "Jesus carregando a Cruz a caminho do Calvário",
+        "ordem": "4º Mistério Doloroso"
+      },
+      {
+        "misterio": "A Crucifixão e Morte de Jesus",
+        "ordem": "5º Mistério Doloroso"
+      },
+      {
+        "secao": "Mistérios Gloriosos",
+        "secaoLatim": "Mysteria Gloriosa"
+      },
+      {
+        "misterio": "A Ressurreição de Jesus",
+        "ordem": "1º Mistério Glorioso"
+      },
+      {
+        "misterio": "A Ascensão de Jesus ao Céu",
+        "ordem": "2º Mistério Glorioso"
+      },
+      {
+        "misterio": "A Descida do Espírito Santo sobre Nossa Senhora e os Apóstolos",
+        "ordem": "3º Mistério Glorioso"
+      },
+      {
+        "misterio": "A Assunção de Nossa Senhora ao Céu",
+        "ordem": "4º Mistério Glorioso"
+      },
+      {
+        "misterio": "A Coroação de Nossa Senhora como Rainha do Céu e da Terra",
+        "ordem": "5º Mistério Glorioso"
+      },
+      {
+        "secao": "Encerramento",
+        "secaoLatim": "Conclusio"
+      },
+      {
+        "incluir": "salve-rainha"
       }
     ]
   }

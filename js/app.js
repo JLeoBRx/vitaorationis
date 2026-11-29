@@ -33,11 +33,31 @@
     return titulo + verso(i);
   }
 
+  // outra oração repetida por inteiro (ex.: o Pai Nosso dentro do Rosário)
+  function incluida(v) {
+    const x = ORACOES.find(p => p.id === v.incluir);
+    if (!x) return "";
+    return `<p class="rotulo">${esc(x.titulo)}</p>` +
+      x.versos.map((w, j) => verso(w, j, x)).join("") +
+      (v.vezes ? `<p class="rubrica vezes">(${esc(v.vezes)})</p>` : "");
+  }
+
+  // uma dezena do Rosário: título do mistério + Pai Nosso, 10 Ave Marias, Glória, Ó meu Jesus
+  function dezena(v, o) {
+    return `<div class="dezena">
+      <h4>${esc(v.ordem)}</h4>
+      <p class="misterio">${esc(v.misterio)}</p>
+      ${o.dezena.map((w, j) => verso(w, j, o)).join("")}
+    </div>`;
+  }
+
   const SINAL = { V: "℣", R: "℟" };
 
   function verso(v, i, o) {
     if (v.secao) return `<h3 class="secao" id="${o.id}-s${i}">${esc(v.secao)}<span lang="la">${esc(v.secaoLatim || "")}</span></h3>`;
     if (v.intencao) return intencaoDoMes();
+    if (v.incluir) return incluida(v);
+    if (v.misterio) return dezena(v, o);
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `
