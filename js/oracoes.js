@@ -3856,5 +3856,19 @@ const ORACOES = [
         "vr": "R"
       }
     ]
+  },
+  {
+    "id": "totus-tuus",
+    "titulo": "Totus Tuus",
+    "tituloLatim": "Iaculatoria",
+    "curta": true,
+    "nota": "Jaculatória de São Luís Maria Grignion de Montfort, lema de São João Paulo II.",
+    "versos": [
+      {
+        "pt": "Sou todo vosso, e tudo o que é meu é vosso.",
+        "la": "Tuus totus ego sum, et omnia mea tua sunt.",
+        "pr": "Túus tótus‿égo sum, et‿ómnia méa túa sunt."
+      }
+    ]
   }
 ];
