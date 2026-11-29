@@ -1,6 +1,6 @@
 // Ao mudar qualquer arquivo do site, aumente a versão abaixo
 // para que o aplicativo instalado baixe a atualização.
-const VERSAO = "vita-orationis-v10";
+const VERSAO = "vita-orationis-v11";
 
 const ARQUIVOS = [
   "./",

@@ -203,6 +203,13 @@ main {
 .como-ler td { padding: .45rem .4rem; border-bottom: 1px solid var(--linha); vertical-align: top; }
 .como-ler td:first-child { color: var(--latim); font-style: italic; }
 
+/* caixas de teste e atenção */
+.como-ler .teste, .como-ler .atencao {
+  padding: .7rem .9rem; border-radius: 8px; margin: .8rem 0;
+}
+.como-ler .teste { background: rgba(232, 193, 90, .08); border-left: 3px solid var(--latim); }
+.como-ler .atencao { background: rgba(224, 87, 74, .08); border-left: 3px solid var(--pronuncia); }
+
 /* ---------- rodapé ---------- */
 .rodape {
   display: flex;
