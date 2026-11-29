@@ -58,6 +58,8 @@
     if (v.intencao) return intencaoDoMes();
     if (v.incluir) return incluida(v);
     if (v.misterio) return dezena(v, o);
+    if (v.rotulo) return `<p class="rotulo">${esc(v.rotulo)}</p>`;
+    if (v.rubrica && v.vezes === true) return `<p class="rubrica vezes">${esc(v.rubrica)}</p>`;
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `

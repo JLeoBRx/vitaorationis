@@ -15,6 +15,8 @@
  *   - { intencao: true } mostra a intenção do mês atual (ver js/intencoes.js)
  *   - { incluir: "id" } repete aqui outra oração inteira (vezes: "10 vezes" opcional)
  *   - { misterio: "título", ordem: "1º Mistério Gozoso" } é uma dezena do Rosário
+ *   - { rotulo: "…" } pequeno título (ex.: "Nas contas grandes")
+ *   - { rubrica: "(10 vezes)", vezes: true } indicação de repetição
  *   - nota: frase opcional sob o título (origem da oração)
  *   - o sinal ‿ junta palavras que se dizem numa emissão só: "kui‿és"
  *
@@ -2887,6 +2889,158 @@ const ORACOES = [
       },
       {
         "incluir": "salve-rainha"
+      }
+    ]
+  },
+  {
+    "id": "terco-misericordia",
+    "titulo": "Terço da Misericórdia",
+    "tituloLatim": "Coronula Divinae Misericordiae",
+    "nota": "Ensinado por Jesus a Santa Faustina (Diário, 476).",
+    "versos": [
+      {
+        "secao": "Início",
+        "secaoLatim": "Initium"
+      },
+      {
+        "incluir": "sinal-da-cruz"
+      },
+      {
+        "incluir": "pai-nosso"
+      },
+      {
+        "incluir": "ave-maria"
+      },
+      {
+        "incluir": "credo"
+      },
+      {
+        "secao": "Dezenas",
+        "secaoLatim": "Decades"
+      },
+      {
+        "rubrica": "Reza-se 5 vezes, uma em cada dezena."
+      },
+      {
+        "rotulo": "Nas contas grandes"
+      },
+      {
+        "pt": "Eterno Pai, eu Vos ofereço o Corpo e Sangue, Alma e Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
+        "la": "Pater aeterne, offero tibi Corpus et Sanguinem, Animam et Divinitatem dilectissimi Filii tui, Domini nostri Iesu Christi, in propitiationem pro peccatis nostris et totius mundi.",
+        "pr": "Páter etérne, óffero tíbi Kórpus et Sángüinem, Ánimam et Divinitátem dilektíssimi Fílii túi, Dómini nóstri Iézu Krísti, in propitsiatsiónem pro pekkátis nóstris et totsíus múndi."
+      },
+      {
+        "rotulo": "Nas contas pequenas"
+      },
+      {
+        "pt": "Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
+        "la": "Pro dolorosa eius passione, miserere nobis et totius mundi.",
+        "pr": "Pro doloróza éius passióne, mizerére nóbis et totsíus múndi."
+      },
+      {
+        "rubrica": "(10 vezes)",
+        "vezes": true
+      },
+      {
+        "secao": "Encerramento",
+        "secaoLatim": "Conclusio"
+      },
+      {
+        "pt": "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
+        "la": "Sanctus Deus, Sanctus Fortis, Sanctus Immortalis, miserere nobis et totius mundi.",
+        "pr": "Sánktus Déus, Sánktus Fórtis, Sánktus Immortális, mizerére nóbis et totsíus múndi."
+      },
+      {
+        "rubrica": "(3 vezes)",
+        "vezes": true
+      }
+    ]
+  },
+  {
+    "id": "coroa-lagrimas",
+    "titulo": "Coroa das Lágrimas",
+    "tituloLatim": "Corona Lacrimarum B. M. V.",
+    "nota": "Nossa Senhora das Lágrimas — ensinada por Jesus à Irmã Amália de Jesus Flagelado (Campinas, 1929). O latim é tradução do português.",
+    "versos": [
+      {
+        "secao": "Início",
+        "secaoLatim": "Initium"
+      },
+      {
+        "pt": "Ó Jesus crucificado! Prostrados aos vossos pés, nós vos oferecemos as lágrimas daquela que, com amor tão compassivo, vos acompanhou no caminho doloroso do Calvário.",
+        "la": "O Iesu crucifixe! Ad pedes tuos provoluti, offerimus tibi lacrimas illius quae, tam compatienti amore, te in via dolorosa Calvariae comitata est.",
+        "pr": "O Iézu krutchifíkse! Ad pédes túos provolúti, offérimus tíbi lákrimas íllius kue, tam kompatsiénti amóre, te‿in vía doloróza Kalvárie komitáta‿est."
+      },
+      {
+        "pt": "Fazei, ó bom Mestre, que nós saibamos aproveitar as lições que elas nos dão,",
+        "la": "Fac, o bone Magister, ut lectiones quas ipsae nobis praebent in fructum convertere sciamus,",
+        "pr": "Fak, o bóne Madjíster, ut lektsiónes kuas ípse nóbis prébent in frúktum konvértere chiámus,"
+      },
+      {
+        "pt": "para que, na terra, realizando a vossa santíssima vontade, possamos um dia, no céu, vos louvar por toda a eternidade. Amém.",
+        "la": "ut, in terra sanctissimam voluntatem tuam implentes, te in caelo per omnem aeternitatem laudare aliquando possimus. Amen.",
+        "pr": "ut, in térra sanktíssimam voluntátem túam impléntes, te‿in tchélo per ómnem eternitátem laudáre‿alikuándo possímus. Ámen."
+      },
+      {
+        "secao": "Sete grupos",
+        "secaoLatim": "Septem series"
+      },
+      {
+        "rubrica": "Reza-se 7 vezes, uma em cada grupo de contas."
+      },
+      {
+        "rotulo": "Nas contas grandes"
+      },
+      {
+        "pt": "Ó Jesus, olhai para as lágrimas daquela que mais vos amou na terra, e mais vos ama no céu.",
+        "la": "O Iesu, respice lacrimas illius quae te maxime in terra dilexit, et maxime in caelo diligit.",
+        "pr": "O Iézu, réspitche lákrimas íllius kue te máksime‿in térra díleksit, et máksime‿in tchélo dílidjit."
+      },
+      {
+        "rotulo": "Nas contas pequenas"
+      },
+      {
+        "pt": "Ó Jesus, atendei às nossas súplicas, pelas lágrimas de vossa Mãe Santíssima.",
+        "la": "O Iesu, exaudi preces nostras per lacrimas sanctissimae Matris tuae.",
+        "pr": "O Iézu, eksáudi prétches nóstras per lákrimas sanktíssime Mátris túe."
+      },
+      {
+        "rubrica": "(7 vezes)",
+        "vezes": true
+      },
+      {
+        "secao": "Encerramento",
+        "secaoLatim": "Conclusio"
+      },
+      {
+        "rotulo": "Nas três contas finais"
+      },
+      {
+        "pt": "Ó Jesus, olhai para as lágrimas daquela que mais vos amou na terra, e mais vos ama no céu.",
+        "la": "O Iesu, respice lacrimas illius quae te maxime in terra dilexit, et maxime in caelo diligit.",
+        "pr": "O Iézu, réspitche lákrimas íllius kue te máksime‿in térra díleksit, et máksime‿in tchélo dílidjit."
+      },
+      {
+        "rubrica": "(3 vezes)",
+        "vezes": true
+      },
+      {
+        "rubrica": "Oração final"
+      },
+      {
+        "pt": "Ó Maria, Mãe do amor, das dores e da misericórdia, nós vos suplicamos: uni as vossas súplicas às nossas,",
+        "la": "O Maria, Mater amoris, dolorum et misericordiae, te supplices rogamus: preces tuas nostris adiunge,",
+        "pr": "O María, Máter amóris, dolórum et mizerikórdie, te súpplitches rogámus: prétches túas nóstris adiúndje,"
+      },
+      {
+        "pt": "a fim de que Jesus, vosso divino Filho, a quem nos dirigimos em nome de vossas lágrimas maternas, atenda as nossas preces",
+        "la": "ut Iesus, divinus Filius tuus, ad quem in nomine maternarum lacrimarum tuarum confugimus, preces nostras exaudiat,",
+        "pr": "ut Iézus, divínus Fílius túus, ad kuem‿in nómine maternárum lakrimárum tuárum konfúdjimus, prétches nóstras eksáudiat,"
+      },
+      {
+        "pt": "e se digne conceder-nos, com as graças que lhe pedimos, a coroa da vida eterna. Amém.",
+        "la": "et cum gratiis quas ab eo petimus, coronam vitae aeternae nobis largiri dignetur. Amen.",
+        "pr": "et kum grátsiis kuas ab‿éo pétimus, korónam víte etérne nóbis lardjíri dinhétur. Ámen."
       }
     ]
   }
