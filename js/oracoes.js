@@ -19,6 +19,7 @@
  *   - { rubrica: "(10 vezes)", vezes: true } indicação de repetição
  *   - { texto: "…" } parágrafo explicativo só em português
  *   - meditacao (dentro de uma dezena) é lida só em português
+ *   - referencia / evangelho / oracaoMeditacao (dentro de uma dezena): meditação recolhida, só em português
  *   - nota: frase opcional sob o título (origem da oração)
  *   - o sinal ‿ junta palavras que se dizem numa emissão só: "kui‿és"
  *
@@ -3643,6 +3644,166 @@ const ORACOES = [
         "pt": "Louvai e bendizei ao meu Senhor,\ne agradecei e servi-o com toda humildade.",
         "la": "Laudate et benedicite Domino meo et gratias agite\net servite ei cum magna humilitate.",
         "pr": "Laudáte‿et benedítchite Dómino méo‿et grátsias ádjite\net servíte‿éi kum mánha umilitáte."
+      }
+    ]
+  },
+  {
+    "id": "terco-sete-dores",
+    "titulo": "Terço das Sete Dores",
+    "tituloLatim": "Corona Septem Dolorum B. M. V.",
+    "nota": "Terço das Sete Dores de Nossa Senhora (Kibeho). As meditações ficam só em português; o latim das orações é tradução.",
+    "dezena": [
+      {
+        "incluir": "pai-nosso"
+      },
+      {
+        "incluir": "ave-maria",
+        "vezes": "7 vezes"
+      },
+      {
+        "pt": "Mãe Misericordiosa, lembrai-nos sempre as Dores do vosso Filho Jesus.",
+        "la": "Mater misericors, semper nobis in memoriam revoca dolores Filii tui Iesu.",
+        "pr": "Máter mizérikors, sémper nóbis in memóriam révoka dolóres Fílii túi Iézu."
+      }
+    ],
+    "versos": [
+      {
+        "secao": "Início",
+        "secaoLatim": "Initium"
+      },
+      {
+        "pt": "Em nome do Pai, do Filho e do Espírito Santo. Amém.",
+        "la": "In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
+        "pr": "In nómine Pátris, et Fílii, et Spíritus Sánkti. Ámen."
+      },
+      {
+        "rotulo": "Oferecimento"
+      },
+      {
+        "pt": "Meu Deus, eu Vos ofereço este Terço para Vossa glória, para honrar a Vossa Santa Mãe, a Virgem Santíssima, para partilhar e meditar o seu sofrimento.",
+        "la": "Deus meus, offero tibi hanc coronam ad gloriam tuam, ad honorandam sanctam Matrem tuam, beatissimam Virginem, ut eius dolores participem et mediter.",
+        "pr": "Déus méus, óffero tíbi ank korónam ad glóriam túam, ad onorándam sánktam Mátrem túam, beatíssimam Vírdjinem, ut éius dolóres partítchipem et méditer."
+      },
+      {
+        "pt": "Humildemente Vos peço que me concedais o verdadeiro arrependimento de todos os meus pecados.",
+        "la": "Humiliter te rogo ut mihi veram omnium peccatorum meorum paenitentiam concedas.",
+        "pr": "Umíliter te rógo ut míki véram ómnium pekkatórum meórum peniténtsiam kontchédas."
+      },
+      {
+        "pt": "Dai-me sabedoria e humildade, para que possa receber todas as indulgências contidas nesta oração.",
+        "la": "Da mihi sapientiam et humilitatem, ut omnes indulgentias huic orationi adnexas consequi valeam.",
+        "pr": "Da míki sapiéntsiam et umilitátem, ut‿ómnes indulgéntsias úik oratsióni adnéksas kónsekui valéam."
+      },
+      {
+        "rotulo": "Ato de contrição"
+      },
+      {
+        "pt": "Ó meu Deus, estou muito arrependido de Vos ter ofendido e detesto todos os meus pecados,",
+        "la": "Deus meus, vehementer me paenitet te offendisse, et omnia peccata mea detestor,",
+        "pr": "Déus méus, veeménter me pénitet te offendísse, et‿ómnia pekkáta méa detéstor,"
+      },
+      {
+        "pt": "porque temo a perda do Céu e as dores do Inferno, mas sobretudo porque ofendem a Vós, meu Deus, que sois todo bom e merecedor de todo o meu amor.",
+        "la": "quia caeli amissionem et inferni poenas timeo, sed praesertim quia te offendunt, Deus meus, qui es omnino bonus et omni amore meo dignus.",
+        "pr": "kuía tchéli amissiónem et‿inférni pénas tímeo, sed prezértim kuía te offéndunt, Déus méus, kui es‿ómnino bónus et‿ómni amóre méo dínhus."
+      },
+      {
+        "pt": "Resolvo firmemente, com a ajuda da Vossa graça, confessar os meus pecados, fazer penitência e emendar a minha vida. Amém.",
+        "la": "Firmiter propono, adiuvante gratia tua, peccata mea confiteri, paenitentiam agere et vitam meam emendare. Amen.",
+        "pr": "Fírmiter propóno, adiuvánte grátsia túa, pekkáta méa konfitéri, peniténtsiam ádjere‿et vítam méam emendáre. Ámen."
+      },
+      {
+        "incluir": "ave-maria",
+        "vezes": "3 vezes"
+      },
+      {
+        "pt": "Mãe Misericordiosa, lembrai-nos sempre as Dores do vosso Filho Jesus.",
+        "la": "Mater misericors, semper nobis in memoriam revoca dolores Filii tui Iesu.",
+        "pr": "Máter mizérikors, sémper nóbis in memóriam révoka dolóres Fílii túi Iézu."
+      },
+      {
+        "secao": "As Sete Espadas de Dor",
+        "secaoLatim": "Septem Dolores"
+      },
+      {
+        "rubrica": "Em cada espada: Pai Nosso, 7 Ave-Marias e a jaculatória."
+      },
+      {
+        "misterio": "A Profecia de Simeão",
+        "ordem": "Primeira Espada de Dor",
+        "referencia": "Lucas 2,34-35",
+        "evangelho": "Simeão abençoou-os e disse a Maria, sua mãe: “Este menino está aqui para queda e ressurgimento de muitos em Israel e para ser sinal de contradição; uma espada de dor trespassará a tua alma. Assim hão de revelar-se os pensamentos de muitos corações”.",
+        "oracaoMeditacao": "Amada Mãe Maria, cujo Coração sofreu muito por nossa causa, ensinai-nos a sofrer convosco e com amor, e a aceitar todos os sofrimentos que Deus julgar necessário enviar-nos. Soframos, e que o nosso sofrimento seja conhecido apenas por Deus, como o vosso e o de Jesus. Não nos deixeis mostrar o nosso sofrimento ao mundo, para que ele tenha mais importância e sirva para expiar os pecados do mundo. Tu, Mãe, que sofreste com o Salvador do mundo, oferecemos-te o nosso sofrimento e o sofrimento do mundo, porque somos teus filhos. Juntai essas dores às vossas e às do Senhor Jesus Cristo e oferecei-as a Deus Pai. Tu és uma Mãe maior do que tudo."
+      },
+      {
+        "misterio": "A fuga para o Egito",
+        "ordem": "Segunda Espada de Dor",
+        "referencia": "Mateus 2,13-14",
+        "evangelho": "Depois de partirem, o anjo do Senhor apareceu em sonhos a José e disse: “Levanta-te, toma o menino e sua mãe, foge para o Egito e fica lá até que eu te avise, pois Herodes procurará o menino para o matar”. José levantou-se durante a noite, tomou o menino e sua mãe e partiu para o Egito.",
+        "oracaoMeditacao": "Mãe querida, que tanto sofrestes, dai-nos o vosso coração corajoso. Por favor, rezai para que tenhamos força para sermos corajosos como vós e aceitarmos com amor o sofrimento que Deus nos envia. Ajudai-nos a aceitar também todo o sofrimento que infligimos a nós próprios e o sofrimento que nos é infligido pelos outros. Mãe do Céu, vós, em união com Jesus, purificais o nosso sofrimento para que possamos dar glória a Deus e salvar as nossas almas."
+      },
+      {
+        "misterio": "A perda de Jesus no Templo",
+        "ordem": "Terceira Espada de Dor",
+        "referencia": "Lucas 2,43-45",
+        "evangelho": "Terminados os dias da festa, regressaram para casa e o menino ficou em Jerusalém, sem que os seus pais soubessem. Pensando que ele se encontrava na caravana, fizeram um dia de viagem e começaram a procurá-lo entre os parentes e conhecidos. Não o tendo encontrado, voltaram a Jerusalém, à sua procura.",
+        "oracaoMeditacao": "Mãe amada, ensinai-nos a aceitar todos os nossos sofrimentos por causa dos nossos pecados e a expiar os pecados do mundo inteiro."
+      },
+      {
+        "misterio": "Maria encontra Jesus a caminho do Calvário",
+        "ordem": "Quarta Espada de Dor",
+        "referencia": "Lucas 23,27-29",
+        "evangelho": "Seguiam Jesus uma grande multidão de povo e umas mulheres que batiam no peito e se lamentavam por Ele. Jesus voltou-se para elas e disse: “Filhas de Jerusalém, não choreis por mim, chorai antes por vós mesmas e pelos vossos filhos; pois virão dias em que se dirá: Felizes as estéreis, os ventres que não geraram e os peitos que não amamentaram!”",
+        "oracaoMeditacao": "Mãe querida, tão atingida pela dor, ajudai-nos a suportar o nosso próprio sofrimento com coragem e amor, para que possamos aliviar o vosso Coração Doloroso e o de Jesus. Ao fazê-lo, damos glória a Deus, que vos deu a vós e a Jesus à humanidade. Ensinai-nos a sofrer em silêncio e com paciência, como vós sofrestes. Concedei-nos a graça de amar a Deus em tudo. Ó Mãe das Dores, a mais aflita de todas as mães, tende piedade dos pecadores do mundo inteiro."
+      },
+      {
+        "misterio": "Maria aos pés da Cruz",
+        "ordem": "Quinta Espada de Dor",
+        "referencia": "João 19,25-27",
+        "evangelho": "Junto à cruz de Jesus estavam, de pé, sua mãe e a irmã de sua mãe, Maria, a mulher de Clopas, e Maria Madalena. Então, Jesus, ao ver ali ao pé a sua mãe e o discípulo que Ele amava, disse à mãe: “Mulher, eis o teu filho”. Depois, disse ao discípulo: “Eis a tua mãe”. E, desde essa hora, o discípulo acolheu-a como sua mãe.",
+        "oracaoMeditacao": "Mãe querida, Rainha dos Mártires, dai-nos a coragem que tivestes em todos os vossos sofrimentos, para que possamos unir os nossos sofrimentos aos vossos e dar glória a Deus. Ajudai-nos a seguir todos os Seus mandamentos e os da Igreja, para que o sacrifício de Nosso Senhor não seja em vão e todos os pecadores do mundo sejam salvos."
+      },
+      {
+        "misterio": "Jesus é retirado da Cruz",
+        "ordem": "Sexta Espada de Dor",
+        "referencia": "João 19,32-34",
+        "evangelho": "Os soldados foram e quebraram as pernas ao primeiro e também ao outro que tinha sido crucificado juntamente. Mas, ao chegarem a Jesus, vendo que já estava morto, não lhe quebraram as pernas. Porém, um dos soldados trespassou-lhe o peito com uma lança e logo brotou sangue e água.",
+        "oracaoMeditacao": "Agradecemos-vos, Mãe amada, pela vossa coragem quando vos colocastes sob o vosso Filho moribundo para O confortar na Cruz. Quando Nosso Salvador deu o último suspiro, tornastes-vos uma Mãe maravilhosa para todos nós; tornastes-vos a Mãe Santíssima do mundo. Sabemos que nos amas mais do que os nossos próprios pais terrenos. Nós vos suplicamos que sejais a nossa defensora junto do Trono da Misericórdia e da Graça, para que possamos tornar-nos verdadeiramente vossos filhos. Agradecemos por teres dado Jesus, nosso Salvador e Redentor, e agradecemos a Jesus por nos ter dado a ti. Por favor, intercedei por nós, Mãe."
+      },
+      {
+        "misterio": "O sepultamento de Jesus",
+        "ordem": "Sétima Espada de Dor",
+        "referencia": "João 19,41-42",
+        "evangelho": "No lugar em que Ele tinha sido crucificado havia um horto e, no horto, um túmulo novo, onde ainda ninguém tinha sido sepultado. Como para os judeus era o dia da Preparação da Páscoa e o túmulo estava perto, foi ali que puseram Jesus.",
+        "oracaoMeditacao": "Mãe Amantíssima, cuja beleza ultrapassa a de todas as mães, Mãe de Misericórdia, Mãe de Jesus e Mãe de todos nós, somos vossos filhos e depositamos em vós toda a nossa confiança. Ensinai-nos a ver Deus em todas as coisas e em todas as situações, mesmo nos nossos sofrimentos. Ajudai-nos a compreender a importância do sofrimento e também a conhecer o objetivo do nosso sofrimento, tal como Deus o quis.\n\nFostes concebida e nascestes sem pecado, fostes preservada do pecado, mas sofrestes mais do que qualquer outra criatura. Aceitastes o sofrimento e a dor com amor e com uma coragem inigualáveis. Estivestes ao lado do vosso Filho desde que Ele foi preso até a Sua morte. Sofrestes com Ele, sentistes todas as Suas dores e tormentos. Realizastes a vontade de Deus Pai e, segundo a Sua vontade, tornastes-vos nossa Mãe.\n\nPedimos-vos, querida Mãe, que nos ensineis a fazer como Jesus fez. Ensinai-nos a aceitar a nossa cruz com coragem. Confiamos em vós, Mãe Misericordiosa, por isso ensinai-nos a sacrificar-nos por todos os pecadores do mundo. Ajudai-nos a seguir as pegadas do vosso Filho, e até a estar dispostos a dar a vida pelos outros."
+      },
+      {
+        "secao": "Oração final",
+        "secaoLatim": "Oratio"
+      },
+      {
+        "pt": "Rainha dos Mártires, o vosso coração sofreu muito. Peço-vos, pelos méritos das lágrimas que derramastes nestes tempos terríveis e dolorosos,",
+        "la": "Regina Martyrum, cor tuum multum passum est. Rogo te, per merita lacrimarum quas his temporibus terribilibus et dolorosis fudisti,",
+        "pr": "Redjína Mártirum, kor túum múltum pássum‿est. Rógo te, per mérita lakrimárum kuas is témporibus terribílibus et dolorózis fudísti,"
+      },
+      {
+        "pt": "que me alcanceis, a mim e a todos os pecadores do mundo, a graça da sinceridade e do arrependimento completo. Amém.",
+        "la": "ut mihi et omnibus mundi peccatoribus gratiam sinceritatis et plenae paenitentiae impetres. Amen.",
+        "pr": "ut míki‿et ómnibus múndi pekkatóribus grátsiam sintcheritátis et pléne peniténtsie‿ímpetres. Ámen."
+      },
+      {
+        "pt": "Maria, que foi concebida sem pecado e que sofreu por nós, rogai por nós.",
+        "la": "Maria, sine peccato concepta, quae pro nobis passa es, ora pro nobis.",
+        "pr": "María, síne pekkáto kontchépta, kue pro nóbis pássa‿es, óra pro nóbis."
+      },
+      {
+        "rubrica": "(3 vezes)",
+        "vezes": true
+      },
+      {
+        "pt": "Em nome do Pai, do Filho e do Espírito Santo. Amém.",
+        "la": "In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
+        "pr": "In nómine Pátris, et Fílii, et Spíritus Sánkti. Ámen."
       }
     ]
   }

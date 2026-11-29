@@ -201,6 +201,14 @@ main {
 .explica { color: var(--suave); font-size: .9em; line-height: 1.55; margin: 0 0 1rem; }
 .meditacao { margin: .7rem 0 0; line-height: 1.55; font-size: .95em; color: var(--texto); opacity: .9; }
 
+/* meditação recolhida (Terço das Sete Dores) */
+.referencia { margin: .2rem 0 0; color: var(--suave); font-size: .82em; font-style: italic; }
+.medita { margin: .7rem 0 .4rem; border: 1px solid var(--linha); border-radius: 8px; padding: .55rem .8rem; }
+.medita summary { cursor: pointer; color: var(--latim); font-size: .85em; letter-spacing: .04em; }
+.medita[open] summary { margin-bottom: .3rem; }
+.medita .evangelho { font-style: italic; }
+.medita .rotulo { margin-top: 1rem; }
+
 /* ---------- página "Como ler" ---------- */
 .fonte button.ativo { color: var(--latim); border-color: var(--latim); }
 .como-ler { line-height: 1.55; }

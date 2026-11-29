@@ -48,6 +48,14 @@
       <h4>${esc(v.ordem)}</h4>
       <p class="misterio">${esc(v.misterio)}</p>
       ${v.meditacao ? `<p class="meditacao">${esc(v.meditacao)}</p>` : ""}
+      ${v.referencia ? `<p class="referencia">${esc(v.referencia)}</p>` : ""}
+      ${v.evangelho || v.oracaoMeditacao ? `
+        <details class="medita">
+          <summary>Ler meditação</summary>
+          ${v.evangelho ? `<p class="meditacao evangelho">${esc(v.evangelho)}</p>` : ""}
+          ${v.oracaoMeditacao ? `<p class="rotulo">Oração</p>` +
+            v.oracaoMeditacao.split("\n\n").map(t => `<p class="meditacao">${esc(t)}</p>`).join("") : ""}
+        </details>` : ""}
       ${o.dezena.map((w, j) => verso(w, j, o)).join("")}
     </div>`;
   }
