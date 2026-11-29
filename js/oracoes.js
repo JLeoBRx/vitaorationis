@@ -3101,5 +3101,124 @@ const ORACOES = [
         "pr": "Glória Pátri‿et Fílio\net Spirítui Sánkto.\nSícut‿érat‿in printchípio, et nunk‿et sémper,\net‿in sékula sekulórum. Ámen."
       }
     ]
+  },
+  {
+    "id": "invocacao-espirito-santo",
+    "titulo": "Invocação ao Espírito Santo",
+    "tituloLatim": "Invocatio Spiritus Sancti",
+    "versos": [
+      {
+        "secao": "Vinde, Espírito Santo",
+        "secaoLatim": "Veni, Sancte Spiritus"
+      },
+      {
+        "pt": "Vinde, Espírito Santo,\nenchei os corações dos vossos fiéis\ne acendei neles o fogo do Vosso Amor.",
+        "la": "Veni, Sancte Spiritus,\nreple tuorum corda fidelium,\net tui amoris in eis ignem accende.",
+        "pr": "Véni, Sánkte Spíritus,\nréple tuórum kórda fidélium,\net túi amóris in‿éis ínhem attchénde."
+      },
+      {
+        "pt": "Enviai o Vosso Espírito e tudo será criado.",
+        "la": "Emitte Spiritum tuum et creabuntur.",
+        "pr": "Emítte Spíritum túum et kreabúntur.",
+        "vr": "V"
+      },
+      {
+        "pt": "E renovareis a face da terra.",
+        "la": "Et renovabis faciem terrae.",
+        "pr": "Et renovábis fátchiem térre.",
+        "vr": "R"
+      },
+      {
+        "pt": "Oremos.",
+        "la": "Oremus.",
+        "pr": "Orémus."
+      },
+      {
+        "pt": "Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo,",
+        "la": "Deus, qui corda fidelium Sancti Spiritus illustratione docuisti,",
+        "pr": "Déus, kui kórda fidélium Sánkti Spíritus illustratsióne dokuísti,"
+      },
+      {
+        "pt": "fazei que apreciemos retamente todas as coisas segundo o mesmo Espírito e gozemos da sua consolação.",
+        "la": "da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere.",
+        "pr": "da nóbis in‿eódem Spíritu rékta sápere, et de‿éius sémper konsolatsióne gaudére."
+      },
+      {
+        "pt": "Por Cristo Senhor Nosso. Amém.",
+        "la": "Per Christum Dominum nostrum. Amen.",
+        "pr": "Per Krístum Dóminum nóstrum. Ámen."
+      },
+      {
+        "secao": "Vinde, Espírito Criador",
+        "secaoLatim": "Veni, Creator Spiritus"
+      },
+      {
+        "pt": "Vinde, Espírito Criador,\nvisitai as almas dos Vossos,\nenchei de graça celestial\nos corações que criastes.",
+        "la": "Veni, Creator Spiritus,\nmentes tuorum visita,\nimple superna gratia,\nquae tu creasti pectora.",
+        "pr": "Véni, Kreátor Spíritus,\nméntes tuórum vízita,\nímple supérna grátsia,\nkue tu kreásti péktora."
+      },
+      {
+        "pt": "Sois o Divino Consolador,\no dom do Deus Altíssimo,\nfonte viva, o fogo, a caridade,\na unção dos espirituais.",
+        "la": "Qui diceris Paraclitus,\ndonum Dei altissimi,\nfons vivus, ignis, caritas,\net spiritalis unctio.",
+        "pr": "Kui dítcheris Paráklitus,\ndónum Déi altíssimi,\nfons vívus, ínhis, káritas,\net spiritális únktsio."
+      },
+      {
+        "pt": "Com os Vossos sete dons,\nsois o dedo da direita de Deus,\nsolene promessa do Pai,\ninspirando nossas palavras.",
+        "la": "Tu septiformis munere,\ndextrae Dei tu digitus,\ntu rite promissum Patris,\nsermone ditans guttura.",
+        "pr": "Tu septifórmis múnere,\ndékstre Déi tu dídjitus,\ntu ríte promíssum Pátris,\nsermóne dítans gúttura."
+      },
+      {
+        "pt": "Acendei a luz nos sentidos;\ninsuflai o amor nos corações,\namparai na constante virtude\na nossa carne enfraquecida.",
+        "la": "Accende lumen sensibus,\ninfunde amorem cordibus,\ninfirma nostri corporis\nvirtute firmans perpeti.",
+        "pr": "Attchénde lúmen sénsibus,\ninfúnde‿amórem kórdibus,\ninfírma nóstri kórporis\nvirtúte fírmans pérpeti."
+      },
+      {
+        "pt": "Afastai para longe o inimigo,\ntrazei-nos prontamente a paz;\nassim guiados por Vós\nevitaremos todo o mal.",
+        "la": "Hostem repellas longius,\npacemque dones protinus;\nductore sic te praevio\nvitemus omne noxium.",
+        "pr": "Óstem repéllas lóndjius,\npatchémkue dónes prótinus;\nduktóre sik te prévio\nvitémus ómne nóksium."
+      },
+      {
+        "pt": "Por Vós explicar-se-á o Pai,\ne conheceremos o Filho;\ndai-nos crer sempre em Vós,\nEspírito do Pai e do Filho.",
+        "la": "Per te sciamus da Patrem,\nnoscamus atque Filium,\nteque utriusque Spiritum\ncredamus omni tempore.",
+        "pr": "Per te chiámus da Pátrem,\nnoskámus átkue Fílium,\ntékue utriúskue Spíritum\nkredámus ómni témpore."
+      },
+      {
+        "pt": "Glória ao Pai, Senhor,\nao Filho que ressuscitou,\nassim como ao Consolador,\npor todos os séculos. Amém.",
+        "la": "Deo Patri sit gloria,\net Filio, qui a mortuis\nsurrexit, ac Paraclito,\nin saeculorum saecula.\nAmen.",
+        "pr": "Déo Pátri sit glória,\net Fílio, kui‿a mórtuis\nsurréksit, ak Paráklito,\nin sekulórum sékula.\nÁmen."
+      },
+      {
+        "pt": "Enviai, Senhor, o vosso Espírito e tudo será criado.",
+        "la": "Emitte Spiritum tuum et creabuntur.",
+        "pr": "Emítte Spíritum túum et kreabúntur.",
+        "vr": "V"
+      },
+      {
+        "pt": "E renovareis a face da terra.",
+        "la": "Et renovabis faciem terrae.",
+        "pr": "Et renovábis fátchiem térre.",
+        "vr": "R"
+      },
+      {
+        "pt": "Oremos.",
+        "la": "Oremus.",
+        "pr": "Orémus."
+      },
+      {
+        "pt": "Ó Deus, que ilustrastes os corações dos fiéis com as luzes do Espírito Santo,",
+        "la": "Deus, qui corda fidelium Sancti Spiritus illustratione docuisti,",
+        "pr": "Déus, kui kórda fidélium Sánkti Spíritus illustratsióne dokuísti,"
+      },
+      {
+        "pt": "dai-nos, pelo mesmo Espírito, procurar o que é reto, e nos alegrarmos sempre com a sua consolação.",
+        "la": "da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere.",
+        "pr": "da nóbis in‿eódem Spíritu rékta sápere, et de‿éius sémper konsolatsióne gaudére."
+      },
+      {
+        "pt": "Por Jesus Cristo Nosso Senhor. Amém.",
+        "la": "Per Christum Dominum nostrum. Amen.",
+        "pr": "Per Krístum Dóminum nóstrum. Ámen."
+      }
+    ]
   }
 ];
