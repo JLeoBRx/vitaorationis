@@ -2922,27 +2922,24 @@ const ORACOES = [
         "secaoLatim": "Decades"
       },
       {
-        "rubrica": "Reza-se 5 vezes, uma em cada dezena."
+        "misterio": "",
+        "ordem": "1ª dezena"
       },
       {
-        "rotulo": "Nas contas grandes"
+        "misterio": "",
+        "ordem": "2ª dezena"
       },
       {
-        "pt": "Eterno Pai, eu Vos ofereço o Corpo e Sangue, Alma e Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
-        "la": "Pater aeterne, offero tibi Corpus et Sanguinem, Animam et Divinitatem dilectissimi Filii tui, Domini nostri Iesu Christi, in propitiationem pro peccatis nostris et totius mundi.",
-        "pr": "Páter etérne, óffero tíbi Kórpus et Sángüinem, Ánimam et Divinitátem dilektíssimi Fílii túi, Dómini nóstri Iézu Krísti, in propitsiatsiónem pro pekkátis nóstris et totsíus múndi."
+        "misterio": "",
+        "ordem": "3ª dezena"
       },
       {
-        "rotulo": "Nas contas pequenas"
+        "misterio": "",
+        "ordem": "4ª dezena"
       },
       {
-        "pt": "Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
-        "la": "Pro dolorosa eius passione, miserere nobis et totius mundi.",
-        "pr": "Pro doloróza éius passióne, mizerére nóbis et totsíus múndi."
-      },
-      {
-        "rubrica": "(10 vezes)",
-        "vezes": true
+        "misterio": "",
+        "ordem": "5ª dezena"
       },
       {
         "secao": "Encerramento",
@@ -2955,6 +2952,27 @@ const ORACOES = [
       },
       {
         "rubrica": "(3 vezes)",
+        "vezes": true
+      },
+      {
+        "pt": "Ó Sangue e Água que jorrastes do Coração de Jesus como fonte de misericórdia para nós, eu confio em Vós!",
+        "la": "O Sanguis et Aqua, qui ex Corde Iesu ut fons misericordiae pro nobis scaturisti, confido in te!",
+        "pr": "O Sángüis et‿Ákua, kui eks Kórde Iézu ut fons mizerikórdie pro nóbis skaturísti, konfído‿in te!"
+      }
+    ],
+    "dezena": [
+      {
+        "pt": "Eterno Pai, eu Vos ofereço o Corpo e Sangue, Alma e Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
+        "la": "Pater aeterne, offero tibi Corpus et Sanguinem, Animam et Divinitatem dilectissimi Filii tui, Domini nostri Iesu Christi, in propitiationem pro peccatis nostris et totius mundi.",
+        "pr": "Páter etérne, óffero tíbi Kórpus et Sángüinem, Ánimam et Divinitátem dilektíssimi Fílii túi, Dómini nóstri Iézu Krísti, in propitsiatsiónem pro pekkátis nóstris et totsíus múndi."
+      },
+      {
+        "pt": "Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
+        "la": "Pro dolorosa eius passione, miserere nobis et totius mundi.",
+        "pr": "Pro doloróza éius passióne, mizerére nóbis et totsíus múndi."
+      },
+      {
+        "rubrica": "(10 vezes)",
         "vezes": true
       }
     ]

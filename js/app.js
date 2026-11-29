@@ -46,7 +46,7 @@
   function dezena(v, o) {
     return `<div class="dezena">
       <h4>${esc(v.ordem)}</h4>
-      <p class="misterio">${esc(v.misterio)}</p>
+      ${v.misterio ? `<p class="misterio">${esc(v.misterio)}</p>` : ""}
       ${v.meditacao ? `<p class="meditacao">${esc(v.meditacao)}</p>` : ""}
       ${v.referencia ? `<p class="referencia">${esc(v.referencia)}</p>` : ""}
       ${v.evangelho || v.oracaoMeditacao ? `
@@ -66,7 +66,7 @@
     if (v.secao) return `<h3 class="secao" id="${o.id}-s${i}">${esc(v.secao)}<span lang="la">${esc(v.secaoLatim || "")}</span></h3>`;
     if (v.intencao) return intencaoDoMes();
     if (v.incluir) return incluida(v);
-    if (v.misterio) return dezena(v, o);
+    if (v.ordem) return dezena(v, o);
     if (v.texto) return `<p class="explica">${esc(v.texto)}</p>`;
     if (v.rotulo) return `<p class="rotulo">${esc(v.rotulo)}</p>`;
     if (v.rubrica && v.vezes === true) return `<p class="rubrica vezes">${esc(v.rubrica)}</p>`;
