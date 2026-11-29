@@ -3587,5 +3587,64 @@ const ORACOES = [
         "pr": "Nóli, Máter Vérbi, vérba méa despítchere, sed áudi propítsia‿et eksáudi. Ámen."
       }
     ]
+  },
+  {
+    "id": "cantico-criaturas",
+    "lingua": "it",
+    "titulo": "Cântico das Criaturas",
+    "tituloLatim": "Cantico di frate Sole",
+    "nota": "São Francisco de Assis. Atenção: aqui a linha amarela não é latim, é o original em úmbrio (italiano antigo); a pronúncia segue o italiano.",
+    "versos": [
+      {
+        "pt": "Altíssimo, onipotente, bom Senhor,\nteus são o louvor, a glória, a honra e toda a bênção.\nSomente a ti, Altíssimo, convêm,\ne ninguém mais é digno de te nomear.",
+        "la": "Altissimo, onnipotente, bon Signore,\ntue so’ le laude, la gloria e l’honore et onne benedictione.\nAd te solo, Altissimo, se konfano,\ne nullu homo ène dignu te mentovare.",
+        "pr": "Altíssimo, onnipoténte, bon Sinhóre,\ntúe só le láude, la glória‿e l'onóre‿et ónne benedittsióne.\nAd te sólo, Altíssimo, se konfáno,\ne núllu ómo ène dínhu te mentováre."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, com todas as tuas criaturas,\nespecialmente o nobre irmão sol,\nque faz o dia e com ele nos ilumina.\nÉ belo e radiante num grande esplendor:\ncarrega a tua face.",
+        "la": "Laudato sie, mi’ Signore, cum tucte le tue criature,\nspetialmente messer lo frate sole,\nlo qual’ è iorno, et allumini noi per lui.\nEt ellu è bellu e radiante cum grande splendore:\nde te, Altissimo, porta significatione.",
+        "pr": "Laudáto síe, mi' Sinhóre, kum tútte le túe kriatúre,\nspetsiálmente messér lo fráte sóle,\nlo kuál è iórno, et allúmini nói per lúi.\nEt éllu è béllu e radiánte kum gránde splendóre:\nde te, Altíssimo, pórta sinhifikatsióne."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, pela irmã lua e as estrelas,\nque no céu formaste, claras e preciosas e belas.",
+        "la": "Laudato si’, mi’ Signore, per sora luna e le stelle:\nin celu l’ài formate clarite e pretiose e belle.",
+        "pr": "Laudáto si', mi' Sinhóre, per sóra lúna‿e le stélle:\nin tchélu l'ái formáte klaríte‿e pretsióze‿e bélle."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, pelo irmão vento,\npelo ar nublado e sereno e todo o clima,\ndonde tiram sustento as tuas criaturas.",
+        "la": "Laudato si’, mi’ Signore, per frate vento\ne per aere nubilo e sereno et onne tempo,\nper lo quale a le tue creature dài sostentamento.",
+        "pr": "Laudáto si', mi' Sinhóre, per fráte vénto\ne per áere núbilo‿e seréno‿et ónne témpo,\nper lo kuále‿a le túe kreatúre dái sostentaménto."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, pela irmã água,\nque é muito útil e humilde e preciosa e casta.",
+        "la": "Laudato si’, mi’ Signore, per sor’ acqua,\nla quale è molto utile et humile et pretiosa et casta.",
+        "pr": "Laudáto si', mi' Sinhóre, per sor' ákkua,\nla kuále‿è mólto útile‿et úmile‿et pretsióza‿et kásta."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, pelo irmão fogo,\ncom que a noite se alumia,\npois ele é belo e alegre e vigoroso e forte.",
+        "la": "Laudato si’, mi’ Signore, per frate focu,\nper lo quale ennallumini la nocte:\net ello è bello et iocondo e robustoso e forte.",
+        "pr": "Laudáto si', mi' Sinhóre, per fráte fóku,\nper lo kuále‿ennallúmini la nótte:\net éllo‿è béllo‿et iokóndo‿e robustózo‿e fórte."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, pela nossa irmã mãe terra,\nque nos sustenta e governa\ne produz diversos frutos com flores furta-cores e ervas.",
+        "la": "Laudato si’, mi’ Signore, per sora nostra madre terra,\nla quale ne sustenta et governa,\ne produce diversi frutti con coloriti fiori et herba.",
+        "pr": "Laudáto si', mi' Sinhóre, per sóra nóstra mádre térra,\nla kuále ne susténta‿et govérna,\ne prodútche divérsi frútti kon koloríti fióri‿et érba."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, pelos que perdoam por teu amor\ne suportam doenças e aflições.\nFelizes aqueles que as sustentam em paz,\npois por ti, Altíssimo, serão coroados.",
+        "la": "Laudato si’, mi’ Signore, per quelli ke perdonano per lo tuo amore\ne sostengono infirmitate e tribulatione.\nBeati quelli ke ’l sosterranno in pace,\nca da te, Altissimo, sirano incoronati.",
+        "pr": "Laudáto si', mi' Sinhóre, per kuélli ke perdónano per lo túo amóre\ne sosténgono infirmitáte‿e tribulatsióne.\nBeáti kuélli ke 'l sosterránno in pátche,\nka da te, Altíssimo, siráno inkoronáti."
+      },
+      {
+        "pt": "Louvado sejas, meu Senhor, por nossa irmã a morte corporal,\nda qual ninguém que vive pode escapar.\nAi daqueles que morrem em pecados mortais,\nfelizes os que ela achar na tua santíssima vontade,\npois a morte segunda não lhes fará mal.",
+        "la": "Laudato si’, mi’ Signore, per sora nostra morte corporale,\nda la quale nullu homo vivente po’ scappare:\nguai a quelli ke morrano ne le peccata mortali;\nbeati quelli ke trovarà ne le tue sanctissime voluntati,\nca la morte secunda no ’l farà male.",
+        "pr": "Laudáto si', mi' Sinhóre, per sóra nóstra mórte korporále,\nda la kuále núllu ómo vivénte pò skappáre:\nguái a kuélli ke morráno ne le pekkáta mortáli;\nbeáti kuélli ke trovará ne le túe santíssime voluntáti,\nka la mórte sekúnda no 'l fará mále."
+      },
+      {
+        "pt": "Louvai e bendizei ao meu Senhor,\ne agradecei e servi-o com toda humildade.",
+        "la": "Laudate et benedicete mi’ Signore et rengratiate\ne serviateli cum grande humilitate.",
+        "pr": "Laudáte‿et beneditchéte mi' Sinhóre‿et rengratsiáte\ne serviáteli kum gránde umilitáte."
+      }
+    ]
   }
 ];

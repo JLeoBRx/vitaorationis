@@ -68,7 +68,7 @@
       <div class="verso${v.vr ? " com-vr" : ""}">
         ${s}
         <p class="pt">${linhas(v.pt)}</p>
-        <p class="la" lang="la">${linhas(v.la)}</p>
+        <p class="la" lang="${o && o.lingua || "la"}">${linhas(v.la)}</p>
         <p class="pr">${pronuncia(v.pr)}</p>
       </div>`;
   }
