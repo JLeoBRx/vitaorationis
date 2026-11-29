@@ -17,10 +17,27 @@
     return linhas(t).replace(/‿/g, '<span class="liga" aria-hidden="true">‿</span>');
   }
 
+  const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
+                 "agosto", "setembro", "outubro", "novembro", "dezembro"];
+  const MESES_LA = ["Ianuarii", "Februarii", "Martii", "Aprilis", "Maii", "Iunii", "Iulii",
+                    "Augusti", "Septembris", "Octobris", "Novembris", "Decembris"];
+
+  // intenção do Papa para o mês atual (js/intencoes.js)
+  function intencaoDoMes() {
+    const hoje = new Date();
+    const m = hoje.getMonth();
+    const chave = hoje.getFullYear() + "-" + String(m + 1).padStart(2, "0");
+    const i = (typeof INTENCOES !== "undefined") && INTENCOES[chave];
+    const titulo = `<h3 class="secao">Intenção de ${MESES[m]}<span lang="la">Intentio mensis ${MESES_LA[m]}</span></h3>`;
+    if (!i) return titulo + `<p class="rubrica">A intenção deste mês ainda não foi cadastrada.</p>`;
+    return titulo + verso(i);
+  }
+
   const SINAL = { V: "℣", R: "℟" };
 
   function verso(v, i, o) {
     if (v.secao) return `<h3 class="secao" id="${o.id}-s${i}">${esc(v.secao)}<span lang="la">${esc(v.secaoLatim || "")}</span></h3>`;
+    if (v.intencao) return intencaoDoMes();
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `

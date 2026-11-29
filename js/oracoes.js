@@ -12,6 +12,7 @@
  *   - vr: "V" ou "R" marca versículo (℣) e resposta (℟)
  *   - { rubrica: "…" } é uma indicação, não rezada em três línguas
  *   - { secao: "…", secaoLatim: "…" } é um subtítulo dentro da oração
+ *   - { intencao: true } mostra a intenção do mês atual (ver js/intencoes.js)
  *   - nota: frase opcional sob o título (origem da oração)
  *   - o sinal ‿ junta palavras que se dizem numa emissão só: "kui‿és"
  *
@@ -2632,6 +2633,110 @@ const ORACOES = [
         "pt": "Ao Pai e ao Filho\nlouvor e glória,\nsaudação, honra, virtude\nassim como a bênção.\nAo que de ambos procede (Espírito Santo)\nsejam dados os mesmos louvores.\nAmém.",
         "la": "Genitori Genitoque\nlaus et iubilatio,\nsalus, honor, virtus quoque\nsit et benedictio;\nprocedenti ab utroque\ncompar sit laudatio.\nAmen.",
         "pr": "Djenitóri Djenitókue\nláus et iubilátsio,\nsálus, ónor, vírtus kuókue\nsit et benedíktsio;\nprotchedénti‿ab‿utrókue\nkómpar sit laudátsio.\nÁmen."
+      }
+    ]
+  },
+  {
+    "id": "oferecimento-diario",
+    "titulo": "Oferecimento Diário por Meio de Maria",
+    "tituloLatim": "Oblatio Quotidiana per Mariam",
+    "nota": "Oração própria. O latim é tradução do português.",
+    "versos": [
+      {
+        "pt": "Deus, nosso Pai, eu Vos ofereço todo o dia de hoje:",
+        "la": "Deus, Pater noster, offero tibi totum hunc diem:",
+        "pr": "Déus, Páter nóster, óffero tíbi tótum unk díem:"
+      },
+      {
+        "pt": "minhas orações e obras, meus pensamentos e palavras, minhas alegrias e sofrimentos;",
+        "la": "orationes et opera mea, cogitationes et verba mea, gaudia et dolores meos;",
+        "pr": "oratsiónes et‿ópera méa, kodjitatsiónes et vérba méa, gáudia‿et dolóres méos;"
+      },
+      {
+        "pt": "todo o meu coração, com seus afetos e afeições;",
+        "la": "totum cor meum cum suis affectibus et amoribus;",
+        "pr": "tótum kor méum kum súis afféktibus et‿amóribus;"
+      },
+      {
+        "pt": "toda a minha alma e meu entendimento;",
+        "la": "totam animam meam et intellectum meum;",
+        "pr": "tótam ánimam méam et‿intelléktum méum;"
+      },
+      {
+        "pt": "todas as minhas penitências, sacrifícios e todo o meu amor.",
+        "la": "omnes paenitentias, sacrificia et omnem amorem meum.",
+        "pr": "ómnes peniténtsias, sakrifítchia‿et ómnem amórem méum."
+      },
+      {
+        "pt": "Ofereço-Vos tudo isso por meio das mãos maternais de Maria, minha querida Mãe,",
+        "la": "Haec omnia tibi offero per maternas manus Mariae, carissimae Matris meae,",
+        "pr": "Ek‿ómnia tíbi óffero per matérnas mánus Maríe, karíssime Mátris mée,"
+      },
+      {
+        "pt": "pois sou inteiramente dela e pertenço a Jesus por suas mãos.",
+        "la": "quia totus eius sum et per manus eius ad Iesum pertineo.",
+        "pr": "kuía tótus éius sum et per mánus éius ad Iézum pertíneo."
+      },
+      {
+        "pt": "Recebei este oferecimento em reparação de nossas ofensas",
+        "la": "Suscipe hanc oblationem in reparationem offensionum nostrarum",
+        "pr": "Súchipe‿ank oblatsiónem in reparatsiónem offensiónum nostrárum"
+      },
+      {
+        "pt": "e em união com o Coração de Vosso Filho, meu Amado Jesus Cristo,",
+        "la": "et in unione cum Corde Filii tui, dilecti mei Iesu Christi,",
+        "pr": "et‿in unióne kum Kórde Fílii túi, dilékti méi Iézu Krísti,"
+      },
+      {
+        "pt": "que continua a oferecer-Se a Vós na Eucaristia pela salvação do mundo.",
+        "la": "qui in Eucharistia pro mundi salute tibi se offerre non desinit.",
+        "pr": "kui‿in Eukarístia pro múndi salúte tíbi se offérre non dézinit."
+      },
+      {
+        "pt": "Confio à Santíssima Virgem a disposição dos frutos espirituais das minhas boas obras,",
+        "la": "Beatissimae Virgini committo dispositionem fructuum spiritualium bonorum operum meorum,",
+        "pr": "Beatíssime Vírdjini kommítto dispozitsiónem frúktuum spirituálium bonórum óperum meórum,"
+      },
+      {
+        "pt": "para que sejam aplicados segundo a Vossa santa vontade e para a Vossa maior glória.",
+        "la": "ut secundum sanctam voluntatem tuam et ad maiorem gloriam tuam applicentur.",
+        "pr": "ut sekúndum sánktam voluntátem túam et‿ad maiórem glóriam túam applitchéntur."
+      },
+      {
+        "pt": "Espírito Santo, meu íntimo Amigo, que guiastes Jesus em sua missão terrena,",
+        "la": "Spiritus Sancte, intime Amice mi, qui Iesum in terrena eius missione duxisti,",
+        "pr": "Spíritus Sánkte, íntime Amítche mi, kui Iézum in terréna éius missióne duksísti,"
+      },
+      {
+        "pt": "sede meu guia, minha luz e meu amparo neste dia.",
+        "la": "esto dux meus, lux mea et praesidium meum hodie.",
+        "pr": "ésto duks méus, luks méa‿et prezídium méum ódie."
+      },
+      {
+        "pt": "Ensinai-me a escutar Vossa voz, a corresponder às Vossas inspirações",
+        "la": "Doce me vocem tuam audire, inspirationibus tuis respondere",
+        "pr": "Dótche me vótchem túam audíre, inspiratsiónibus túis respondére"
+      },
+      {
+        "pt": "e a ser testemunha do amor do Pai, seguindo os passos de Jesus.",
+        "la": "et amoris Patris testem esse, vestigia Iesu sequendo.",
+        "pr": "et‿amóris Pátris téstem ésse, vestídjia Iézu sekuéndo."
+      },
+      {
+        "pt": "Com Maria, Mãe de Jesus, Mãe da Igreja e minha preciosa Mãe,",
+        "la": "Cum Maria, Matre Iesu, Matre Ecclesiae et pretiosa Matre mea,",
+        "pr": "Kum María, Mátre Iézu, Mátre Eklézie‿et pretsióza Mátre méa,"
+      },
+      {
+        "pt": "uni-me à missão de Vosso Filho e rezo especialmente pelas intenções que o Santo Padre confia à Igreja neste mês:",
+        "la": "coniunge me missioni Filii tui, et praesertim oro pro intentionibus quas Summus Pontifex hoc mense Ecclesiae committit:",
+        "pr": "koniúndje me missióni Fílii túi, et prezértim óro pro intentsiónibus kuas Súmmus Pontífeks ok ménse Eklézie kommíttit:"
+      },
+      {
+        "intencao": true
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria… Glória ao Pai…"
       }
     ]
   }
