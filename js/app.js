@@ -19,8 +19,8 @@
 
   const SINAL = { V: "℣", R: "℟" };
 
-  function verso(v) {
-    if (v.secao) return `<h3 class="secao">${esc(v.secao)}<span lang="la">${esc(v.secaoLatim || "")}</span></h3>`;
+  function verso(v, i, o) {
+    if (v.secao) return `<h3 class="secao" id="${o.id}-s${i}">${esc(v.secao)}<span lang="la">${esc(v.secaoLatim || "")}</span></h3>`;
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `
@@ -30,6 +30,14 @@
         <p class="la" lang="la">${linhas(v.la)}</p>
         <p class="pr">${pronuncia(v.pr)}</p>
       </div>`;
+  }
+
+  // atalhos para as partes (horas, coroas…) quando a oração tem subtítulos
+  function indice(o) {
+    const s = o.versos.map((v, i) => [v, i]).filter(([v]) => v.secao);
+    if (s.length < 2) return "";
+    return `<nav class="indice">${s.map(([v, i]) =>
+      `<a href="#${o.id}-s${i}" data-alvo="${o.id}-s${i}">${esc(v.secao)}</a>`).join("")}</nav>`;
   }
 
   // ordem alfabética pelo nome em português
@@ -45,7 +53,8 @@
       </button>
       <div class="corpo" id="corpo-${o.id}" hidden>
         ${o.nota ? `<p class="nota">${esc(o.nota)}</p>` : ""}
-        ${o.versos.map(verso).join("")}
+        ${indice(o)}
+        ${o.versos.map((v, i) => verso(v, i, o)).join("")}
       </div>
     </section>`).join("");
 
@@ -67,6 +76,13 @@
       abre(sec, !sec.classList.contains("aberta"));
       atualizaBotao();
     });
+  });
+
+  conteudo.addEventListener("click", e => {
+    const a = e.target.closest(".indice a");
+    if (!a) return;
+    e.preventDefault();
+    document.getElementById(a.dataset.alvo).scrollIntoView({ behavior: "smooth" });
   });
 
   botaoTodas.addEventListener("click", () => {

@@ -157,6 +157,18 @@ main {
 }
 .nota { margin: 0 0 1.6rem; color: var(--suave); font-style: italic; font-size: .85em; }
 
+/* atalhos para as partes */
+.indice { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.4rem; }
+.indice a {
+  font-size: .78em;
+  color: var(--latim);
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  padding: .3rem .75rem;
+}
+.indice a:active { background: var(--fundo-2); }
+.secao { scroll-margin-top: 4.5rem; }
+
 /* ligadura entre palavras ditas juntas */
 .liga {
   display: inline-block;
