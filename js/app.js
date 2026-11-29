@@ -10,9 +10,29 @@
   }
 
   // transforma "kui‿és" em kui<span class="liga">‿</span>és
-  function pronuncia(t) {
-    return esc(t).replace(/‿/g, '<span class="liga" aria-hidden="true">‿</span>');
+  function linhas(t) {
+    return esc(t).replace(/\n/g, "<br>");
   }
+  function pronuncia(t) {
+    return linhas(t).replace(/‿/g, '<span class="liga" aria-hidden="true">‿</span>');
+  }
+
+  const SINAL = { V: "℣", R: "℟" };
+
+  function verso(v) {
+    if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
+    const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
+    return `
+      <div class="verso${v.vr ? " com-vr" : ""}">
+        ${s}
+        <p class="pt">${linhas(v.pt)}</p>
+        <p class="la" lang="la">${linhas(v.la)}</p>
+        <p class="pr">${pronuncia(v.pr)}</p>
+      </div>`;
+  }
+
+  // ordem alfabética pelo nome em português
+  ORACOES.sort((a, b) => a.titulo.localeCompare(b.titulo, "pt-BR"));
 
   /* ---------- lista com orações que se expandem ---------- */
   conteudo.innerHTML = ORACOES.map(o => `
@@ -23,12 +43,7 @@
         <span class="seta" aria-hidden="true">›</span>
       </button>
       <div class="corpo" id="corpo-${o.id}" hidden>
-        ${o.versos.map(v => `
-          <div class="verso">
-            <p class="pt">${esc(v.pt)}</p>
-            <p class="la" lang="la">${esc(v.la)}</p>
-            <p class="pr">${pronuncia(v.pr)}</p>
-          </div>`).join("")}
+        ${o.versos.map(verso).join("")}
       </div>
     </section>`).join("");
 

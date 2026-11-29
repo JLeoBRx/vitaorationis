@@ -8,6 +8,9 @@
  *
  * Na pronúncia:
  *   - o acento agudo (´) marca a sílaba tônica: "nóster", "tchélis"
+ *   - \n quebra a linha (usado nos hinos)
+ *   - vr: "V" ou "R" marca versículo (℣) e resposta (℟)
+ *   - { rubrica: "…" } é uma indicação, não rezada em três línguas
  *   - o sinal ‿ junta palavras que se dizem numa emissão só: "kui‿és"
  *
  * Regras de pronúncia usadas (latim eclesiástico, à italiana):
@@ -317,6 +320,549 @@ const ORACOES = [
         pt: "Ó clemente, ó piedosa, ó doce sempre Virgem Maria.",
         la: "O clemens, O pia, O dulcis Virgo Maria.",
         pr: "O klémens, o pía, o dúltchis Vírdjo María."
+      }
+    ]
+  },
+  {
+    "id": "angelus",
+    "titulo": "Angelus",
+    "tituloLatim": "Angelus Domini",
+    "versos": [
+      {
+        "pt": "O Anjo do Senhor anunciou a Maria.",
+        "la": "Angelus Domini nuntiavit Mariae.",
+        "pr": "Ángelus Dómini nuntsiávit Maríe.",
+        "vr": "V"
+      },
+      {
+        "pt": "E ela concebeu do Espírito Santo.",
+        "la": "Et concepit de Spiritu Sancto.",
+        "pr": "Et kontchépit de Spíritu Sánkto.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Eis aqui a serva do Senhor.",
+        "la": "Ecce ancilla Domini.",
+        "pr": "Éttche‿antchílla Dómini.",
+        "vr": "V"
+      },
+      {
+        "pt": "Faça-se em mim segundo a vossa palavra.",
+        "la": "Fiat mihi secundum verbum tuum.",
+        "pr": "Fíat míki sekúndum vérbum túum.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "E o Verbo se fez carne.",
+        "la": "Et Verbum caro factum est.",
+        "pr": "Et Vérbum káro fáktum‿est.",
+        "vr": "V"
+      },
+      {
+        "pt": "E habitou entre nós.",
+        "la": "Et habitavit in nobis.",
+        "pr": "Et‿abitávit‿in nóbis.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Rogai por nós, santa Mãe de Deus.",
+        "la": "Ora pro nobis, sancta Dei Genetrix.",
+        "pr": "Óra pro nóbis, sánkta Déi Djenétriks.",
+        "vr": "V"
+      },
+      {
+        "pt": "Para que sejamos dignos das promessas de Cristo.",
+        "la": "Ut digni efficiamur promissionibus Christi.",
+        "pr": "Ut dínhi effitchiámur promissiónibus Krísti.",
+        "vr": "R"
+      },
+      {
+        "pt": "Oremos.",
+        "la": "Oremus.",
+        "pr": "Orémus."
+      },
+      {
+        "pt": "Infundi, Senhor, como vos pedimos, a vossa graça em nossas almas,",
+        "la": "Gratiam tuam, quaesumus, Domine, mentibus nostris infunde;",
+        "pr": "Grátsiam túam, kuézumus, Dómine, méntibus nóstris infúnde;"
+      },
+      {
+        "pt": "para que nós, que pela anunciação do Anjo conhecemos a encarnação de Jesus Cristo, vosso Filho,",
+        "la": "ut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus,",
+        "pr": "ut kui, Ángelo nuntsiánte, Krísti Fílii túi inkarnatsiónem konhóvimus,"
+      },
+      {
+        "pt": "por sua paixão e morte na cruz sejamos conduzidos à glória da ressurreição.",
+        "la": "per passionem eius et crucem ad resurrectionis gloriam perducamur.",
+        "pr": "per passiónem éius et krútchem ad resurrektsiónis glóriam perdukámur."
+      },
+      {
+        "pt": "Pelo mesmo Cristo, Senhor nosso. Amém.",
+        "la": "Per eundem Christum Dominum nostrum. Amen.",
+        "pr": "Per eúndem Krístum Dóminum nóstrum. Ámen."
+      }
+    ]
+  },
+  {
+    "id": "ave-estrela",
+    "titulo": "Ave Estrela",
+    "tituloLatim": "Ave Maris Stella",
+    "versos": [
+      {
+        "pt": "Ave, Estrela do mar,\nsanta Mãe de Deus,",
+        "la": "Ave maris stella,\nDei Mater alma,",
+        "pr": "Áve máris stélla,\nDéi Máter álma,"
+      },
+      {
+        "pt": "e sempre Virgem,\nfeliz porta do céu.",
+        "la": "atque semper Virgo,\nfelix caeli porta.",
+        "pr": "átkue sémper Vírdjo,\nféliks tchéli pórta."
+      },
+      {
+        "pt": "Recebendo aquele Ave\nda boca de Gabriel,",
+        "la": "Sumens illud Ave\nGabrielis ore,",
+        "pr": "Súmens íllud Áve\nGabriélis óre,"
+      },
+      {
+        "pt": "firma-nos na paz,\nmudando o nome de Eva.",
+        "la": "funda nos in pace,\nmutans Evae nomen.",
+        "pr": "fúnda nos‿in pátche,\nmútans Éve nómen."
+      },
+      {
+        "pt": "Rompe as cadeias dos réus,\ndá luz aos cegos,",
+        "la": "Solve vincla reis,\nprofer lumen caecis,",
+        "pr": "Sólve vínkla réis,\nprófer lúmen tchétchis,"
+      },
+      {
+        "pt": "afasta os nossos males,\npede para nós todo bem.",
+        "la": "mala nostra pelle,\nbona cuncta posce.",
+        "pr": "mála nóstra pélle,\nbóna kúnkta póche."
+      },
+      {
+        "pt": "Mostra que és mãe:\nreceba por ti as preces",
+        "la": "Monstra te esse matrem,\nsumat per te preces,",
+        "pr": "Mónstra te‿ésse mátrem,\nsúmat per te prétches,"
+      },
+      {
+        "pt": "aquele que, por nós nascido,\nquis ser teu Filho.",
+        "la": "qui pro nobis natus\ntulit esse tuus.",
+        "pr": "kui pro nóbis nátus\ntúlit ésse túus."
+      },
+      {
+        "pt": "Virgem singular,\nmansa entre todas,",
+        "la": "Virgo singularis,\ninter omnes mitis,",
+        "pr": "Vírdjo singuláris,\nínter ómnes mítis,"
+      },
+      {
+        "pt": "a nós, livres das culpas,\nfaze-nos mansos e castos.",
+        "la": "nos culpis solutos\nmites fac et castos.",
+        "pr": "nos kúlpis solútos\nmítes fak‿et kástos."
+      },
+      {
+        "pt": "Dá-nos vida pura,\nprepara caminho seguro,",
+        "la": "Vitam praesta puram,\niter para tutum,",
+        "pr": "Vítam présta púram,\níter pára tútum,"
+      },
+      {
+        "pt": "para que, vendo Jesus,\nsempre nos alegremos juntos.",
+        "la": "ut videntes Iesum\nsemper collaetemur.",
+        "pr": "ut vidéntes Iézum\nsémper kolletémur."
+      },
+      {
+        "pt": "Louvor a Deus Pai,\nglória ao Cristo altíssimo,",
+        "la": "Sit laus Deo Patri,\nsummo Christo decus,",
+        "pr": "Sit láus Déo Pátri,\nsúmmo Krísto dékus,"
+      },
+      {
+        "pt": "e ao Espírito Santo:\naos três, uma só honra. Amém.",
+        "la": "Spiritui Sancto,\ntribus honor unus. Amen.",
+        "pr": "Spirítui Sánkto,\ntríbus ónor únus. Ámen."
+      }
+    ]
+  },
+  {
+    "id": "ladainha",
+    "titulo": "Ladainha de Nossa Senhora",
+    "tituloLatim": "Litaniae Lauretanae",
+    "versos": [
+      {
+        "pt": "Senhor, tende piedade de nós.",
+        "la": "Kyrie, eleison.",
+        "pr": "Kírie, eléison."
+      },
+      {
+        "pt": "Cristo, tende piedade de nós.",
+        "la": "Christe, eleison.",
+        "pr": "Kríste, eléison."
+      },
+      {
+        "pt": "Senhor, tende piedade de nós.",
+        "la": "Kyrie, eleison.",
+        "pr": "Kírie, eléison."
+      },
+      {
+        "pt": "Cristo, ouvi-nos.",
+        "la": "Christe, audi nos.",
+        "pr": "Kríste, áudi nos."
+      },
+      {
+        "pt": "Cristo, atendei-nos.",
+        "la": "Christe, exaudi nos.",
+        "pr": "Kríste, eksáudi nos."
+      },
+      {
+        "pt": "Deus Pai do céu, tende piedade de nós.",
+        "la": "Pater de caelis, Deus, miserere nobis.",
+        "pr": "Páter de tchélis, Déus, mizerére nóbis."
+      },
+      {
+        "pt": "Deus Filho, Redentor do mundo, tende piedade de nós.",
+        "la": "Fili, Redemptor mundi, Deus, miserere nobis.",
+        "pr": "Fíli, Redémptor múndi, Déus, mizerére nóbis."
+      },
+      {
+        "pt": "Deus Espírito Santo, tende piedade de nós.",
+        "la": "Spiritus Sancte, Deus, miserere nobis.",
+        "pr": "Spíritus Sánkte, Déus, mizerére nóbis."
+      },
+      {
+        "pt": "Santíssima Trindade, que sois um só Deus, tende piedade de nós.",
+        "la": "Sancta Trinitas, unus Deus, miserere nobis.",
+        "pr": "Sánkta Trínitas, únus Déus, mizerére nóbis."
+      },
+      {
+        "rubrica": "A cada invocação seguinte responde-se: rogai por nós · ora pro nobis · óra pro nóbis"
+      },
+      {
+        "pt": "Santa Maria,",
+        "la": "Sancta Maria,",
+        "pr": "Sánkta María,"
+      },
+      {
+        "pt": "Santa Mãe de Deus,",
+        "la": "Sancta Dei Genetrix,",
+        "pr": "Sánkta Déi Djenétriks,"
+      },
+      {
+        "pt": "Santa Virgem das virgens,",
+        "la": "Sancta Virgo virginum,",
+        "pr": "Sánkta Vírdjo vírdjinum,"
+      },
+      {
+        "pt": "Mãe de Cristo,",
+        "la": "Mater Christi,",
+        "pr": "Máter Krísti,"
+      },
+      {
+        "pt": "Mãe da Igreja,",
+        "la": "Mater Ecclesiae,",
+        "pr": "Máter Eklézie,"
+      },
+      {
+        "pt": "Mãe de misericórdia,",
+        "la": "Mater misericordiae,",
+        "pr": "Máter mizerikórdie,"
+      },
+      {
+        "pt": "Mãe da divina graça,",
+        "la": "Mater divinae gratiae,",
+        "pr": "Máter divíne grátsie,"
+      },
+      {
+        "pt": "Mãe da esperança,",
+        "la": "Mater spei,",
+        "pr": "Máter spéi,"
+      },
+      {
+        "pt": "Mãe puríssima,",
+        "la": "Mater purissima,",
+        "pr": "Máter puríssima,"
+      },
+      {
+        "pt": "Mãe castíssima,",
+        "la": "Mater castissima,",
+        "pr": "Máter kastíssima,"
+      },
+      {
+        "pt": "Mãe sempre virgem,",
+        "la": "Mater inviolata,",
+        "pr": "Máter invioláta,"
+      },
+      {
+        "pt": "Mãe imaculada,",
+        "la": "Mater intemerata,",
+        "pr": "Máter intemeráta,"
+      },
+      {
+        "pt": "Mãe amável,",
+        "la": "Mater amabilis,",
+        "pr": "Máter amábilis,"
+      },
+      {
+        "pt": "Mãe admirável,",
+        "la": "Mater admirabilis,",
+        "pr": "Máter admirábilis,"
+      },
+      {
+        "pt": "Mãe do bom conselho,",
+        "la": "Mater boni consilii,",
+        "pr": "Máter bóni konsílii,"
+      },
+      {
+        "pt": "Mãe do Criador,",
+        "la": "Mater Creatoris,",
+        "pr": "Máter Kreatóris,"
+      },
+      {
+        "pt": "Mãe do Salvador,",
+        "la": "Mater Salvatoris,",
+        "pr": "Máter Salvatóris,"
+      },
+      {
+        "pt": "Virgem prudentíssima,",
+        "la": "Virgo prudentissima,",
+        "pr": "Vírdjo prudentíssima,"
+      },
+      {
+        "pt": "Virgem venerável,",
+        "la": "Virgo veneranda,",
+        "pr": "Vírdjo veneránda,"
+      },
+      {
+        "pt": "Virgem louvável,",
+        "la": "Virgo praedicanda,",
+        "pr": "Vírdjo predikánda,"
+      },
+      {
+        "pt": "Virgem poderosa,",
+        "la": "Virgo potens,",
+        "pr": "Vírdjo pótens,"
+      },
+      {
+        "pt": "Virgem clemente,",
+        "la": "Virgo clemens,",
+        "pr": "Vírdjo klémens,"
+      },
+      {
+        "pt": "Virgem fiel,",
+        "la": "Virgo fidelis,",
+        "pr": "Vírdjo fidélis,"
+      },
+      {
+        "pt": "Espelho de justiça,",
+        "la": "Speculum iustitiae,",
+        "pr": "Spékulum iustítsie,"
+      },
+      {
+        "pt": "Sede da sabedoria,",
+        "la": "Sedes sapientiae,",
+        "pr": "Sédes sapiéntsie,"
+      },
+      {
+        "pt": "Causa da nossa alegria,",
+        "la": "Causa nostrae laetitiae,",
+        "pr": "Káuza nóstre letítsie,"
+      },
+      {
+        "pt": "Vaso espiritual,",
+        "la": "Vas spirituale,",
+        "pr": "Vas spirituále,"
+      },
+      {
+        "pt": "Vaso honorífico,",
+        "la": "Vas honorabile,",
+        "pr": "Vas onorábile,"
+      },
+      {
+        "pt": "Vaso insigne de devoção,",
+        "la": "Vas insigne devotionis,",
+        "pr": "Vas insínhe devotsiónis,"
+      },
+      {
+        "pt": "Rosa mística,",
+        "la": "Rosa mystica,",
+        "pr": "Róza místika,"
+      },
+      {
+        "pt": "Torre de Davi,",
+        "la": "Turris Davidica,",
+        "pr": "Túrris Davídika,"
+      },
+      {
+        "pt": "Torre de marfim,",
+        "la": "Turris eburnea,",
+        "pr": "Túrris ebúrnea,"
+      },
+      {
+        "pt": "Casa de ouro,",
+        "la": "Domus aurea,",
+        "pr": "Dómus áurea,"
+      },
+      {
+        "pt": "Arca da aliança,",
+        "la": "Foederis arca,",
+        "pr": "Féderis árka,"
+      },
+      {
+        "pt": "Porta do céu,",
+        "la": "Ianua caeli,",
+        "pr": "Iánua tchéli,"
+      },
+      {
+        "pt": "Estrela da manhã,",
+        "la": "Stella matutina,",
+        "pr": "Stélla matutína,"
+      },
+      {
+        "pt": "Saúde dos enfermos,",
+        "la": "Salus infirmorum,",
+        "pr": "Sálus infirmórum,"
+      },
+      {
+        "pt": "Refúgio dos pecadores,",
+        "la": "Refugium peccatorum,",
+        "pr": "Refúdjium pekkatórum,"
+      },
+      {
+        "pt": "Conforto dos migrantes,",
+        "la": "Solacium migrantium,",
+        "pr": "Solátsium migrántsium,"
+      },
+      {
+        "pt": "Consoladora dos aflitos,",
+        "la": "Consolatrix afflictorum,",
+        "pr": "Konsolátriks afliktórum,"
+      },
+      {
+        "pt": "Auxílio dos cristãos,",
+        "la": "Auxilium Christianorum,",
+        "pr": "Auksílium Kristianórum,"
+      },
+      {
+        "pt": "Rainha dos Anjos,",
+        "la": "Regina Angelorum,",
+        "pr": "Redjína Andjelórum,"
+      },
+      {
+        "pt": "Rainha dos Patriarcas,",
+        "la": "Regina Patriarcharum,",
+        "pr": "Redjína Patriarkárum,"
+      },
+      {
+        "pt": "Rainha dos Profetas,",
+        "la": "Regina Prophetarum,",
+        "pr": "Redjína Profetárum,"
+      },
+      {
+        "pt": "Rainha dos Apóstolos,",
+        "la": "Regina Apostolorum,",
+        "pr": "Redjína Apostolórum,"
+      },
+      {
+        "pt": "Rainha dos Mártires,",
+        "la": "Regina Martyrum,",
+        "pr": "Redjína Mártirum,"
+      },
+      {
+        "pt": "Rainha dos Confessores,",
+        "la": "Regina Confessorum,",
+        "pr": "Redjína Konfessórum,"
+      },
+      {
+        "pt": "Rainha das Virgens,",
+        "la": "Regina Virginum,",
+        "pr": "Redjína Vírdjinum,"
+      },
+      {
+        "pt": "Rainha de todos os Santos,",
+        "la": "Regina Sanctorum omnium,",
+        "pr": "Redjína Sanktórum ómnium,"
+      },
+      {
+        "pt": "Rainha concebida sem pecado original,",
+        "la": "Regina sine labe originali concepta,",
+        "pr": "Redjína síne lábe oridjinále kontchépta,"
+      },
+      {
+        "pt": "Rainha assunta ao céu,",
+        "la": "Regina in caelum assumpta,",
+        "pr": "Redjína in tchélum assúmpta,"
+      },
+      {
+        "pt": "Rainha do sacratíssimo Rosário,",
+        "la": "Regina sacratissimi Rosarii,",
+        "pr": "Redjína sakratíssimi Rozárii,"
+      },
+      {
+        "pt": "Rainha da família,",
+        "la": "Regina familiae,",
+        "pr": "Redjína famílie,"
+      },
+      {
+        "pt": "Rainha da paz,",
+        "la": "Regina pacis,",
+        "pr": "Redjína pátchis,"
+      },
+      {
+        "pt": "Cordeiro de Deus, que tirais o pecado do mundo, perdoai-nos, Senhor.",
+        "la": "Agnus Dei, qui tollis peccata mundi, parce nobis, Domine.",
+        "pr": "Ánhus Déi, kui tóllis pekkáta múndi, pártche nóbis, Dómine."
+      },
+      {
+        "pt": "Cordeiro de Deus, que tirais o pecado do mundo, ouvi-nos, Senhor.",
+        "la": "Agnus Dei, qui tollis peccata mundi, exaudi nos, Domine.",
+        "pr": "Ánhus Déi, kui tóllis pekkáta múndi, eksáudi nos, Dómine."
+      },
+      {
+        "pt": "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.",
+        "la": "Agnus Dei, qui tollis peccata mundi, miserere nobis.",
+        "pr": "Ánhus Déi, kui tóllis pekkáta múndi, mizerére nóbis."
+      },
+      {
+        "pt": "Rogai por nós, santa Mãe de Deus.",
+        "la": "Ora pro nobis, sancta Dei Genetrix.",
+        "pr": "Óra pro nóbis, sánkta Déi Djenétriks.",
+        "vr": "V"
+      },
+      {
+        "pt": "Para que sejamos dignos das promessas de Cristo.",
+        "la": "Ut digni efficiamur promissionibus Christi.",
+        "pr": "Ut dínhi effitchiámur promissiónibus Krísti.",
+        "vr": "R"
+      },
+      {
+        "pt": "Oremos.",
+        "la": "Oremus.",
+        "pr": "Orémus."
+      },
+      {
+        "pt": "Concedei a vossos servos, nós vos pedimos, Senhor Deus, perpétua saúde de alma e de corpo;",
+        "la": "Concede nos famulos tuos, quaesumus, Domine Deus, perpetua mentis et corporis sanitate gaudere:",
+        "pr": "Kontchéde nos fámulos túos, kuézumus, Dómine Déus, perpétua méntis et kórporis sanitáte gaudére:"
+      },
+      {
+        "pt": "e, pela gloriosa intercessão da bem-aventurada sempre Virgem Maria,",
+        "la": "et gloriosa beatae Mariae semper Virginis intercessione,",
+        "pr": "et glorióza beáte Maríe sémper Vírdjinis intertchessióne,"
+      },
+      {
+        "pt": "livrai-nos da presente tristeza e dai-nos gozar da eterna alegria.",
+        "la": "a praesenti liberari tristitia, et aeterna perfrui laetitia.",
+        "pr": "a prezénti liberári tristítsia, et etérna pérfrui letítsia."
+      },
+      {
+        "pt": "Por Cristo, Senhor nosso. Amém.",
+        "la": "Per Christum Dominum nostrum. Amen.",
+        "pr": "Per Krístum Dóminum nóstrum. Ámen."
       }
     ]
   }

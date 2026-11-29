@@ -118,6 +118,24 @@ main {
 .verso .la { color: var(--latim); font-style: italic; margin-top: .15rem; }
 .verso .pr { color: var(--pronuncia); font-size: .92em; margin-top: .1rem; letter-spacing: .01em; }
 
+/* versículo e resposta */
+.verso.com-vr { position: relative; padding-left: 1.6rem; }
+.vr {
+  position: absolute;
+  left: 0;
+  top: .05em;
+  color: var(--pronuncia);
+  font-size: 1.05em;
+}
+
+/* indicações (rubricas) */
+.rubrica {
+  margin: -.4rem 0 1.6rem;
+  color: var(--suave);
+  font-style: italic;
+  font-size: .85em;
+}
+
 /* ligadura entre palavras ditas juntas */
 .liga {
   display: inline-block;
