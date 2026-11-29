@@ -3426,5 +3426,37 @@ const ORACOES = [
         "pr": "Iézu, kuem velátum nunk‿aspítchio,\nóro fíat íllud kuod tam sítsio:\nut te reveláta tchérnens fátchie,\nvízu sim beátus túe glórie.\nÁmen."
       }
     ]
+  },
+  {
+    "id": "jesus-crucificado",
+    "titulo": "Oração a Jesus Crucificado",
+    "tituloLatim": "En ego, o bone et dulcissime Iesu",
+    "versos": [
+      {
+        "pt": "Eis-me aqui, ó bom e dulcíssimo Jesus! De joelhos ante a vossa divina presença eu vos peço e suplico, com todo fervor de minha alma,",
+        "la": "En ego, o bone et dulcissime Iesu, ante conspectum tuum genibus me provolvo, ac maximo animi ardore te oro atque obtestor,",
+        "pr": "En‿égo, o bóne‿et dultchíssime Iézu, ánte konspéktum túum djénibus me provólvo, ak máksimo ánimi ardóre te óro‿átkue obtéstor,"
+      },
+      {
+        "pt": "que vos digneis gravar em meu coração os mais vivos sentimentos de fé, de esperança e de caridade, de verdadeiro arrependimento de meus pecados e vontade firmíssima de me emendar,",
+        "la": "ut meum in cor vividos fidei, spei et caritatis sensus, atque veram peccatorum meorum paenitentiam, eaque emendandi firmissimam voluntatem velis imprimere;",
+        "pr": "ut méum in kor vívidos fídei, spéi‿et karitátis sénsus, átkue véram pekkatórum meórum peniténtsiam, eákue emendándi firmíssimam voluntátem vélis imprímere;"
+      },
+      {
+        "pt": "enquanto com sincero afeto e íntima dor de coração considero e medito em vossas cinco chagas,",
+        "la": "dum magno animi affectu et dolore tua quinque vulnera mecum ipse considero ac mente contemplor,",
+        "pr": "dum mánho ánimi afféktu‿et dolóre túa kuínkue vúlnera mékum ípse konsídero‿ak ménte kontémplor,"
+      },
+      {
+        "pt": "tendo bem presentes aquelas palavras que o Profeta Davi já dizia de Vós, ó bom Jesus:",
+        "la": "illud prae oculis habens, quod iam in ore ponebat tuo David propheta de te, o bone Iesu:",
+        "pr": "íllud pre‿ókulis ábens, kuod iam in‿óre ponébat túo Dávid proféta de te, o bóne Iézu:"
+      },
+      {
+        "pt": "“Transpassaram minhas mãos e meus pés, e contaram todos os meus ossos” (cf. Sl 22,16b-17b).",
+        "la": "“Foderunt manus meas et pedes meos: dinumeraverunt omnia ossa mea.”",
+        "pr": "Fodérunt mánus méas et pédes méos: dinumeravérunt ómnia óssa méa."
+      }
+    ]
   }
 ];
