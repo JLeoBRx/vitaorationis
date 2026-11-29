@@ -2764,6 +2764,9 @@ const ORACOES = [
         "incluir": "gloria"
       },
       {
+        "rotulo": "Ó meu Jesus"
+      },
+      {
         "pt": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno; levai as almas todas para o céu e socorrei principalmente as que mais precisarem da vossa misericórdia.",
         "la": "O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, perduc in caelum omnes animas, praesertim illas quae misericordiae tuae maxime indigent.",
         "pr": "O mi Iézu, dimítte nóbis débita nóstra, líbera nos ab‿ínhe inférni, perdúk in tchélum ómnes ánimas, prezértim íllas kue mizerikórdie túe máksime indídjent."
