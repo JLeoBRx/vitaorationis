@@ -11,6 +11,8 @@
  *   - \n quebra a linha (usado nos hinos)
  *   - vr: "V" ou "R" marca versículo (℣) e resposta (℟)
  *   - { rubrica: "…" } é uma indicação, não rezada em três línguas
+ *   - { secao: "…", secaoLatim: "…" } é um subtítulo dentro da oração
+ *   - nota: frase opcional sob o título (origem da oração)
  *   - o sinal ‿ junta palavras que se dizem numa emissão só: "kui‿és"
  *
  * Regras de pronúncia usadas (latim eclesiástico, à italiana):
@@ -863,6 +865,397 @@ const ORACOES = [
         "pt": "Por Cristo, Senhor nosso. Amém.",
         "la": "Per Christum Dominum nostrum. Amen.",
         "pr": "Per Krístum Dóminum nóstrum. Ámen."
+      }
+    ]
+  },
+  {
+    "id": "coroinha",
+    "titulo": "Coroinha de Nossa Senhora",
+    "tituloLatim": "Corona Parva B. M. V.",
+    "nota": "Do Tratado da Verdadeira Devoção à Santíssima Virgem, de São Luís Maria Grignion de Montfort",
+    "versos": [
+      {
+        "pt": "Concedei-me que Vos louve, Virgem Sagrada.",
+        "la": "Dignare me laudare te, Virgo sacrata.",
+        "pr": "Dinháre me laudáre te, Vírdjo sakráta.",
+        "vr": "V"
+      },
+      {
+        "pt": "Dai-me valor contra os vossos inimigos.",
+        "la": "Da mihi virtutem contra hostes tuos.",
+        "pr": "Da míki virtútem kóntra óstes túos.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Credo…"
+      },
+      {
+        "secao": "I · Coroa de Excelência",
+        "secaoLatim": "Corona Excellentiae"
+      },
+      {
+        "rubrica": "Pai Nosso…"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Sois Bem-aventurada, Virgem Maria, que levastes em vosso seio o Senhor, Criador do mundo; destes à luz a Quem Vos formou, e sois Virgem perpétua.",
+        "la": "Beata es, Virgo Maria, quae Dominum portasti, Creatorem mundi; genuisti qui te fecit, et in aeternum permanes Virgo.",
+        "pr": "Beáta‿es, Vírdjo María, kue Dóminum portásti, Kreatórem múndi; djenuísti kui te fétchit, et‿in etérnum permánes Vírdjo."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Ó Santa e imaculada virgindade, não sei com que louvores Vos possa exaltar; pois quem os céus não puderam conter, Vós O levastes em vosso seio.",
+        "la": "O sancta et immaculata virginitas, quibus te laudibus efferam nescio: quia quem caeli capere non poterant, tuo gremio contulisti.",
+        "pr": "O sánkta‿et immakuláta virdjínitas, kuíbus te láudibus éfferam néchio: kuía kuem tchéli kápere non póterant, túo grémio kontulísti."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Sois toda formosa, Virgem Maria, e não há mancha original em vós.",
+        "la": "Tota pulchra es, Virgo Maria, et macula originalis non est in te.",
+        "pr": "Tóta púlkra‿es, Vírdjo María, et mákula oridjinális non‿est‿in te."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Possuís, ó Virgem Maria, tantos privilégios, quantas são as estrelas no céu.",
+        "la": "Plura habes, o Virgo, privilegia quam sidera caelum.",
+        "pr": "Plúra‿ábes, o Vírdjo, privilédjia kuam sídera tchélum."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Glória ao Pai…"
+      },
+      {
+        "secao": "II · Coroa de Poder",
+        "secaoLatim": "Corona Potentiae"
+      },
+      {
+        "rubrica": "Pai Nosso…"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, imperatriz do céu, conduzi-nos convosco aos gozos do paraíso.",
+        "la": "Gloria tibi, imperatrix caelorum: duc nos tecum ad gaudia paradisi.",
+        "pr": "Glória tíbi, imperátriks tchelórum: duk nos tékum ad gáudia paradízi."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, tesoureira das graças do Senhor, dai-nos parte no vosso tesouro.",
+        "la": "Gloria tibi, thesauraria gratiarum Domini: fac nos participes thesauri tui.",
+        "pr": "Glória tíbi, tezaurária gratsiárum Dómini: fak nos partítchipes tezáuri túi."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, medianeira entre Deus e os homens, tornai-nos propício o Todo-poderoso.",
+        "la": "Gloria tibi, mediatrix inter Deum et hominem: fac nobis propitium Omnipotentem.",
+        "pr": "Glória tíbi, mediátriks ínter Déum et‿óminem: fak nóbis propítsium Omnipoténtem."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, que esmagais as heresias e o demônio: sede nossa guia piedosa.",
+        "la": "Gloria tibi, quae haereses et daemones conteris: esto nobis pia dux.",
+        "pr": "Glória tíbi, kue érezes et démones kónteris: ésto nóbis pía duks."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Glória ao Pai…"
+      },
+      {
+        "secao": "III · Coroa de Bondade",
+        "secaoLatim": "Corona Bonitatis"
+      },
+      {
+        "rubrica": "Pai Nosso…"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, refúgio dos pecadores; intercedei por nós junto do Senhor.",
+        "la": "Gloria tibi, refugium peccatorum: intercede pro nobis ad Dominum.",
+        "pr": "Glória tíbi, refúdjium pekkatórum: intertchéde pro nóbis ad Dóminum."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, Mãe dos órfãos; fazei que nos seja propício o Pai Todo-Poderoso.",
+        "la": "Gloria tibi, orphanorum mater: fac nobis propitium Patrem omnipotentem.",
+        "pr": "Glória tíbi, orfanórum máter: fak nóbis propítsium Pátrem omnipoténtem."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, alegria dos justos; conduzi-nos convosco às alegrias do céu.",
+        "la": "Gloria tibi, laetitia iustorum: duc nos tecum ad gaudia caeli.",
+        "pr": "Glória tíbi, letítsia iustórum: duk nos tékum ad gáudia tchéli."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Ave Maria…"
+      },
+      {
+        "pt": "Glória a Vós, nossa auxiliadora mui prestimosa na vida e na morte; conduzi-nos convosco para o reino do céu.",
+        "la": "Gloria tibi, in vita et in morte promptissima adiutrix: duc nos tecum ad regnum caeli.",
+        "pr": "Glória tíbi, in víta‿et‿in mórte promptíssima adiútriks: duk nos tékum ad rénhum tchéli."
+      },
+      {
+        "pt": "Alegrai-Vos, Virgem Maria.",
+        "la": "Gaude, Maria Virgo.",
+        "pr": "Gáude, María Vírdjo.",
+        "vr": "V"
+      },
+      {
+        "pt": "Alegrai-Vos mil vezes.",
+        "la": "Gaude millies.",
+        "pr": "Gáude míllies.",
+        "vr": "R"
+      },
+      {
+        "rubrica": "Glória ao Pai…"
+      },
+      {
+        "secao": "Oração final",
+        "secaoLatim": "Oratio"
+      },
+      {
+        "pt": "Oremos.",
+        "la": "Oremus.",
+        "pr": "Orémus."
+      },
+      {
+        "pt": "Ave, Maria, Filha de Deus Pai;\nAve, Maria, Mãe de Deus Filho;",
+        "la": "Ave, Maria, Filia Dei Patris;\nAve, Maria, Mater Dei Filii;",
+        "pr": "Áve, María, Fília Déi Pátris;\nÁve, María, Máter Déi Fílii;"
+      },
+      {
+        "pt": "Ave, Maria, Esposa do Espírito Santo;\nAve, Maria, templo da Santíssima Trindade;",
+        "la": "Ave, Maria, Sponsa Spiritus Sancti;\nAve, Maria, Templum totius Trinitatis;",
+        "pr": "Áve, María, Spónsa Spíritus Sánkti;\nÁve, María, Témplum totsíus Trinitátis;"
+      },
+      {
+        "pt": "Ave, Maria, Senhora minha, meu bem, meu amor, Rainha do meu coração,",
+        "la": "Ave, Maria, Domina mea, bonum meum, dilectio mea, regina cordis mei,",
+        "pr": "Áve, María, Dómina méa, bónum méum, diléktsio méa, redjína kórdis méi,"
+      },
+      {
+        "pt": "Mãe, vida, doçura e esperança minha mui querida, meu coração e minha alma.",
+        "la": "mater, vita, dulcedo et spes mea carissima, cor meum et anima mea!",
+        "pr": "máter, víta, dultchédo‿et spes méa karíssima, kor méum et‿ánima méa!"
+      },
+      {
+        "pt": "Sou todo vosso, e tudo o que possuo é vosso, ó Virgem sobre todos bendita.",
+        "la": "Sum totus tuus, et omnia mea tua sunt, o Virgo super omnia benedicta.",
+        "pr": "Sum tótus túus, et‿ómnia méa túa sunt, o Vírdjo súper ómnia benedíkta."
+      },
+      {
+        "pt": "Esteja, pois, em mim a vossa alma para engrandecer o Senhor;",
+        "la": "Sit ergo in me anima tua ut magnificet Dominum;",
+        "pr": "Sit‿érgo‿in me ánima túa ut manhífitchet Dóminum;"
+      },
+      {
+        "pt": "esteja em mim vosso espírito para rejubilar em Deus.",
+        "la": "sit in me spiritus tuus ut exsultet in Deo.",
+        "pr": "sit‿in me spíritus túus ut eksúltet‿in Déo."
+      },
+      {
+        "pt": "Colocai-Vos, ó Virgem fiel, como selo sobre o meu coração,",
+        "la": "Pone te, o Virgo fidelis, ut signaculum super cor meum,",
+        "pr": "Póne te, o Vírdjo fidélis, ut sinhákulum súper kor méum,"
+      },
+      {
+        "pt": "para que, em Vós e por Vós, seja eu achado fiel a Deus.",
+        "la": "ut in te et per te Deo fidelis inveniar.",
+        "pr": "ut‿in te‿et per te Déo fidélis invéniar."
+      },
+      {
+        "pt": "Concedei, ó Mãe de misericórdia, que me encontre no número daqueles",
+        "la": "Da, o Mater misericordiae, ut inter illos numerer",
+        "pr": "Da, o Máter mizerikórdie, ut‿ínter íllos númerer"
+      },
+      {
+        "pt": "que amais, ensinais, guiais, sustentais e protegeis como filhos.",
+        "la": "quos tamquam filios amas, doces, dirigis, foves et protegis.",
+        "pr": "kuos támkuam fílios ámas, dótches, díridjis, fóves et prótedjis."
+      },
+      {
+        "pt": "Fazei que, por vosso amor, despreze todas as consolações da terra e aspire só às celestes;",
+        "la": "Fac ut amore tui despiciam omnes terrenas consolationes et solis caelestibus inhaeream,",
+        "pr": "Fak ut‿amóre túi despítchiam ómnes terrénas konsolatsiónes et sólis tcheléstibus inéream,"
+      },
+      {
+        "pt": "até que, para glória do Pai, Jesus Cristo, vosso Filho, seja formado em mim, pelo Espírito Santo, vosso Esposo fidelíssimo, e por Vós, sua Esposa mui fiel.",
+        "la": "donec per Spiritum Sanctum, fidelissimum Sponsum tuum, et per te, fidelissimam ipsius sponsam, formetur in me Iesus Christus ad gloriam Patris.",
+        "pr": "dónek per Spíritum Sánktum, fidelíssimum Spónsum túum, et per te, fidelíssimam ipsíus spónsam, formétur‿in me Iézus Krístus ad glóriam Pátris."
+      },
+      {
+        "pt": "Assim seja.",
+        "la": "Amen.",
+        "pr": "Ámen."
+      },
+      {
+        "secao": "À vossa proteção",
+        "secaoLatim": "Sub tuum praesidium"
+      },
+      {
+        "pt": "À vossa proteção recorremos, santa Mãe de Deus;",
+        "la": "Sub tuum praesidium confugimus, sancta Dei Genetrix;",
+        "pr": "Sub túum prezídium konfúdjimus, sánkta Déi Djenétriks;"
+      },
+      {
+        "pt": "não desprezeis as nossas súplicas em nossas necessidades;",
+        "la": "nostras deprecationes ne despicias in necessitatibus;",
+        "pr": "nóstras deprekatsiónes ne despítchias‿in netchessitátibus;"
+      },
+      {
+        "pt": "mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita. Amém.",
+        "la": "sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta. Amen.",
+        "pr": "sed‿a perículis kúnktis líbera nos sémper, Vírdjo glorióza‿et benedíkta. Ámen."
       }
     ]
   }

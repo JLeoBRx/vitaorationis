@@ -20,6 +20,7 @@
   const SINAL = { V: "℣", R: "℟" };
 
   function verso(v) {
+    if (v.secao) return `<h3 class="secao">${esc(v.secao)}<span lang="la">${esc(v.secaoLatim || "")}</span></h3>`;
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `
@@ -43,6 +44,7 @@
         <span class="seta" aria-hidden="true">›</span>
       </button>
       <div class="corpo" id="corpo-${o.id}" hidden>
+        ${o.nota ? `<p class="nota">${esc(o.nota)}</p>` : ""}
         ${o.versos.map(verso).join("")}
       </div>
     </section>`).join("");

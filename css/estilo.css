@@ -136,6 +136,27 @@ main {
   font-size: .85em;
 }
 
+/* subtítulos e nota de origem */
+.secao {
+  margin: 2.2rem 0 1.2rem;
+  font-weight: normal;
+  font-size: 1.05em;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  border-top: 1px solid var(--linha);
+  padding-top: 1.2rem;
+}
+.secao span {
+  display: block;
+  margin-top: .2rem;
+  color: var(--latim);
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: .85em;
+}
+.nota { margin: 0 0 1.6rem; color: var(--suave); font-style: italic; font-size: .85em; }
+
 /* ligadura entre palavras ditas juntas */
 .liga {
   display: inline-block;
