@@ -197,6 +197,10 @@ main {
 }
 .misterio { margin: .3rem 0 0; font-size: 1.15em; }
 
+/* textos explicativos e meditações (só em português) */
+.explica { color: var(--suave); font-size: .9em; line-height: 1.55; margin: 0 0 1rem; }
+.meditacao { margin: .7rem 0 0; line-height: 1.55; font-size: .95em; color: var(--texto); opacity: .9; }
+
 /* ---------- página "Como ler" ---------- */
 .fonte button.ativo { color: var(--latim); border-color: var(--latim); }
 .como-ler { line-height: 1.55; }

@@ -47,6 +47,7 @@
     return `<div class="dezena">
       <h4>${esc(v.ordem)}</h4>
       <p class="misterio">${esc(v.misterio)}</p>
+      ${v.meditacao ? `<p class="meditacao">${esc(v.meditacao)}</p>` : ""}
       ${o.dezena.map((w, j) => verso(w, j, o)).join("")}
     </div>`;
   }
@@ -58,6 +59,7 @@
     if (v.intencao) return intencaoDoMes();
     if (v.incluir) return incluida(v);
     if (v.misterio) return dezena(v, o);
+    if (v.texto) return `<p class="explica">${esc(v.texto)}</p>`;
     if (v.rotulo) return `<p class="rotulo">${esc(v.rotulo)}</p>`;
     if (v.rubrica && v.vezes === true) return `<p class="rubrica vezes">${esc(v.rubrica)}</p>`;
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;

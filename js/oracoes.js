@@ -17,6 +17,8 @@
  *   - { misterio: "título", ordem: "1º Mistério Gozoso" } é uma dezena do Rosário
  *   - { rotulo: "…" } pequeno título (ex.: "Nas contas grandes")
  *   - { rubrica: "(10 vezes)", vezes: true } indicação de repetição
+ *   - { texto: "…" } parágrafo explicativo só em português
+ *   - meditacao (dentro de uma dezena) é lida só em português
  *   - nota: frase opcional sob o título (origem da oração)
  *   - o sinal ‿ junta palavras que se dizem numa emissão só: "kui‿és"
  *
@@ -3456,6 +3458,133 @@ const ORACOES = [
         "pt": "“Transpassaram minhas mãos e meus pés, e contaram todos os meus ossos” (cf. Sl 22,16b-17b).",
         "la": "“Foderunt manus meas et pedes meos: dinumeraverunt omnia ossa mea.”",
         "pr": "Fodérunt mánus méas et pédes méos: dinumeravérunt ómnia óssa méa."
+      }
+    ]
+  },
+  {
+    "id": "coroa-franciscana",
+    "titulo": "Coroa Franciscana",
+    "tituloLatim": "Corona Septem Gaudiorum B. M. V.",
+    "nota": "Coroa das Sete Alegrias de Nossa Senhora. O latim do Cântico e do Oferecimento é tradução do português.",
+    "dezena": [
+      {
+        "incluir": "pai-nosso"
+      },
+      {
+        "incluir": "ave-maria",
+        "vezes": "10 vezes"
+      },
+      {
+        "incluir": "gloria"
+      }
+    ],
+    "versos": [
+      {
+        "texto": "A Coroa das Sete Alegrias de Nossa Senhora também é chamada de Rosário Franciscano. A espiritualidade de São Francisco canta os louvores a Deus por tudo de bom que o Senhor nos faz. Na Coroa Franciscana, celebramos as grandes alegrias da Virgem Maria. São sete alegrias, e rezamos um Pai Nosso, dez Ave-Marias e um Glória ao Pai para cada alegria de Nossa Senhora."
+      },
+      {
+        "texto": "Existe uma tradição segundo a qual Nossa Senhora, antes de sua Assunção ao Céu, teria vivido 72 anos nesta terra. Por isso, na Coroa Franciscana rezam-se duas Ave-Marias antes das sete dezenas, completando assim uma Ave-Maria para cada ano de vida de Nossa Senhora."
+      },
+      {
+        "secao": "Início",
+        "secaoLatim": "Initium"
+      },
+      {
+        "rotulo": "Cântico"
+      },
+      {
+        "pt": "Virgem santa e imaculada, não há palavras dignas do vosso louvor:\npor vós, recebemos o Salvador do mundo, Jesus Cristo, nosso Senhor.",
+        "la": "Sancta et immaculata Virgo, nulla verba laude tua digna sunt:\nper te recepimus Salvatorem mundi, Iesum Christum, Dominum nostrum.",
+        "pr": "Sánkta‿et immakuláta Vírdjo, núlla vérba láude túa dínha sunt:\nper te retchépimus Salvatórem múndi, Iézum Krístum, Dóminum nóstrum."
+      },
+      {
+        "rotulo": "Oferecimento"
+      },
+      {
+        "pt": "Ó piedosíssima Virgem Maria, purificai nossos lábios e nossos corações, para que possamos, dignamente, recitar a coroa de vossas alegrias.",
+        "la": "O piissima Virgo Maria, munda labia et corda nostra, ut coronam gaudiorum tuorum digne recitare valeamus.",
+        "pr": "O piíssima Vírdjo María, múnda lábia‿et kórda nóstra, ut korónam gaudiórum tuórum dínhe retchitáre valeámus."
+      },
+      {
+        "pt": "Nós vo-la oferecemos, para gloriar-vos, para implorar vosso auxílio, pelas necessidades da Igreja e de nosso País, para satisfazer em tudo a justiça divina.",
+        "la": "Eam tibi offerimus ad te glorificandam, ad auxilium tuum implorandum, pro necessitatibus Ecclesiae et patriae nostrae, et ut divinae iustitiae in omnibus satisfaciamus.",
+        "pr": "Éam tíbi offérimus ad te glorifikándam, ad‿auksílium túum implorándum, pro netchessitátibus Eklézie‿et pátrie nóstre, et ut divíne iustítsie‿in ómnibus satisfatchiámus."
+      },
+      {
+        "pt": "Nós nos unimos a todas as intenções do Sagrado Coração de Jesus e do vosso Coração Imaculado.",
+        "la": "Omnibus intentionibus Sacri Cordis Iesu et Immaculati Cordis tui nos coniungimus.",
+        "pr": "Ómnibus intentsiónibus Sákri Kórdis Iézu‿et Immakuláti Kórdis túi nos koniúndjimus."
+      },
+      {
+        "incluir": "credo"
+      },
+      {
+        "incluir": "pai-nosso"
+      },
+      {
+        "incluir": "ave-maria",
+        "vezes": "2 vezes"
+      },
+      {
+        "secao": "As Sete Alegrias",
+        "secaoLatim": "Septem Gaudia"
+      },
+      {
+        "rubrica": "Em cada alegria: Pai Nosso, 10 Ave-Marias e Glória ao Pai, sem a jaculatória “Ó meu Jesus…”."
+      },
+      {
+        "misterio": "A Anunciação pelo Anjo Gabriel",
+        "ordem": "Primeira Alegria de Maria",
+        "meditacao": "Saudamos-te como o Anjo Gabriel: “Ave Maria, cheia de graça, o Senhor está contigo…”. E logo te disse: “…Conceberás em teu seio e darás à luz um filho, a quem porás o nome de Jesus”, seguido da tua aceitação: “Eis aqui a escrava do Senhor, faça-se em mim segundo a vossa palavra”. Assim nos mostraste o caminho a seguir: aceitar a nossa vida como Deus nos apresenta cada dia, vivendo com amor tanto as alegrias como as dificuldades. Como o fez São Francisco, quando aceita docilmente sua missão, respondendo com todo o seu ser ao chamamento de Jesus."
+      },
+      {
+        "misterio": "A Visita a sua prima Isabel",
+        "ordem": "Segunda Alegria de Maria",
+        "meditacao": "Recordamos contigo quando, em Judá, foste à casa de Zacarias e saudaste Isabel. Ela, ao ouvir-te, ficou cheia do Espírito Santo, e o menino saltou no seu ventre. Recebemos-te como o fez Santa Isabel: “Bendita sois vós entre todas as mulheres e bendito é o fruto de vosso ventre, Jesus”. Rogamos-te que venhas sempre visitar-nos, para nos trazeres Jesus e o seu Santo Espírito. Como Francisco, que te nomeou Advogada da família Franciscana, e para assim realizares vossa missão de tutora, vos pedimos: rogai por nós."
+      },
+      {
+        "misterio": "O Nascimento de Jesus em Belém",
+        "ordem": "Terceira Alegria de Maria",
+        "meditacao": "Contigo, Maria, e com São José, alegramo-nos por este presente que nos destes, nesta noite de paz e amor. Com os anjos e pastores digamos: “Glória a Deus nas alturas e na terra paz aos homens de boa vontade”. E, como Francisco, revivamos a maravilhosa cena do nascimento de Jesus, enchamos nosso coração de alegria e amor, repartindo-o com todos."
+      },
+      {
+        "misterio": "A Adoração dos Reis Magos",
+        "ordem": "Quarta Alegria de Maria",
+        "meditacao": "Vemos com alegria que três sábios acreditam e com humildade adoram o Menino Deus, oferecendo-lhe ouro, incenso e mirra, como homenagem e reconhecimento ao Rei, ao Deus e ao homem. Nós, junto aos reis, queremos adorar o vosso Filho Divino e render-lhe homenagem com nossas orações. Como Francisco, queremos estar alegres, jubilosos, e adorar a Deus que se fez carne e habitou entre nós!"
+      },
+      {
+        "misterio": "Maria e José encontram Jesus no Templo",
+        "ordem": "Quinta Alegria de Maria",
+        "meditacao": "Que alegria sentimos contigo ao encontrar Jesus e poder abraçá-lo, como vós o encontrastes no Templo! Queremos repetir como São Francisco, que, regozijado, dizia: “É isto mesmo que eu buscava, é isto o que deseja meu coração”. Maria, quando nos sentirmos perdidos, longe de Jesus, ajudai-nos a encontrá-lo dentro de nós e em toda a criação, como o refletia Francisco no Cântico das Criaturas."
+      },
+      {
+        "misterio": "Maria vê Jesus Ressuscitado",
+        "ordem": "Sexta Alegria de Maria",
+        "meditacao": "Contigo, Maria, nos alegramos por Cristo ressuscitado, luz “que ilumina todo homem que vem a este mundo”. Ele é o caminho, a verdade e a vida. Como Francisco, queremos encher-nos de amor por vosso Filho e sempre dizer: “Senhor meu e Deus meu”. “Meu Deus e meu tudo!”"
+      },
+      {
+        "misterio": "A Assunção de Maria e sua Coroação",
+        "ordem": "Sétima Alegria de Maria",
+        "meditacao": "Que alegria sentimos contigo, Maria, porque, elevada ao céu, estás junto a vosso Filho amado; sois Corredentora, intercessora e auxiliadora nossa. Tu, humilde mortal, agora Rainha dos céus e da terra, mostras-nos o caminho, e vos dizemos: “Ó Maria, Mãe minha, eu vos dou meu coração”. Como Francisco, esperamos receber a coroa da Vida."
+      },
+      {
+        "secao": "Oração final",
+        "secaoLatim": "Memorare"
+      },
+      {
+        "pt": "Lembrai-vos, ó puríssima Virgem Maria, que nunca se ouviu dizer que algum daqueles que tenha recorrido à Vossa proteção, implorado a Vossa assistência e reclamado o Vosso socorro, fosse por Vós desamparado.",
+        "la": "Memorare, o piissima Virgo Maria, non esse auditum a saeculo, quemquam ad tua currentem praesidia, tua implorantem auxilia, tua petentem suffragia, esse derelictum.",
+        "pr": "Memoráre, o piíssima Vírdjo María, non ésse audítum a sékulo, kuémkuam ad túa kurréntem prezídia, túa implorántem auksília, túa peténtem suffrádjia, ésse derelíktum."
+      },
+      {
+        "pt": "Animado eu, pois, de igual confiança, a Vós, Virgem entre todas singular, como a Mãe recorro, de Vós me valho, e, gemendo sob o peso dos meus pecados, me prostro aos Vossos pés.",
+        "la": "Ego tali animatus confidentia, ad te, Virgo virginum, Mater, curro, ad te venio, coram te gemens peccator assisto.",
+        "pr": "Égo táli animátus konfidéntsia, ad te, Vírdjo vírdjinum, Máter, kúrro, ad te vénio, kóram te djémens pekkátor assísto."
+      },
+      {
+        "pt": "Não desprezeis as minhas súplicas, ó Mãe do Filho de Deus humanado, mas dignai-Vos de as ouvir propícia e de me alcançar o que Vos rogo. Amém.",
+        "la": "Noli, Mater Verbi, verba mea despicere, sed audi propitia et exaudi. Amen.",
+        "pr": "Nóli, Máter Vérbi, vérba méa despítchere, sed áudi propítsia‿et eksáudi. Ámen."
       }
     ]
   }
