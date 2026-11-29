@@ -3383,5 +3383,48 @@ const ORACOES = [
         "pr": "Ámen."
       }
     ]
+  },
+  {
+    "id": "adoro-te",
+    "titulo": "Adoro te devote",
+    "tituloLatim": "Adoro te devote, latens Deitas",
+    "nota": "Santo Tomás de Aquino",
+    "versos": [
+      {
+        "pt": "Eu vos adoro devotamente, ó Divindade escondida,\nque verdadeiramente oculta-se sob estas aparências.\nA Vós, meu coração submete-se todo por inteiro,\nporque, vos contemplando, tudo desfalece.",
+        "la": "Adoro te devote, latens Deitas,\nquae sub his figuris vere latitas:\ntibi se cor meum totum subiicit,\nquia te contemplans totum deficit.",
+        "pr": "Adóro te devóte, látens Déitas,\nkue sub is figúris vére látitas:\ntíbi se kor méum tótum subíitchit,\nkuía te kontémplans tótum défitchit."
+      },
+      {
+        "pt": "A vista, o tato, o gosto falham com relação a Vós,\nmas, somente em vos ouvir, em tudo creio.\nCreio em tudo aquilo que disse o Filho de Deus,\nnada mais verdadeiro que esta Palavra de Verdade.",
+        "la": "Visus, tactus, gustus in te fallitur,\nsed auditu solo tuto creditur;\ncredo quidquid dixit Dei Filius:\nnil hoc verbo veritatis verius.",
+        "pr": "Vízus, táktus, gústus in te fállitur,\nsed audítu sólo túto kréditur;\nkrédo kuídkuid díksit Déi Fílius:\nnil ok vérbo veritátis vérius."
+      },
+      {
+        "pt": "Na cruz, estava oculta somente a vossa Divindade,\nmas aqui, oculta-se também a vossa Humanidade.\nEu, contudo, crendo e professando ambas,\npeço aquilo que pediu o ladrão arrependido.",
+        "la": "In cruce latebat sola Deitas,\nat hic latet simul et humanitas;\nambo tamen credens atque confitens,\npeto quod petivit latro paenitens.",
+        "pr": "In krútche latébat sóla Déitas,\nat ik látet símul et umánitas;\námbo támen krédens átkue kónfitens,\npéto kuod petívit látro pénitens."
+      },
+      {
+        "pt": "Não vejo, como Tomé, as vossas chagas;\nentretanto, vos confesso meu Senhor e meu Deus.\nFazei que eu sempre creia mais em Vós,\nem vós esperar e vos amar.",
+        "la": "Plagas, sicut Thomas, non intueor;\nDeum tamen meum te confiteor;\nfac me tibi semper magis credere,\nin te spem habere, te diligere.",
+        "pr": "Plágas, sícut Tómas, non intúeor;\nDéum támen méum te konfíteor;\nfak me tíbi sémper mádjis krédere,\nin te spem abére, te dilídjere."
+      },
+      {
+        "pt": "Ó memorial da morte do Senhor,\nPão vivo que dá vida aos homens,\nfazei que minha alma viva de Vós,\ne que a ela seja sempre doce este saber.",
+        "la": "O memoriale mortis Domini!\nPanis vivus, vitam praestans homini,\npraesta meae menti de te vivere\net te illi semper dulce sapere.",
+        "pr": "O memoriále mórtis Dómini!\nPánis vívus, vítam préstans ómini,\nprésta mée ménti de te vívere\net te ílli sémper dúltche sápere."
+      },
+      {
+        "pt": "Senhor Jesus, bondoso pelicano,\nlava-me, eu que sou imundo, em teu sangue,\npois que uma única gota faz salvar\ntodo o mundo e apagar todo pecado.",
+        "la": "Pie pellicane, Iesu Domine,\nme immundum munda tuo sanguine,\ncuius una stilla salvum facere\ntotum mundum quit ab omni scelere.",
+        "pr": "Píe pellikáne, Iézu Dómine,\nme‿immúndum múnda túo sángüine,\nkúius úna stílla sálvum fátchere\ntótum múndum kuit ab‿ómni chélere."
+      },
+      {
+        "pt": "Ó Jesus, que velado agora vejo,\npeço que se realize aquilo que tanto desejo:\nque eu veja claramente vossa face revelada,\nque eu seja feliz contemplando a vossa glória.\nAmém.",
+        "la": "Iesu, quem velatum nunc aspicio,\noro fiat illud quod tam sitio:\nut te revelata cernens facie,\nvisu sim beatus tuae gloriae.\nAmen.",
+        "pr": "Iézu, kuem velátum nunk‿aspítchio,\nóro fíat íllud kuod tam sítsio:\nut te reveláta tchérnens fátchie,\nvízu sim beátus túe glórie.\nÁmen."
+      }
+    ]
   }
 ];
