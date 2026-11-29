@@ -169,6 +169,9 @@ main {
 .indice a:active { background: var(--fundo-2); }
 .secao { scroll-margin-top: 4.5rem; }
 
+/* orações rezadas linha a linha */
+.curta .verso { margin-bottom: 1.05rem; }
+
 /* ligadura entre palavras ditas juntas */
 .liga {
   display: inline-block;

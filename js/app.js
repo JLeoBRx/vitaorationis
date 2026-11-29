@@ -84,7 +84,7 @@
 
   /* ---------- lista com orações que se expandem ---------- */
   conteudo.innerHTML = ORACOES.map(o => `
-    <section class="oracao" id="${o.id}">
+    <section class="oracao${o.curta ? " curta" : ""}" id="${o.id}">
       <button type="button" class="cabeca" aria-expanded="false" aria-controls="corpo-${o.id}">
         <span class="nome">${esc(o.titulo)}</span>
         <span class="nome-la">${esc(o.tituloLatim)}</span>

@@ -3220,5 +3220,168 @@ const ORACOES = [
         "pr": "Per Krístum Dóminum nóstrum. Ámen."
       }
     ]
+  },
+  {
+    "id": "alma-de-maria",
+    "curta": true,
+    "titulo": "Alma de Maria",
+    "tituloLatim": "Anima Mariae",
+    "nota": "Oração à Santíssima Virgem. O latim é tradução do português.",
+    "versos": [
+      {
+        "pt": "Alma de Maria, santificai-me.",
+        "la": "Anima Mariae, sanctifica me.",
+        "pr": "Ánima Maríe, sanktífika me."
+      },
+      {
+        "pt": "Coração de Maria, inflamai-me.",
+        "la": "Cor Mariae, inflamma me.",
+        "pr": "Kor Maríe, inflámma me."
+      },
+      {
+        "pt": "Mãos de Maria, amparai-me.",
+        "la": "Manus Mariae, sustenta me.",
+        "pr": "Mánus Maríe, susténta me."
+      },
+      {
+        "pt": "Olhos imaculados de Maria, olhai-me.",
+        "la": "Oculi immaculati Mariae, respicite me.",
+        "pr": "Ókuli‿immakuláti Maríe, respítchite me."
+      },
+      {
+        "pt": "Lábios de Maria, falai-me.",
+        "la": "Labia Mariae, loquimini mihi.",
+        "pr": "Lábia Maríe, lokuímini míki."
+      },
+      {
+        "pt": "Dores de Maria, fortalecei-me.",
+        "la": "Dolores Mariae, confortate me.",
+        "pr": "Dolóres Maríe, konfortáte me."
+      },
+      {
+        "pt": "Ó doce Maria, atendei-me.",
+        "la": "O dulcis Maria, exaudi me.",
+        "pr": "O dúltchis María, eksáudi me."
+      },
+      {
+        "pt": "No coração de Jesus, escondei-me.",
+        "la": "In Corde Iesu absconde me.",
+        "pr": "In Kórde Iézu abskónde me."
+      },
+      {
+        "pt": "Não permitais que de vós me afaste.",
+        "la": "Ne permittas me a te separari.",
+        "pr": "Ne permíttas me‿a te separári."
+      },
+      {
+        "pt": "Dos meus inimigos, defendei-me.",
+        "la": "Ab inimicis meis defende me.",
+        "pr": "Ab‿inimítchis méis defénde me."
+      },
+      {
+        "pt": "Na hora da morte, chamai-me",
+        "la": "In hora mortis meae voca me",
+        "pr": "In óra mórtis mée vóka me"
+      },
+      {
+        "pt": "e levai-me para o meu querido Jesus,",
+        "la": "et duc me ad dilectum meum Iesum,",
+        "pr": "et duk me ad diléktum méum Iézum,"
+      },
+      {
+        "pt": "para convosco O amar e louvar",
+        "la": "ut tecum eum amem et laudem",
+        "pr": "ut tékum éum ámem et láudem"
+      },
+      {
+        "pt": "por todos os séculos dos séculos.",
+        "la": "in saecula saeculorum.",
+        "pr": "in sékula sekulórum."
+      },
+      {
+        "pt": "Amém.",
+        "la": "Amen.",
+        "pr": "Ámen."
+      }
+    ]
+  },
+  {
+    "id": "alma-de-cristo",
+    "curta": true,
+    "titulo": "Alma de Cristo",
+    "tituloLatim": "Anima Christi",
+    "nota": "Santo Inácio de Loyola",
+    "versos": [
+      {
+        "pt": "Alma de Cristo, santificai-me.",
+        "la": "Anima Christi, sanctifica me.",
+        "pr": "Ánima Krísti, sanktífika me."
+      },
+      {
+        "pt": "Corpo de Cristo, salvai-me.",
+        "la": "Corpus Christi, salva me.",
+        "pr": "Kórpus Krísti, sálva me."
+      },
+      {
+        "pt": "Sangue de Cristo, inebriai-me.",
+        "la": "Sanguis Christi, inebria me.",
+        "pr": "Sángüis Krísti, inébria me."
+      },
+      {
+        "pt": "Água do lado de Cristo, lavai-me.",
+        "la": "Aqua lateris Christi, lava me.",
+        "pr": "Ákua láteris Krísti, láva me."
+      },
+      {
+        "pt": "Paixão de Cristo, confortai-me.",
+        "la": "Passio Christi, conforta me.",
+        "pr": "Pássio Krísti, konfórta me."
+      },
+      {
+        "pt": "Ó bom Jesus, ouvi-me.",
+        "la": "O bone Iesu, exaudi me.",
+        "pr": "O bóne Iézu, eksáudi me."
+      },
+      {
+        "pt": "Dentro de Vossas chagas, escondei-me.",
+        "la": "Intra tua vulnera absconde me.",
+        "pr": "Íntra túa vúlnera abskónde me."
+      },
+      {
+        "pt": "Não permitais que me separe de Vós.",
+        "la": "Ne permittas me separari a te.",
+        "pr": "Ne permíttas me separári‿a te."
+      },
+      {
+        "pt": "Do espírito maligno, defendei-me.",
+        "la": "Ab hoste maligno defende me.",
+        "pr": "Ab‿óste malínho defénde me."
+      },
+      {
+        "pt": "Na hora da morte, chamai-me",
+        "la": "In hora mortis meae voca me.",
+        "pr": "In óra mórtis mée vóka me."
+      },
+      {
+        "pt": "e mandai-me ir para Vós,",
+        "la": "Et iube me venire ad te,",
+        "pr": "Et iúbe me veníre‿ad te,"
+      },
+      {
+        "pt": "para que com os vossos Santos Vos louve",
+        "la": "ut cum Sanctis tuis laudem te",
+        "pr": "ut kum Sánktis túis láudem te"
+      },
+      {
+        "pt": "por todos os séculos dos séculos.",
+        "la": "in saecula saeculorum.",
+        "pr": "in sékula sekulórum."
+      },
+      {
+        "pt": "Amém.",
+        "la": "Amen.",
+        "pr": "Ámen."
+      }
+    ]
   }
 ];
