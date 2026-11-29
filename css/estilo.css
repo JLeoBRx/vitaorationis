@@ -178,6 +178,31 @@ main {
   transform: translateY(.18em);
 }
 
+/* ---------- página "Como ler" ---------- */
+.fonte button.ativo { color: var(--latim); border-color: var(--latim); }
+.como-ler { line-height: 1.55; }
+.como-ler .fechar {
+  background: none; border: 0; padding: 0; margin-bottom: 1.2rem;
+  color: var(--suave); font: inherit; font-size: .85em; cursor: pointer;
+}
+.como-ler h2 { font-weight: normal; font-size: 1.5em; margin: 0 0 .6rem; color: var(--latim); }
+.como-ler h3 {
+  font-weight: normal; font-size: .95em; letter-spacing: .06em; text-transform: uppercase;
+  margin: 2rem 0 .6rem; padding-top: 1.2rem; border-top: 1px solid var(--linha);
+}
+.como-ler .intro { color: var(--suave); }
+.como-ler p, .como-ler li, .como-ler dd { font-size: .95em; }
+.como-ler ul { padding-left: 1.1rem; margin: .4rem 0; }
+.como-ler li { margin-bottom: .45rem; }
+.como-ler dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .5rem 1rem; align-items: baseline; }
+.como-ler dt { white-space: nowrap; }
+.como-ler dd { margin: 0; }
+.cor-pr { color: var(--pronuncia); }
+.como-ler table { width: 100%; border-collapse: collapse; font-size: .85em; }
+.como-ler th { text-align: left; font-weight: normal; color: var(--suave); padding: .3rem .4rem; border-bottom: 1px solid var(--linha); }
+.como-ler td { padding: .45rem .4rem; border-bottom: 1px solid var(--linha); vertical-align: top; }
+.como-ler td:first-child { color: var(--latim); font-style: italic; }
+
 /* ---------- rodapé ---------- */
 .rodape {
   display: flex;

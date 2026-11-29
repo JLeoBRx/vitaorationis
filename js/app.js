@@ -104,6 +104,31 @@
   abrePeloEndereco();
   atualizaBotao();
 
+  /* ---------- página "Como ler" ---------- */
+  const principal = document.getElementById("principal");
+  const comoLer = document.getElementById("como-ler");
+  const botaoAjuda = document.getElementById("ajuda");
+  let rolagem = 0;
+
+  function mostraAjuda(sim) {
+    if (sim && comoLer.hidden) rolagem = window.scrollY;
+    comoLer.hidden = !sim;
+    principal.hidden = sim;
+    botaoAjuda.setAttribute("aria-expanded", sim);
+    botaoAjuda.classList.toggle("ativo", sim);
+    window.scrollTo(0, sim ? 0 : rolagem);
+  }
+  function confereAjuda() { mostraAjuda(location.hash === "#como-ler"); }
+
+  // o botão usa o endereço (#como-ler) para que o "voltar" do celular funcione
+  botaoAjuda.addEventListener("click", () => {
+    if (comoLer.hidden) location.hash = "como-ler";
+    else history.back();
+  });
+  document.getElementById("fechar-ajuda").addEventListener("click", () => history.back());
+  window.addEventListener("hashchange", confereAjuda);
+  confereAjuda();
+
   /* ---------- tamanho da letra (guardado no aparelho) ---------- */
   const raiz = document.documentElement;
   let tam = 1.15;

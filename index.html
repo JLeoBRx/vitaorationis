@@ -18,16 +18,83 @@
   <header class="topo">
     <h1 class="marca">Vita Orationis</h1>
     <div class="fonte">
+      <button type="button" id="ajuda" aria-label="Como ler o latim" aria-expanded="false">?</button>
       <button type="button" id="menor" aria-label="Diminuir letra">A−</button>
       <button type="button" id="maior" aria-label="Aumentar letra">A+</button>
     </div>
   </header>
 
-  <main>
+  <main id="principal">
     <div class="acoes">
       <button type="button" id="todas" class="todas">Expandir todas</button>
     </div>
     <div id="conteudo"></div>
+  </main>
+
+  <main id="como-ler" class="como-ler" hidden>
+    <button type="button" class="fechar" id="fechar-ajuda">‹ Voltar às orações</button>
+    <h2>Como ler o latim</h2>
+    <p class="intro">A linha <span class="cor-pr">vermelha</span> escreve o latim eclesiástico (a pronúncia italiana, usada na Igreja) com letras do português. Ela chega perto, mas alguns sons não têm letra própria. Estas regras completam o que ela não mostra.</p>
+
+    <h3>Sinais da linha vermelha</h3>
+    <dl>
+      <dt><span class="cor-pr">Dóminus</span></dt>
+      <dd>O acento marca a sílaba forte. Não indica se a vogal é aberta ou fechada.</dd>
+      <dt><span class="cor-pr">kui<span class="liga">‿</span>és</span></dt>
+      <dd>O arco junta palavras que se dizem numa emissão só, sem pausa entre elas.</dd>
+      <dt><span class="cor-pr">℣ ℟</span></dt>
+      <dd>Versículo (quem conduz) e resposta (todos).</dd>
+    </dl>
+
+    <h3>1 · O R é sempre de língua</h3>
+    <p>No latim o R nunca é de garganta, como o “rr” de <i>carro</i> ou o “r” de <i>rato</i> no Brasil.</p>
+    <ul>
+      <li><b>Entre vogais</b>, o r leve de <i>caro</i>, <i>Maria</i>: <span class="cor-pr">María, Dómine, glória</span>.</li>
+      <li><b>No começo da palavra e no rr</b>, r vibrado (rolado), como no italiano: <span class="cor-pr">Reks, rénhum, térra, Redjína</span>. Nunca “héks”, “téha”.</li>
+      <li><b>No fim da sílaba</b>, também de língua, curto: <span class="cor-pr">Páter, nóster, mórtis</span>. Nem aspirado nem “caipira”.</li>
+    </ul>
+
+    <h3>2 · Nada de som nasal</h3>
+    <p>Antes de <b>m</b> e <b>n</b> a vogal continua limpa, e a consoante se pronuncia de fato.</p>
+    <ul>
+      <li><span class="cor-pr">Sánktus</span> é “sán-ktus”, com o a aberto e a língua tocando no n. Não “sã-ktus”.</li>
+      <li><span class="cor-pr">in</span> é “in” com o n soando, não “ĩ”.</li>
+      <li>O <b>m final</b> fecha os lábios: <span class="cor-pr">nóstrum, túum, Déum</span>. Não “nóstrũ”.</li>
+      <li><span class="cor-pr">Ámen</span> termina com o n claro, não “ámẽ”.</li>
+      <li>O mesmo no meio da palavra: <span class="cor-pr">tánto, kontchépit, sémper</span>.</li>
+    </ul>
+
+    <h3>3 · Vogais sempre inteiras</h3>
+    <ul>
+      <li>As cinco vogais têm sempre o mesmo valor: a, e, i, o, u. O <b>e</b> e o <b>o</b> ficam entre o aberto e o fechado, como no italiano.</li>
+      <li>No fim da palavra não se reduzem: <span class="cor-pr">Dómine</span> é “dó-mi-ne”, não “dómini”; <span class="cor-pr">Krísto</span> termina em “o”, não em “u”.</li>
+      <li>Vogais juntas se pronunciam cada uma: <span class="cor-pr">Déus</span> (dé-us), <span class="cor-pr">túum</span> (tú-um), <span class="cor-pr">Fílii</span> (fí-li-i).</li>
+      <li><b>ae</b> e <b>oe</b> soam “é”: <span class="cor-pr">tchéli</span> (caeli), <span class="cor-pr">pénas</span> (poenas).</li>
+    </ul>
+
+    <h3>4 · Consoantes dobradas se seguram</h3>
+    <p>As letras dobradas duram um pouco mais, como no italiano: <span class="cor-pr">pek-katórum, dimít-te, ét-tche, íl-la, térra</span>.</p>
+
+    <h3>5 · Como as letras do latim viram a linha vermelha</h3>
+    <table>
+      <tr><th>Latim</th><th>Som</th><th>Exemplo</th></tr>
+      <tr><td>c + e, i, ae, oe</td><td>tch</td><td>caeli → <span class="cor-pr">tchéli</span></td></tr>
+      <tr><td>c + a, o, u, consoante</td><td>k</td><td>caro → <span class="cor-pr">káro</span></td></tr>
+      <tr><td>cc + e, i</td><td>ttch</td><td>ecce → <span class="cor-pr">éttche</span></td></tr>
+      <tr><td>ch</td><td>k</td><td>Christus → <span class="cor-pr">Krístus</span></td></tr>
+      <tr><td>g + e, i</td><td>dj</td><td>Regina → <span class="cor-pr">Redjína</span></td></tr>
+      <tr><td>gn</td><td>nh</td><td>regnum → <span class="cor-pr">rénhum</span></td></tr>
+      <tr><td>gu, qu + vogal</td><td>gu, ku (o u soa)</td><td>qui → <span class="cor-pr">kui</span>; sanguis → <span class="cor-pr">sángüis</span></td></tr>
+      <tr><td>sc + e, i</td><td>ch (x)</td><td>descendit → <span class="cor-pr">dechéndit</span></td></tr>
+      <tr><td>ti + vogal</td><td>tsi</td><td>gratia → <span class="cor-pr">grátsia</span></td></tr>
+      <tr><td>s entre vogais</td><td>z</td><td>Iesus → <span class="cor-pr">Iézus</span></td></tr>
+      <tr><td>x</td><td>ks</td><td>dixit → <span class="cor-pr">díksit</span></td></tr>
+      <tr><td>z</td><td>dz</td><td>Zabulo → <span class="cor-pr">Dzábulo</span></td></tr>
+      <tr><td>h</td><td>mudo</td><td>hodie → <span class="cor-pr">ódie</span></td></tr>
+      <tr><td>mihi, nihil</td><td>k</td><td>mihi → <span class="cor-pr">míki</span></td></tr>
+      <tr><td>th, ph</td><td>t, f</td><td>thronus → <span class="cor-pr">trónus</span></td></tr>
+      <tr><td>j, i + vogal no início</td><td>i (como “ié”)</td><td>Iesus → <span class="cor-pr">Iézus</span></td></tr>
+    </table>
   </main>
 
   <footer class="rodape">
