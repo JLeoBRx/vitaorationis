@@ -1,0 +1,147 @@
+:root {
+  --fundo: #14110f;
+  --fundo-2: #1d1916;
+  --linha: #2e2823;
+  --texto: #ece6dc;
+  --suave: #8f857a;
+  --latim: #e8c15a;      /* amarelo */
+  --pronuncia: #e0574a;  /* vermelho */
+  --tam: 1.15rem;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--serif);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- topo ---------- */
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: calc(.9rem + env(safe-area-inset-top)) 1.25rem .9rem;
+  background: rgba(20, 17, 15, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--linha);
+}
+.marca {
+  flex: 1;
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: normal;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--latim);
+}
+.voltar {
+  font-size: 1.9rem;
+  line-height: 1;
+  color: var(--suave);
+  padding: 0 .3rem;
+}
+.fonte { display: flex; gap: .35rem; }
+.fonte button {
+  background: none;
+  border: 1px solid var(--linha);
+  color: var(--suave);
+  font: inherit;
+  font-size: .8rem;
+  border-radius: 6px;
+  padding: .3rem .55rem;
+  cursor: pointer;
+}
+.fonte button:active { background: var(--fundo-2); }
+
+/* ---------- conteúdo ---------- */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  font-size: var(--tam);
+}
+
+/* lista */
+.lista { list-style: none; margin: 0; padding: 0; }
+.lista li + li { border-top: 1px solid var(--linha); }
+.lista a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem .25rem;
+}
+.lista .nome { font-size: 1.25em; }
+.lista .nome-la { color: var(--latim); font-style: italic; font-size: .9em; }
+
+/* oração */
+.titulo { text-align: center; margin: .5rem 0 2.25rem; }
+.titulo h2 {
+  margin: 0;
+  font-weight: normal;
+  font-size: 1.7em;
+  letter-spacing: .02em;
+}
+.titulo p {
+  margin: .3rem 0 0;
+  color: var(--latim);
+  font-style: italic;
+  font-size: 1.05em;
+}
+.titulo .cruz { color: var(--pronuncia); font-size: .9em; display: block; margin-bottom: .6rem; }
+
+.verso { margin: 0 0 1.6rem; }
+.verso p { margin: 0; line-height: 1.45; }
+.verso .pt { color: var(--texto); }
+.verso .la { color: var(--latim); font-style: italic; margin-top: .15rem; }
+.verso .pr { color: var(--pronuncia); font-size: .92em; margin-top: .1rem; letter-spacing: .01em; }
+
+/* ligadura entre palavras ditas juntas */
+.liga {
+  display: inline-block;
+  width: .55em;
+  text-align: center;
+  opacity: .85;
+  transform: translateY(.18em);
+}
+
+/* ---------- rodapé ---------- */
+.rodape {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: .9rem 1rem 1.2rem;
+  border-top: 1px solid var(--linha);
+  font-size: .78rem;
+  color: var(--suave);
+}
+.legenda i {
+  display: inline-block;
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  margin-right: .4rem;
+}
+.legenda .pt { background: var(--texto); }
+.legenda .la { background: var(--latim); }
+.legenda .pr { background: var(--pronuncia); }

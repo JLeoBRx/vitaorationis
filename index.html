@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vita Orationis</title>
+  <meta name="description" content="Orações cotidianas em português, latim e pronúncia.">
+  <meta name="theme-color" content="#14110f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Vita Orationis">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="#" class="voltar" id="voltar" aria-label="Voltar" hidden>‹</a>
+    <h1 class="marca"><a href="#">Vita Orationis</a></h1>
+    <div class="fonte">
+      <button type="button" id="menor" aria-label="Diminuir letra">A−</button>
+      <button type="button" id="maior" aria-label="Aumentar letra">A+</button>
+    </div>
+  </header>
+
+  <main id="conteudo"></main>
+
+  <footer class="rodape">
+    <span class="legenda"><i class="pt"></i>português</span>
+    <span class="legenda"><i class="la"></i>latim</span>
+    <span class="legenda"><i class="pr"></i>pronúncia</span>
+  </footer>
+
+  <script src="js/oracoes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
