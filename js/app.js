@@ -2,7 +2,7 @@
   "use strict";
 
   const conteudo = document.getElementById("conteudo");
-  const voltar = document.getElementById("voltar");
+  const botaoTodas = document.getElementById("todas");
 
   /* ---------- utilidades ---------- */
   function esc(t) {
@@ -14,45 +14,62 @@
     return esc(t).replace(/‿/g, '<span class="liga" aria-hidden="true">‿</span>');
   }
 
-  /* ---------- telas ---------- */
-  function telaLista() {
-    voltar.hidden = true;
-    document.title = "Vita Orationis";
-    conteudo.innerHTML =
-      '<ul class="lista">' +
-      ORACOES.map(o =>
-        `<li><a href="#${o.id}">
-           <span class="nome">${esc(o.titulo)}</span>
-           <span class="nome-la">${esc(o.tituloLatim)}</span>
-         </a></li>`
-      ).join("") +
-      "</ul>";
+  /* ---------- lista com orações que se expandem ---------- */
+  conteudo.innerHTML = ORACOES.map(o => `
+    <section class="oracao" id="${o.id}">
+      <button type="button" class="cabeca" aria-expanded="false" aria-controls="corpo-${o.id}">
+        <span class="nome">${esc(o.titulo)}</span>
+        <span class="nome-la">${esc(o.tituloLatim)}</span>
+        <span class="seta" aria-hidden="true">›</span>
+      </button>
+      <div class="corpo" id="corpo-${o.id}" hidden>
+        ${o.versos.map(v => `
+          <div class="verso">
+            <p class="pt">${esc(v.pt)}</p>
+            <p class="la" lang="la">${esc(v.la)}</p>
+            <p class="pr">${pronuncia(v.pr)}</p>
+          </div>`).join("")}
+      </div>
+    </section>`).join("");
+
+  const secoes = [...conteudo.querySelectorAll(".oracao")];
+
+  function abre(sec, aberta) {
+    sec.querySelector(".cabeca").setAttribute("aria-expanded", aberta);
+    sec.querySelector(".corpo").hidden = !aberta;
+    sec.classList.toggle("aberta", aberta);
   }
 
-  function telaOracao(o) {
-    voltar.hidden = false;
-    document.title = o.titulo + " · Vita Orationis";
-    conteudo.innerHTML =
-      `<div class="titulo">
-         <span class="cruz">✠</span>
-         <h2>${esc(o.titulo)}</h2>
-         <p>${esc(o.tituloLatim)}</p>
-       </div>` +
-      o.versos.map(v =>
-        `<div class="verso">
-           <p class="pt">${esc(v.pt)}</p>
-           <p class="la" lang="la">${esc(v.la)}</p>
-           <p class="pr">${pronuncia(v.pr)}</p>
-         </div>`
-      ).join("");
-    window.scrollTo(0, 0);
+  function atualizaBotao() {
+    const todasAbertas = secoes.every(s => s.classList.contains("aberta"));
+    botaoTodas.textContent = todasAbertas ? "Recolher todas" : "Expandir todas";
   }
 
-  function rota() {
-    const id = location.hash.replace("#", "");
-    const o = ORACOES.find(x => x.id === id);
-    o ? telaOracao(o) : telaLista();
+  secoes.forEach(sec => {
+    sec.querySelector(".cabeca").addEventListener("click", () => {
+      abre(sec, !sec.classList.contains("aberta"));
+      atualizaBotao();
+    });
+  });
+
+  botaoTodas.addEventListener("click", () => {
+    const abrir = !secoes.every(s => s.classList.contains("aberta"));
+    secoes.forEach(s => abre(s, abrir));
+    atualizaBotao();
+  });
+
+  // link direto, ex.: .../#credo abre o Credo
+  function abrePeloEndereco() {
+    const sec = document.getElementById(location.hash.slice(1));
+    if (sec && sec.classList.contains("oracao")) {
+      abre(sec, true);
+      atualizaBotao();
+      sec.scrollIntoView();
+    }
   }
+  window.addEventListener("hashchange", abrePeloEndereco);
+  abrePeloEndereco();
+  atualizaBotao();
 
   /* ---------- tamanho da letra (guardado no aparelho) ---------- */
   const raiz = document.documentElement;
@@ -65,9 +82,6 @@
   document.getElementById("menor").onclick = () => { tam = Math.max(.85, +(tam - .1).toFixed(2)); aplicaTam(); };
   document.getElementById("maior").onclick = () => { tam = Math.min(2, +(tam + .1).toFixed(2)); aplicaTam(); };
   aplicaTam();
-
-  window.addEventListener("hashchange", rota);
-  rota();
 
   /* ---------- modo offline ---------- */
   if ("serviceWorker" in navigator) {

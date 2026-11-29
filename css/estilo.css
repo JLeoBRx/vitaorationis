@@ -52,12 +52,6 @@ a { color: inherit; text-decoration: none; }
   text-transform: uppercase;
   color: var(--latim);
 }
-.voltar {
-  font-size: 1.9rem;
-  line-height: 1;
-  color: var(--suave);
-  padding: 0 .3rem;
-}
 .fonte { display: flex; gap: .35rem; }
 .fonte button {
   background: none;
@@ -81,34 +75,42 @@ main {
   font-size: var(--tam);
 }
 
-/* lista */
-.lista { list-style: none; margin: 0; padding: 0; }
-.lista li + li { border-top: 1px solid var(--linha); }
-.lista a {
+/* botão expandir/recolher todas */
+.acoes { display: flex; justify-content: flex-end; margin-bottom: .5rem; }
+.todas {
+  background: none;
+  border: 1px solid var(--latim);
+  color: var(--latim);
+  font: inherit;
+  font-size: .8rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: .45rem 1rem;
+  cursor: pointer;
+}
+.todas:active { background: rgba(232, 193, 90, .12); }
+
+/* cada oração */
+.oracao { border-bottom: 1px solid var(--linha); scroll-margin-top: 4.5rem; }
+.cabeca {
+  width: 100%;
   display: flex;
   align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
+  gap: .75rem;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
   padding: 1.15rem .25rem;
+  cursor: pointer;
 }
-.lista .nome { font-size: 1.25em; }
-.lista .nome-la { color: var(--latim); font-style: italic; font-size: .9em; }
-
-/* oração */
-.titulo { text-align: center; margin: .5rem 0 2.25rem; }
-.titulo h2 {
-  margin: 0;
-  font-weight: normal;
-  font-size: 1.7em;
-  letter-spacing: .02em;
-}
-.titulo p {
-  margin: .3rem 0 0;
-  color: var(--latim);
-  font-style: italic;
-  font-size: 1.05em;
-}
-.titulo .cruz { color: var(--pronuncia); font-size: .9em; display: block; margin-bottom: .6rem; }
+.cabeca .nome { flex: 1; font-size: 1.2em; }
+.cabeca .nome-la { color: var(--latim); font-style: italic; font-size: .85em; }
+.cabeca .seta { color: var(--suave); font-size: 1.3em; line-height: 1; transition: transform .2s; }
+.oracao.aberta .seta { transform: rotate(90deg); }
+.corpo { padding: .4rem .25rem 1rem; }
 
 .verso { margin: 0 0 1.6rem; }
 .verso p { margin: 0; line-height: 1.45; }
