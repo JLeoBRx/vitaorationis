@@ -20,8 +20,8 @@
       .replace(/(^|[\s‿(“">])([rR])(?![^<]*<\/b>)/g, '$1<b class="rf">$2</b>');
   }
   function pronuncia(t) {
-    // hífen que não quebra a linha no meio da palavra
-    return rForte(linhas(t)).replace(/-/g, "\u2011")
+    // as sílabas ficam guardadas com hífen nos dados, mas não aparecem na leitura
+    return rForte(linhas(t)).replace(/-/g, "")
       .replace(/‿/g, '<span class="liga" aria-hidden="true">‿</span>');
   }
 
@@ -187,7 +187,7 @@
 
   /* ---------- página "Como ler" ---------- */
   document.querySelectorAll(".como-ler .cor-pr").forEach(el => {
-    if (!el.children.length) el.innerHTML = rForte(el.innerHTML).replace(/-/g, "\u2011");
+    if (!el.children.length) el.innerHTML = rForte(el.innerHTML).replace(/-/g, "");
   });
   const principal = document.getElementById("principal");
   const comoLer = document.getElementById("como-ler");
