@@ -13,8 +13,16 @@
   function linhas(t) {
     return esc(t).replace(/\n/g, "<br>");
   }
+  // R forte (início de palavra e RR): vibrante, destacado em negrito e sublinhado
+  function rForte(h) {
+    return h
+      .replace(/([rR])-([rR])/g, '<b class="rf">$1</b>-<b class="rf">$2</b>')
+      .replace(/(^|[\s‿(“">])([rR])(?![^<]*<\/b>)/g, '$1<b class="rf">$2</b>');
+  }
   function pronuncia(t) {
-    return linhas(t).replace(/‿/g, '<span class="liga" aria-hidden="true">‿</span>');
+    // hífen que não quebra a linha no meio da palavra
+    return rForte(linhas(t)).replace(/-/g, "\u2011")
+      .replace(/‿/g, '<span class="liga" aria-hidden="true">‿</span>');
   }
 
   const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
@@ -178,6 +186,9 @@
   atualizaBotao();
 
   /* ---------- página "Como ler" ---------- */
+  document.querySelectorAll(".como-ler .cor-pr").forEach(el => {
+    if (!el.children.length) el.innerHTML = rForte(el.innerHTML).replace(/-/g, "\u2011");
+  });
   const principal = document.getElementById("principal");
   const comoLer = document.getElementById("como-ler");
   const botaoAjuda = document.getElementById("ajuda");

@@ -172,6 +172,9 @@ main {
 /* orações rezadas linha a linha */
 .curta .verso { margin-bottom: 1.05rem; }
 
+/* R forte (vibrante) na pronúncia */
+.rf { font-weight: 700; text-decoration: underline; text-underline-offset: .18em; color: #ff6b5e; }
+
 /* ligadura entre palavras ditas juntas */
 .liga {
   display: inline-block;

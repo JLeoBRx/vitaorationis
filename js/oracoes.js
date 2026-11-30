@@ -44,22 +44,22 @@ const ORACOES = [
       {
         pt: "Pelo sinal da Santa Cruz,",
         la: "Per signum Crucis",
-        pr: "Per sínhum Krútchis"
+        pr: "per SÍ-nhum KRÚ-tchis"
       },
       {
         pt: "livrai-nos, Deus, Nosso Senhor, dos nossos inimigos.",
         la: "de inimicis nostris libera nos, Deus noster.",
-        pr: "de‿inimítchis nóstris líbera nos, Déus nóster."
+        pr: "de‿i-ni-MÍ-tchis NÓS-tris LÍ-be-ra nos, DÉ-us NÓS-ter."
       },
       {
         pt: "Em nome do Pai e do Filho e do Espírito Santo.",
         la: "In nomine Patris, et Filii, et Spiritus Sancti.",
-        pr: "In nómine Pátris, et Fílii, et Spíritus Sánkti."
+        pr: "in NÓ-mi-ne PÁ-tris, et FÍ-li-i, et SPÍ-ri-tus SÁNK-ti."
       },
       {
         pt: "Amém.",
         la: "Amen.",
-        pr: "Ámen."
+        pr: "Á-men."
       }
     ]
   },
@@ -71,57 +71,57 @@ const ORACOES = [
       {
         pt: "Pai nosso, que estais nos céus,",
         la: "Pater noster, qui es in caelis,",
-        pr: "Páter nóster, kui‿és in tchélis,"
+        pr: "PÁ-ter NÓS-ter, kui‿ÉS in TCHÉ-lis,"
       },
       {
         pt: "santificado seja o vosso nome;",
         la: "sanctificetur nomen tuum.",
-        pr: "sanktifitchétur nómen túum."
+        pr: "sank-ti-fi-TCHÉ-tur NÓ-men TÚ-um."
       },
       {
         pt: "venha a nós o vosso reino;",
         la: "Adveniat regnum tuum.",
-        pr: "Advéniat rénhum túum."
+        pr: "ad-VÉ-ni-at RÉ-nhum TÚ-um."
       },
       {
         pt: "seja feita a vossa vontade,",
         la: "Fiat voluntas tua,",
-        pr: "Fíat volúntas túa,"
+        pr: "FÍ-at vo-LÚN-tas TÚ-a,"
       },
       {
         pt: "assim na terra como no céu.",
         la: "sicut in caelo et in terra.",
-        pr: "sícut‿in tchélo‿et‿in térra."
+        pr: "SÍ-cut‿in TCHÉ-lo‿et‿in TÉR-ra."
       },
       {
         pt: "O pão nosso de cada dia nos dai hoje;",
         la: "Panem nostrum quotidianum da nobis hodie;",
-        pr: "Pánem nóstrum kuotidiánum da nóbis ódie;"
+        pr: "PÁ-nem NÓS-trum kuo-ti-di-Á-num da NÓ-bis Ó-di-e;"
       },
       {
         pt: "perdoai-nos as nossas ofensas,",
         la: "et dimitte nobis debita nostra,",
-        pr: "et dimítte nóbis débita nóstra,"
+        pr: "et di-MÍT-te NÓ-bis DÉ-bi-ta NÓS-tra,"
       },
       {
         pt: "assim como nós perdoamos a quem nos tem ofendido;",
         la: "sicut et nos dimittimus debitoribus nostris;",
-        pr: "sícut‿et nos dimíttimus debitóribus nóstris;"
+        pr: "SÍ-cut‿et nos di-MÍT-ti-mus de-bi-TÓ-ri-bus NÓS-tris;"
       },
       {
         pt: "e não nos deixeis cair em tentação,",
         la: "et ne nos inducas in tentationem,",
-        pr: "et ne nos‿indúcas‿in tentatsiónem,"
+        pr: "et ne nos‿in-DÚ-cas‿in ten-ta-tsi-Ó-nem,"
       },
       {
         pt: "mas livrai-nos do mal.",
         la: "sed libera nos a malo.",
-        pr: "sed líbera nos‿a málo."
+        pr: "sed LÍ-be-ra nos‿a MÁ-lo."
       },
       {
         pt: "Amém.",
         la: "Amen.",
-        pr: "Ámen."
+        pr: "Á-men."
       }
     ]
   },
@@ -133,42 +133,42 @@ const ORACOES = [
       {
         pt: "Ave Maria, cheia de graça,",
         la: "Ave Maria, gratia plena,",
-        pr: "Áve María, grátsia pléna,"
+        pr: "Á-ve ma-RÍ-a, GRÁ-tsi-a PLÉ-na,"
       },
       {
         pt: "o Senhor é convosco;",
         la: "Dominus tecum.",
-        pr: "Dóminus tékum."
+        pr: "DÓ-mi-nus TÉ-kum."
       },
       {
         pt: "bendita sois vós entre as mulheres,",
         la: "Benedicta tu in mulieribus,",
-        pr: "Benedíkta tu‿in muliéribus,"
+        pr: "be-ne-DÍK-ta tu‿in mu-li-É-ri-bus,"
       },
       {
         pt: "e bendito é o fruto do vosso ventre, Jesus.",
         la: "et benedictus fructus ventris tui, Iesus.",
-        pr: "et benedíktus frúktus véntris túi, Iézus."
+        pr: "et be-ne-DÍK-tus FRÚK-tus VÊN-tris TÚ-i, IÉ-zus."
       },
       {
         pt: "Santa Maria, Mãe de Deus,",
         la: "Sancta Maria, Mater Dei,",
-        pr: "Sánkta María, Máter Déi,"
+        pr: "SÁNK-ta ma-RÍ-a, MÁ-ter DÉ-i,"
       },
       {
         pt: "rogai por nós, pecadores,",
         la: "ora pro nobis peccatoribus,",
-        pr: "óra pro nóbis pekkatóribus,"
+        pr: "Ó-ra pro NÓ-bis pek-ka-TÓ-ri-bus,"
       },
       {
         pt: "agora e na hora da nossa morte.",
         la: "nunc et in hora mortis nostrae.",
-        pr: "nunk‿et‿in óra mórtis nóstre."
+        pr: "nunk‿et‿in Ó-ra MÓR-tis NÓS-tre."
       },
       {
         pt: "Amém.",
         la: "Amen.",
-        pr: "Ámen."
+        pr: "Á-men."
       }
     ]
   },
@@ -180,17 +180,17 @@ const ORACOES = [
       {
         pt: "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         la: "Gloria Patri, et Filio, et Spiritui Sancto.",
-        pr: "Glória Pátri, et Fílio, et Spirítui Sánkto."
+        pr: "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to."
       },
       {
         pt: "Como era no princípio, agora e sempre,",
         la: "Sicut erat in principio, et nunc, et semper,",
-        pr: "Sícut‿érat‿in printchípio, et nunk, et sémper,"
+        pr: "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per,"
       },
       {
         pt: "pelos séculos dos séculos. Amém.",
         la: "et in saecula saeculorum. Amen.",
-        pr: "et‿in sékula sekulórum. Ámen."
+        pr: "et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       }
     ]
   },
@@ -202,92 +202,92 @@ const ORACOES = [
       {
         pt: "Creio em Deus Pai todo-poderoso,",
         la: "Credo in Deum Patrem omnipotentem,",
-        pr: "Krédo‿in Déum Pátrem omnipoténtem,"
+        pr: "KRÉ-do‿in DÉ-um PÁ-trem om-ni-po-TÊN-tem,"
       },
       {
         pt: "criador do céu e da terra;",
         la: "Creatorem caeli et terrae.",
-        pr: "Kreatórem tchéli‿et térre."
+        pr: "kre-a-TÓ-rem TCHÉ-li‿et TÉR-re."
       },
       {
         pt: "e em Jesus Cristo, seu único Filho, nosso Senhor;",
         la: "Et in Iesum Christum, Filium eius unicum, Dominum nostrum,",
-        pr: "Et‿in Iézum Krístum, Fílium éius únikum, Dóminum nóstrum,"
+        pr: "et‿in IÉ-zum KRÍS-tum, FÍ-li-um É-ius Ú-ni-kum, DÓ-mi-num NÓS-trum,"
       },
       {
         pt: "que foi concebido pelo poder do Espírito Santo;",
         la: "qui conceptus est de Spiritu Sancto,",
-        pr: "kui kontchéptus‿est de Spíritu Sánkto,"
+        pr: "kui kon-TCHÉP-tus‿est de SPÍ-ri-tu SÁNK-to,"
       },
       {
         pt: "nasceu da Virgem Maria;",
         la: "natus ex Maria Virgine,",
-        pr: "nátus‿eks María Vírdjine,"
+        pr: "NÁ-tus‿eks ma-RÍ-a VÍR-dji-ne,"
       },
       {
         pt: "padeceu sob Pôncio Pilatos,",
         la: "passus sub Pontio Pilato,",
-        pr: "pássus sub Póntsio Piláto,"
+        pr: "PÁS-sus sub PÔN-tsi-o pi-LÁ-to,"
       },
       {
         pt: "foi crucificado, morto e sepultado;",
         la: "crucifixus, mortuus, et sepultus,",
-        pr: "krutchifíksus, mórtuus, et sepúltus,"
+        pr: "kru-tchi-FÍK-sus, MÓR-tu-us, et se-PÚL-tus,"
       },
       {
         pt: "desceu à mansão dos mortos;",
         la: "descendit ad inferos,",
-        pr: "dechéndit ad‿ínferos,"
+        pr: "de-SHÊN-dit ad‿ÍN-fe-ros,"
       },
       {
         pt: "ressuscitou ao terceiro dia;",
         la: "tertia die resurrexit a mortuis,",
-        pr: "tértsia díe resurréksit‿a mórtuis,"
+        pr: "TÉR-tsi-a DÍ-e re-sur-RÉK-sit‿a MÓR-tu-is,"
       },
       {
         pt: "subiu aos céus;",
         la: "ascendit ad caelos,",
-        pr: "achéndit ad tchélos,"
+        pr: "a-SHÊN-dit ad TCHÉ-los,"
       },
       {
         pt: "está sentado à direita de Deus Pai todo-poderoso,",
         la: "sedet ad dexteram Dei Patris omnipotentis,",
-        pr: "sédet ad déksteram Déi Pátris omnipoténtis,"
+        pr: "SÉ-det ad DÉKS-te-ram DÉ-i PÁ-tris om-ni-po-TÊN-tis,"
       },
       {
         pt: "donde há de vir a julgar os vivos e os mortos.",
         la: "inde venturus est iudicare vivos et mortuos.",
-        pr: "índe ventúrus‿est iudikáre vívos et mórtuos."
+        pr: "ÍN-de ven-TÚ-rus‿est iu-di-KÁ-re VÍ-vos et MÓR-tu-os."
       },
       {
         pt: "Creio no Espírito Santo,",
         la: "Credo in Spiritum Sanctum,",
-        pr: "Krédo‿in Spíritum Sánktum,"
+        pr: "KRÉ-do‿in SPÍ-ri-tum SÁNK-tum,"
       },
       {
         pt: "na santa Igreja católica,",
         la: "sanctam Ecclesiam catholicam,",
-        pr: "sánktam Ekléziam katólikam,"
+        pr: "SÁNK-tam e-KLÉ-zi-am ka-TÓ-li-kam,"
       },
       {
         pt: "na comunhão dos santos,",
         la: "sanctorum communionem,",
-        pr: "sanktórum kommuniónem,"
+        pr: "sank-TÓ-rum kom-mu-ni-Ó-nem,"
       },
       {
         pt: "na remissão dos pecados,",
         la: "remissionem peccatorum,",
-        pr: "remissiónem pekkatórum,"
+        pr: "re-mis-si-Ó-nem pek-ka-TÓ-rum,"
       },
       {
         pt: "na ressurreição da carne,",
         la: "carnis resurrectionem,",
-        pr: "kárnis resurrektsiónem,"
+        pr: "KÁR-nis re-sur-rek-tsi-Ó-nem,"
       },
       {
         pt: "na vida eterna. Amém.",
         la: "vitam aeternam. Amen.",
-        pr: "vítam etérnam. Ámen."
+        pr: "VÍ-tam e-TÉR-nam. Á-men."
       }
     ]
   },
@@ -299,48 +299,48 @@ const ORACOES = [
       {
         pt: "Salve, Rainha, Mãe de misericórdia,",
         la: "Salve, Regina, Mater misericordiae,",
-        pr: "Sálve, Redjína, Máter mizerikórdie,"
+        pr: "SÁL-ve, re-DJÍ-na, MÁ-ter mi-ze-ri-KÓR-di-e,"
       },
       {
         pt: "vida, doçura e esperança nossa, salve!",
         la: "vita, dulcedo, et spes nostra, salve.",
-        pr: "víta, dultchédo, et spes nóstra, sálve."
+        pr: "VÍ-ta, dul-TCHÉ-do, et spes NÓS-tra, SÁL-ve."
       },
       {
         pt: "A vós bradamos, os degredados filhos de Eva.",
         la: "Ad te clamamus, exsules filii Hevae.",
-        pr: "Ad‿te klamámus, éksules fílii Éve."
+        pr: "ad‿te kla-MÁ-mus, ÉK-su-les FÍ-li-i É-ve."
       },
       {
         pt: "A vós suspiramos, gemendo e chorando neste vale de lágrimas.",
         la: "Ad te suspiramus, gementes et flentes in hac lacrimarum valle.",
-        pr: "Ad‿te suspirámus, djeméntes et fléntes in‿ák lakrimárum válle."
+        pr: "ad‿te sus-pi-RÁ-mus, dje-MÊN-tes et FLÊN-tes in‿ÁK la-kri-MÁ-rum VÁL-le."
       },
       {
         pt: "Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei.",
         la: "Eia, ergo, advocata nostra, illos tuos misericordes oculos ad nos converte.",
-        pr: "Éia, érgo, advokáta nóstra, íllos túos mizerikórdes ókulos ad nos kónverte."
+        pr: "É-ia, ÉR-go, ad-vo-KÁ-ta NÓS-tra, ÍL-los TÚ-os mi-ze-ri-KÓR-des Ó-ku-los ad nos KÔN-ver-te."
       },
       {
         pt: "E depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso ventre.",
         la: "Et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende.",
-        pr: "Et Iézum, benedíktum frúktum véntris túi, nóbis post‿ók eksílium osténde."
+        pr: "et IÉ-zum, be-ne-DÍK-tum FRÚK-tum VÊN-tris TÚ-i, NÓ-bis post‿ÓK ek-SÍ-li-um os-TÊN-de."
       },
       {
         pt: "Ó clemente, ó piedosa, ó doce sempre Virgem Maria.",
         la: "O clemens, O pia, O dulcis Virgo Maria.",
-        pr: "O klémens, o pía, o dúltchis Vírdjo María."
+        pr: "o KLÉ-mens, o PÍ-a, o DÚL-tchis VÍR-djo ma-RÍ-a."
       },
       {
         pt: "Rogai por nós, santa Mãe de Deus.",
         la: "Ora pro nobis, sancta Dei Genetrix.",
-        pr: "Óra pro nóbis, sánkta Déi Djenétriks.",
+        pr: "Ó-ra pro NÓ-bis, SÁNK-ta DÉ-i dje-NÉ-triks.",
         vr: "V"
       },
       {
         pt: "Para que sejamos dignos das promessas de Cristo.",
         la: "Ut digni efficiamur promissionibus Christi.",
-        pr: "Ut dínhi effitchiámur promissiónibus Krísti.",
+        pr: "ut DÍ-nhi ef-fi-tchi-Á-mur pro-mis-si-Ó-ni-bus KRÍS-ti.",
         vr: "R"
       }
     ]
@@ -353,13 +353,13 @@ const ORACOES = [
       {
         "pt": "O Anjo do Senhor anunciou a Maria.",
         "la": "Angelus Domini nuntiavit Mariae.",
-        "pr": "Ángelus Dómini nuntsiávit Maríe.",
+        "pr": "ÁN-ge-lus DÓ-mi-ni nun-tsi-Á-vit ma-RÍ-e.",
         "vr": "V"
       },
       {
         "pt": "E ela concebeu do Espírito Santo.",
         "la": "Et concepit de Spiritu Sancto.",
-        "pr": "Et kontchépit de Spíritu Sánkto.",
+        "pr": "et kon-TCHÉ-pit de SPÍ-ri-tu SÁNK-to.",
         "vr": "R"
       },
       {
@@ -368,13 +368,13 @@ const ORACOES = [
       {
         "pt": "Eis aqui a serva do Senhor.",
         "la": "Ecce ancilla Domini.",
-        "pr": "Éttche‿antchílla Dómini.",
+        "pr": "ÉT-tche‿an-TCHÍL-la DÓ-mi-ni.",
         "vr": "V"
       },
       {
         "pt": "Faça-se em mim segundo a vossa palavra.",
         "la": "Fiat mihi secundum verbum tuum.",
-        "pr": "Fíat míki sekúndum vérbum túum.",
+        "pr": "FÍ-at MÍ-ki se-KÚN-dum VÉR-bum TÚ-um.",
         "vr": "R"
       },
       {
@@ -383,13 +383,13 @@ const ORACOES = [
       {
         "pt": "E o Verbo se fez carne.",
         "la": "Et Verbum caro factum est.",
-        "pr": "Et Vérbum káro fáktum‿est.",
+        "pr": "et VÉR-bum KÁ-ro FÁK-tum‿est.",
         "vr": "V"
       },
       {
         "pt": "E habitou entre nós.",
         "la": "Et habitavit in nobis.",
-        "pr": "Et‿abitávit‿in nóbis.",
+        "pr": "et‿a-bi-TÁ-vit‿in NÓ-bis.",
         "vr": "R"
       },
       {
@@ -398,39 +398,39 @@ const ORACOES = [
       {
         "pt": "Rogai por nós, santa Mãe de Deus.",
         "la": "Ora pro nobis, sancta Dei Genetrix.",
-        "pr": "Óra pro nóbis, sánkta Déi Djenétriks.",
+        "pr": "Ó-ra pro NÓ-bis, SÁNK-ta DÉ-i dje-NÉ-triks.",
         "vr": "V"
       },
       {
         "pt": "Para que sejamos dignos das promessas de Cristo.",
         "la": "Ut digni efficiamur promissionibus Christi.",
-        "pr": "Ut dínhi effitchiámur promissiónibus Krísti.",
+        "pr": "ut DÍ-nhi ef-fi-tchi-Á-mur pro-mis-si-Ó-ni-bus KRÍS-ti.",
         "vr": "R"
       },
       {
         "pt": "Oremos.",
         "la": "Oremus.",
-        "pr": "Orémus."
+        "pr": "o-RÉ-mus."
       },
       {
         "pt": "Infundi, Senhor, como vos pedimos, a vossa graça em nossas almas,",
         "la": "Gratiam tuam, quaesumus, Domine, mentibus nostris infunde;",
-        "pr": "Grátsiam túam, kuézumus, Dómine, méntibus nóstris infúnde;"
+        "pr": "GRÁ-tsi-am TÚ-am, KUÉ-zu-mus, DÓ-mi-ne, MÊN-ti-bus NÓS-tris in-FÚN-de;"
       },
       {
         "pt": "para que nós, que pela anunciação do Anjo conhecemos a encarnação de Jesus Cristo, vosso Filho,",
         "la": "ut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus,",
-        "pr": "ut kui, Ángelo nuntsiánte, Krísti Fílii túi inkarnatsiónem konhóvimus,"
+        "pr": "ut kui, ÁN-ge-lo nun-tsi-ÁN-te, KRÍS-ti FÍ-li-i TÚ-i in-kar-na-tsi-Ó-nem ko-NHÓ-vi-mus,"
       },
       {
         "pt": "por sua paixão e morte na cruz sejamos conduzidos à glória da ressurreição.",
         "la": "per passionem eius et crucem ad resurrectionis gloriam perducamur.",
-        "pr": "per passiónem éius et krútchem ad resurrektsiónis glóriam perdukámur."
+        "pr": "per pas-si-Ó-nem É-ius et KRÚ-tchem ad re-sur-rek-tsi-Ó-nis GLÓ-ri-am per-du-KÁ-mur."
       },
       {
         "pt": "Pelo mesmo Cristo, Senhor nosso. Amém.",
         "la": "Per eundem Christum Dominum nostrum. Amen.",
-        "pr": "Per eúndem Krístum Dóminum nóstrum. Ámen."
+        "pr": "per e-ÚN-dem KRÍS-tum DÓ-mi-num NÓS-trum. Á-men."
       }
     ]
   },
@@ -442,72 +442,72 @@ const ORACOES = [
       {
         "pt": "Ave, Estrela do mar,\nsanta Mãe de Deus,",
         "la": "Ave maris stella,\nDei Mater alma,",
-        "pr": "Áve máris stélla,\nDéi Máter álma,"
+        "pr": "Á-ve MÁ-ris STÉL-la,\nDÉ-i MÁ-ter ÁL-ma,"
       },
       {
         "pt": "e sempre Virgem,\nfeliz porta do céu.",
         "la": "atque semper Virgo,\nfelix caeli porta.",
-        "pr": "átkue sémper Vírdjo,\nféliks tchéli pórta."
+        "pr": "ÁT-kue SÊM-per VÍR-djo,\nFÉ-liks TCHÉ-li PÓR-ta."
       },
       {
         "pt": "Recebendo aquele Ave\nda boca de Gabriel,",
         "la": "Sumens illud Ave\nGabrielis ore,",
-        "pr": "Súmens íllud Áve\nGabriélis óre,"
+        "pr": "SÚ-mens ÍL-lud Á-ve\nga-bri-É-lis Ó-re,"
       },
       {
         "pt": "firma-nos na paz,\nmudando o nome de Eva.",
         "la": "funda nos in pace,\nmutans Evae nomen.",
-        "pr": "fúnda nos‿in pátche,\nmútans Éve nómen."
+        "pr": "FÚN-da nos‿in PÁ-tche,\nMÚ-tans É-ve NÓ-men."
       },
       {
         "pt": "Rompe as cadeias dos réus,\ndá luz aos cegos,",
         "la": "Solve vincla reis,\nprofer lumen caecis,",
-        "pr": "Sólve vínkla réis,\nprófer lúmen tchétchis,"
+        "pr": "SÓL-ve VÍN-kla RÉ-is,\nPRÓ-fer LÚ-men TCHÉ-tchis,"
       },
       {
         "pt": "afasta os nossos males,\npede para nós todo bem.",
         "la": "mala nostra pelle,\nbona cuncta posce.",
-        "pr": "mála nóstra pélle,\nbóna kúnkta póche."
+        "pr": "MÁ-la NÓS-tra PÉL-le,\nBÓ-na KÚNK-ta PÓ-she."
       },
       {
         "pt": "Mostra que és mãe:\nreceba por ti as preces",
         "la": "Monstra te esse matrem,\nsumat per te preces,",
-        "pr": "Mónstra te‿ésse mátrem,\nsúmat per te prétches,"
+        "pr": "MÔNS-tra te‿ÉS-se MÁ-trem,\nSÚ-mat per te PRÉ-tches,"
       },
       {
         "pt": "aquele que, por nós nascido,\nquis ser teu Filho.",
         "la": "qui pro nobis natus\ntulit esse tuus.",
-        "pr": "kui pro nóbis nátus\ntúlit ésse túus."
+        "pr": "kui pro NÓ-bis NÁ-tus\nTÚ-lit ÉS-se TÚ-us."
       },
       {
         "pt": "Virgem singular,\nmansa entre todas,",
         "la": "Virgo singularis,\ninter omnes mitis,",
-        "pr": "Vírdjo singuláris,\nínter ómnes mítis,"
+        "pr": "VÍR-djo sin-gu-LÁ-ris,\nÍN-ter ÔM-nes MÍ-tis,"
       },
       {
         "pt": "a nós, livres das culpas,\nfaze-nos mansos e castos.",
         "la": "nos culpis solutos\nmites fac et castos.",
-        "pr": "nos kúlpis solútos\nmítes fak‿et kástos."
+        "pr": "nos KÚL-pis so-LÚ-tos\nMÍ-tes fak‿et KÁS-tos."
       },
       {
         "pt": "Dá-nos vida pura,\nprepara caminho seguro,",
         "la": "Vitam praesta puram,\niter para tutum,",
-        "pr": "Vítam présta púram,\níter pára tútum,"
+        "pr": "VÍ-tam PRÉS-ta PÚ-ram,\nÍ-ter PÁ-ra TÚ-tum,"
       },
       {
         "pt": "para que, vendo Jesus,\nsempre nos alegremos juntos.",
         "la": "ut videntes Iesum\nsemper collaetemur.",
-        "pr": "ut vidéntes Iézum\nsémper kolletémur."
+        "pr": "ut vi-DÊN-tes IÉ-zum\nSÊM-per kol-le-TÉ-mur."
       },
       {
         "pt": "Louvor a Deus Pai,\nglória ao Cristo altíssimo,",
         "la": "Sit laus Deo Patri,\nsummo Christo decus,",
-        "pr": "Sit láus Déo Pátri,\nsúmmo Krísto dékus,"
+        "pr": "sit LÁUS DÉ-o PÁ-tri,\nSÚM-mo KRÍS-to DÉ-kus,"
       },
       {
         "pt": "e ao Espírito Santo:\naos três, uma só honra. Amém.",
         "la": "Spiritui Sancto,\ntribus honor unus. Amen.",
-        "pr": "Spirítui Sánkto,\ntríbus ónor únus. Ámen."
+        "pr": "spi-RÍ-tu-i SÁNK-to,\nTRÍ-bus Ó-nor Ú-nus. Á-men."
       }
     ]
   },
@@ -519,47 +519,47 @@ const ORACOES = [
       {
         "pt": "Senhor, tende piedade de nós.",
         "la": "Kyrie, eleison.",
-        "pr": "Kírie, eléison."
+        "pr": "KÍ-ri-e, e-LÉ-i-son."
       },
       {
         "pt": "Cristo, tende piedade de nós.",
         "la": "Christe, eleison.",
-        "pr": "Kríste, eléison."
+        "pr": "KRÍS-te, e-LÉ-i-son."
       },
       {
         "pt": "Senhor, tende piedade de nós.",
         "la": "Kyrie, eleison.",
-        "pr": "Kírie, eléison."
+        "pr": "KÍ-ri-e, e-LÉ-i-son."
       },
       {
         "pt": "Cristo, ouvi-nos.",
         "la": "Christe, audi nos.",
-        "pr": "Kríste, áudi nos."
+        "pr": "KRÍS-te, ÁU-di nos."
       },
       {
         "pt": "Cristo, atendei-nos.",
         "la": "Christe, exaudi nos.",
-        "pr": "Kríste, eksáudi nos."
+        "pr": "KRÍS-te, ek-SÁU-di nos."
       },
       {
         "pt": "Deus Pai do céu, tende piedade de nós.",
         "la": "Pater de caelis, Deus, miserere nobis.",
-        "pr": "Páter de tchélis, Déus, mizerére nóbis."
+        "pr": "PÁ-ter de TCHÉ-lis, DÉ-us, mi-ze-RÉ-re NÓ-bis."
       },
       {
         "pt": "Deus Filho, Redentor do mundo, tende piedade de nós.",
         "la": "Fili, Redemptor mundi, Deus, miserere nobis.",
-        "pr": "Fíli, Redémptor múndi, Déus, mizerére nóbis."
+        "pr": "FÍ-li, re-DÊMP-tor MÚN-di, DÉ-us, mi-ze-RÉ-re NÓ-bis."
       },
       {
         "pt": "Deus Espírito Santo, tende piedade de nós.",
         "la": "Spiritus Sancte, Deus, miserere nobis.",
-        "pr": "Spíritus Sánkte, Déus, mizerére nóbis."
+        "pr": "SPÍ-ri-tus SÁNK-te, DÉ-us, mi-ze-RÉ-re NÓ-bis."
       },
       {
         "pt": "Santíssima Trindade, que sois um só Deus, tende piedade de nós.",
         "la": "Sancta Trinitas, unus Deus, miserere nobis.",
-        "pr": "Sánkta Trínitas, únus Déus, mizerére nóbis."
+        "pr": "SÁNK-ta TRÍ-ni-tas, Ú-nus DÉ-us, mi-ze-RÉ-re NÓ-bis."
       },
       {
         "rubrica": "A cada invocação seguinte responde-se: rogai por nós · ora pro nobis · óra pro nóbis"
@@ -567,324 +567,324 @@ const ORACOES = [
       {
         "pt": "Santa Maria,",
         "la": "Sancta Maria,",
-        "pr": "Sánkta María,"
+        "pr": "SÁNK-ta ma-RÍ-a,"
       },
       {
         "pt": "Santa Mãe de Deus,",
         "la": "Sancta Dei Genetrix,",
-        "pr": "Sánkta Déi Djenétriks,"
+        "pr": "SÁNK-ta DÉ-i dje-NÉ-triks,"
       },
       {
         "pt": "Santa Virgem das virgens,",
         "la": "Sancta Virgo virginum,",
-        "pr": "Sánkta Vírdjo vírdjinum,"
+        "pr": "SÁNK-ta VÍR-djo VÍR-dji-num,"
       },
       {
         "pt": "Mãe de Cristo,",
         "la": "Mater Christi,",
-        "pr": "Máter Krísti,"
+        "pr": "MÁ-ter KRÍS-ti,"
       },
       {
         "pt": "Mãe da Igreja,",
         "la": "Mater Ecclesiae,",
-        "pr": "Máter Eklézie,"
+        "pr": "MÁ-ter e-KLÉ-zi-e,"
       },
       {
         "pt": "Mãe de misericórdia,",
         "la": "Mater misericordiae,",
-        "pr": "Máter mizerikórdie,"
+        "pr": "MÁ-ter mi-ze-ri-KÓR-di-e,"
       },
       {
         "pt": "Mãe da divina graça,",
         "la": "Mater divinae gratiae,",
-        "pr": "Máter divíne grátsie,"
+        "pr": "MÁ-ter di-VÍ-ne GRÁ-tsi-e,"
       },
       {
         "pt": "Mãe da esperança,",
         "la": "Mater spei,",
-        "pr": "Máter spéi,"
+        "pr": "MÁ-ter SPÉ-i,"
       },
       {
         "pt": "Mãe puríssima,",
         "la": "Mater purissima,",
-        "pr": "Máter puríssima,"
+        "pr": "MÁ-ter pu-RÍS-si-ma,"
       },
       {
         "pt": "Mãe castíssima,",
         "la": "Mater castissima,",
-        "pr": "Máter kastíssima,"
+        "pr": "MÁ-ter kas-TÍS-si-ma,"
       },
       {
         "pt": "Mãe sempre virgem,",
         "la": "Mater inviolata,",
-        "pr": "Máter invioláta,"
+        "pr": "MÁ-ter in-vi-o-LÁ-ta,"
       },
       {
         "pt": "Mãe imaculada,",
         "la": "Mater intemerata,",
-        "pr": "Máter intemeráta,"
+        "pr": "MÁ-ter in-te-me-RÁ-ta,"
       },
       {
         "pt": "Mãe amável,",
         "la": "Mater amabilis,",
-        "pr": "Máter amábilis,"
+        "pr": "MÁ-ter a-MÁ-bi-lis,"
       },
       {
         "pt": "Mãe admirável,",
         "la": "Mater admirabilis,",
-        "pr": "Máter admirábilis,"
+        "pr": "MÁ-ter ad-mi-RÁ-bi-lis,"
       },
       {
         "pt": "Mãe do bom conselho,",
         "la": "Mater boni consilii,",
-        "pr": "Máter bóni konsílii,"
+        "pr": "MÁ-ter BÓ-ni kon-SÍ-li-i,"
       },
       {
         "pt": "Mãe do Criador,",
         "la": "Mater Creatoris,",
-        "pr": "Máter Kreatóris,"
+        "pr": "MÁ-ter kre-a-TÓ-ris,"
       },
       {
         "pt": "Mãe do Salvador,",
         "la": "Mater Salvatoris,",
-        "pr": "Máter Salvatóris,"
+        "pr": "MÁ-ter sal-va-TÓ-ris,"
       },
       {
         "pt": "Virgem prudentíssima,",
         "la": "Virgo prudentissima,",
-        "pr": "Vírdjo prudentíssima,"
+        "pr": "VÍR-djo pru-den-TÍS-si-ma,"
       },
       {
         "pt": "Virgem venerável,",
         "la": "Virgo veneranda,",
-        "pr": "Vírdjo veneránda,"
+        "pr": "VÍR-djo ve-ne-RÁN-da,"
       },
       {
         "pt": "Virgem louvável,",
         "la": "Virgo praedicanda,",
-        "pr": "Vírdjo predikánda,"
+        "pr": "VÍR-djo pre-di-KÁN-da,"
       },
       {
         "pt": "Virgem poderosa,",
         "la": "Virgo potens,",
-        "pr": "Vírdjo pótens,"
+        "pr": "VÍR-djo PÓ-tens,"
       },
       {
         "pt": "Virgem clemente,",
         "la": "Virgo clemens,",
-        "pr": "Vírdjo klémens,"
+        "pr": "VÍR-djo KLÉ-mens,"
       },
       {
         "pt": "Virgem fiel,",
         "la": "Virgo fidelis,",
-        "pr": "Vírdjo fidélis,"
+        "pr": "VÍR-djo fi-DÉ-lis,"
       },
       {
         "pt": "Espelho de justiça,",
         "la": "Speculum iustitiae,",
-        "pr": "Spékulum iustítsie,"
+        "pr": "SPÉ-ku-lum ius-TÍ-tsi-e,"
       },
       {
         "pt": "Sede da sabedoria,",
         "la": "Sedes sapientiae,",
-        "pr": "Sédes sapiéntsie,"
+        "pr": "SÉ-des sa-pi-ÊN-tsi-e,"
       },
       {
         "pt": "Causa da nossa alegria,",
         "la": "Causa nostrae laetitiae,",
-        "pr": "Káuza nóstre letítsie,"
+        "pr": "KÁU-za NÓS-tre le-TÍ-tsi-e,"
       },
       {
         "pt": "Vaso espiritual,",
         "la": "Vas spirituale,",
-        "pr": "Vas spirituále,"
+        "pr": "vas spi-ri-tu-Á-le,"
       },
       {
         "pt": "Vaso honorífico,",
         "la": "Vas honorabile,",
-        "pr": "Vas onorábile,"
+        "pr": "vas o-no-RÁ-bi-le,"
       },
       {
         "pt": "Vaso insigne de devoção,",
         "la": "Vas insigne devotionis,",
-        "pr": "Vas insínhe devotsiónis,"
+        "pr": "vas in-SÍ-nhe de-vo-tsi-Ó-nis,"
       },
       {
         "pt": "Rosa mística,",
         "la": "Rosa mystica,",
-        "pr": "Róza místika,"
+        "pr": "RÓ-za MÍS-ti-ka,"
       },
       {
         "pt": "Torre de Davi,",
         "la": "Turris Davidica,",
-        "pr": "Túrris Davídika,"
+        "pr": "TÚR-ris da-VÍ-di-ka,"
       },
       {
         "pt": "Torre de marfim,",
         "la": "Turris eburnea,",
-        "pr": "Túrris ebúrnea,"
+        "pr": "TÚR-ris e-BÚR-ne-a,"
       },
       {
         "pt": "Casa de ouro,",
         "la": "Domus aurea,",
-        "pr": "Dómus áurea,"
+        "pr": "DÓ-mus ÁU-re-a,"
       },
       {
         "pt": "Arca da aliança,",
         "la": "Foederis arca,",
-        "pr": "Féderis árka,"
+        "pr": "FÉ-de-ris ÁR-ka,"
       },
       {
         "pt": "Porta do céu,",
         "la": "Ianua caeli,",
-        "pr": "Iánua tchéli,"
+        "pr": "IÁ-nu-a TCHÉ-li,"
       },
       {
         "pt": "Estrela da manhã,",
         "la": "Stella matutina,",
-        "pr": "Stélla matutína,"
+        "pr": "STÉL-la ma-tu-TÍ-na,"
       },
       {
         "pt": "Saúde dos enfermos,",
         "la": "Salus infirmorum,",
-        "pr": "Sálus infirmórum,"
+        "pr": "SÁ-lus in-fir-MÓ-rum,"
       },
       {
         "pt": "Refúgio dos pecadores,",
         "la": "Refugium peccatorum,",
-        "pr": "Refúdjium pekkatórum,"
+        "pr": "re-FÚ-dji-um pek-ka-TÓ-rum,"
       },
       {
         "pt": "Conforto dos migrantes,",
         "la": "Solacium migrantium,",
-        "pr": "Solátsium migrántsium,"
+        "pr": "so-LÁ-tsi-um mi-GRÁN-tsi-um,"
       },
       {
         "pt": "Consoladora dos aflitos,",
         "la": "Consolatrix afflictorum,",
-        "pr": "Konsolátriks afliktórum,"
+        "pr": "kon-so-LÁ-triks a-flik-TÓ-rum,"
       },
       {
         "pt": "Auxílio dos cristãos,",
         "la": "Auxilium Christianorum,",
-        "pr": "Auksílium Kristianórum,"
+        "pr": "auk-SÍ-li-um kris-ti-a-NÓ-rum,"
       },
       {
         "pt": "Rainha dos Anjos,",
         "la": "Regina Angelorum,",
-        "pr": "Redjína Andjelórum,"
+        "pr": "re-DJÍ-na an-dje-LÓ-rum,"
       },
       {
         "pt": "Rainha dos Patriarcas,",
         "la": "Regina Patriarcharum,",
-        "pr": "Redjína Patriarkárum,"
+        "pr": "re-DJÍ-na pa-tri-ar-KÁ-rum,"
       },
       {
         "pt": "Rainha dos Profetas,",
         "la": "Regina Prophetarum,",
-        "pr": "Redjína Profetárum,"
+        "pr": "re-DJÍ-na pro-fe-TÁ-rum,"
       },
       {
         "pt": "Rainha dos Apóstolos,",
         "la": "Regina Apostolorum,",
-        "pr": "Redjína Apostolórum,"
+        "pr": "re-DJÍ-na a-pos-to-LÓ-rum,"
       },
       {
         "pt": "Rainha dos Mártires,",
         "la": "Regina Martyrum,",
-        "pr": "Redjína Mártirum,"
+        "pr": "re-DJÍ-na MÁR-ti-rum,"
       },
       {
         "pt": "Rainha dos Confessores,",
         "la": "Regina Confessorum,",
-        "pr": "Redjína Konfessórum,"
+        "pr": "re-DJÍ-na kon-fes-SÓ-rum,"
       },
       {
         "pt": "Rainha das Virgens,",
         "la": "Regina Virginum,",
-        "pr": "Redjína Vírdjinum,"
+        "pr": "re-DJÍ-na VÍR-dji-num,"
       },
       {
         "pt": "Rainha de todos os Santos,",
         "la": "Regina Sanctorum omnium,",
-        "pr": "Redjína Sanktórum ómnium,"
+        "pr": "re-DJÍ-na sank-TÓ-rum ÔM-ni-um,"
       },
       {
         "pt": "Rainha concebida sem pecado original,",
         "la": "Regina sine labe originali concepta,",
-        "pr": "Redjína síne lábe oridjinále kontchépta,"
+        "pr": "re-DJÍ-na SÍ-ne LÁ-be o-ri-dji-NÁ-le kon-TCHÉP-ta,"
       },
       {
         "pt": "Rainha assunta ao céu,",
         "la": "Regina in caelum assumpta,",
-        "pr": "Redjína in tchélum assúmpta,"
+        "pr": "re-DJÍ-na in TCHÉ-lum as-SÚMP-ta,"
       },
       {
         "pt": "Rainha do sacratíssimo Rosário,",
         "la": "Regina sacratissimi Rosarii,",
-        "pr": "Redjína sakratíssimi Rozárii,"
+        "pr": "re-DJÍ-na sa-kra-TÍS-si-mi ro-ZÁ-ri-i,"
       },
       {
         "pt": "Rainha da família,",
         "la": "Regina familiae,",
-        "pr": "Redjína famílie,"
+        "pr": "re-DJÍ-na fa-MÍ-li-e,"
       },
       {
         "pt": "Rainha da paz,",
         "la": "Regina pacis,",
-        "pr": "Redjína pátchis,"
+        "pr": "re-DJÍ-na PÁ-tchis,"
       },
       {
         "pt": "Cordeiro de Deus, que tirais o pecado do mundo, perdoai-nos, Senhor.",
         "la": "Agnus Dei, qui tollis peccata mundi, parce nobis, Domine.",
-        "pr": "Ánhus Déi, kui tóllis pekkáta múndi, pártche nóbis, Dómine."
+        "pr": "Á-nhus DÉ-i, kui TÓL-lis pek-KÁ-ta MÚN-di, PÁR-tche NÓ-bis, DÓ-mi-ne."
       },
       {
         "pt": "Cordeiro de Deus, que tirais o pecado do mundo, ouvi-nos, Senhor.",
         "la": "Agnus Dei, qui tollis peccata mundi, exaudi nos, Domine.",
-        "pr": "Ánhus Déi, kui tóllis pekkáta múndi, eksáudi nos, Dómine."
+        "pr": "Á-nhus DÉ-i, kui TÓL-lis pek-KÁ-ta MÚN-di, ek-SÁU-di nos, DÓ-mi-ne."
       },
       {
         "pt": "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.",
         "la": "Agnus Dei, qui tollis peccata mundi, miserere nobis.",
-        "pr": "Ánhus Déi, kui tóllis pekkáta múndi, mizerére nóbis."
+        "pr": "Á-nhus DÉ-i, kui TÓL-lis pek-KÁ-ta MÚN-di, mi-ze-RÉ-re NÓ-bis."
       },
       {
         "pt": "Rogai por nós, santa Mãe de Deus.",
         "la": "Ora pro nobis, sancta Dei Genetrix.",
-        "pr": "Óra pro nóbis, sánkta Déi Djenétriks.",
+        "pr": "Ó-ra pro NÓ-bis, SÁNK-ta DÉ-i dje-NÉ-triks.",
         "vr": "V"
       },
       {
         "pt": "Para que sejamos dignos das promessas de Cristo.",
         "la": "Ut digni efficiamur promissionibus Christi.",
-        "pr": "Ut dínhi effitchiámur promissiónibus Krísti.",
+        "pr": "ut DÍ-nhi ef-fi-tchi-Á-mur pro-mis-si-Ó-ni-bus KRÍS-ti.",
         "vr": "R"
       },
       {
         "pt": "Oremos.",
         "la": "Oremus.",
-        "pr": "Orémus."
+        "pr": "o-RÉ-mus."
       },
       {
         "pt": "Concedei a vossos servos, nós vos pedimos, Senhor Deus, perpétua saúde de alma e de corpo;",
         "la": "Concede nos famulos tuos, quaesumus, Domine Deus, perpetua mentis et corporis sanitate gaudere:",
-        "pr": "Kontchéde nos fámulos túos, kuézumus, Dómine Déus, perpétua méntis et kórporis sanitáte gaudére:"
+        "pr": "kon-TCHÉ-de nos FÁ-mu-los TÚ-os, KUÉ-zu-mus, DÓ-mi-ne DÉ-us, per-PÉ-tu-a MÊN-tis et KÓR-po-ris sa-ni-TÁ-te gau-DÉ-re:"
       },
       {
         "pt": "e, pela gloriosa intercessão da bem-aventurada sempre Virgem Maria,",
         "la": "et gloriosa beatae Mariae semper Virginis intercessione,",
-        "pr": "et glorióza beáte Maríe sémper Vírdjinis intertchessióne,"
+        "pr": "et glo-ri-Ó-za be-Á-te ma-RÍ-e SÊM-per VÍR-dji-nis in-ter-tches-si-Ó-ne,"
       },
       {
         "pt": "livrai-nos da presente tristeza e dai-nos gozar da eterna alegria.",
         "la": "a praesenti liberari tristitia, et aeterna perfrui laetitia.",
-        "pr": "a prezénti liberári tristítsia, et etérna pérfrui letítsia."
+        "pr": "a pre-ZÊN-ti li-be-RÁ-ri tris-TÍ-tsi-a, et e-TÉR-na PÉR-fru-i le-TÍ-tsi-a."
       },
       {
         "pt": "Por Cristo, Senhor nosso. Amém.",
         "la": "Per Christum Dominum nostrum. Amen.",
-        "pr": "Per Krístum Dóminum nóstrum. Ámen."
+        "pr": "per KRÍS-tum DÓ-mi-num NÓS-trum. Á-men."
       }
     ]
   },
@@ -897,13 +897,13 @@ const ORACOES = [
       {
         "pt": "Concedei-me que Vos louve, Virgem Sagrada.",
         "la": "Dignare me laudare te, Virgo sacrata.",
-        "pr": "Dinháre me laudáre te, Vírdjo sakráta.",
+        "pr": "di-NHÁ-re me lau-DÁ-re te, VÍR-djo sa-KRÁ-ta.",
         "vr": "V"
       },
       {
         "pt": "Dai-me valor contra os vossos inimigos.",
         "la": "Da mihi virtutem contra hostes tuos.",
-        "pr": "Da míki virtútem kóntra óstes túos.",
+        "pr": "da MÍ-ki vir-TÚ-tem KÔN-tra ÓS-tes TÚ-os.",
         "vr": "R"
       },
       {
@@ -922,18 +922,18 @@ const ORACOES = [
       {
         "pt": "Sois Bem-aventurada, Virgem Maria, que levastes em vosso seio o Senhor, Criador do mundo; destes à luz a Quem Vos formou, e sois Virgem perpétua.",
         "la": "Beata es, Virgo Maria, quae Dominum portasti, Creatorem mundi; genuisti qui te fecit, et in aeternum permanes Virgo.",
-        "pr": "Beáta‿es, Vírdjo María, kue Dóminum portásti, Kreatórem múndi; djenuísti kui te fétchit, et‿in etérnum permánes Vírdjo."
+        "pr": "be-Á-ta‿es, VÍR-djo ma-RÍ-a, kue DÓ-mi-num por-TÁS-ti, kre-a-TÓ-rem MÚN-di; dje-nu-ÍS-ti kui te FÉ-tchit, et‿in e-TÉR-num per-MÁ-nes VÍR-djo."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -942,18 +942,18 @@ const ORACOES = [
       {
         "pt": "Ó Santa e imaculada virgindade, não sei com que louvores Vos possa exaltar; pois quem os céus não puderam conter, Vós O levastes em vosso seio.",
         "la": "O sancta et immaculata virginitas, quibus te laudibus efferam nescio: quia quem caeli capere non poterant, tuo gremio contulisti.",
-        "pr": "O sánkta‿et immakuláta virdjínitas, kuíbus te láudibus éfferam néchio: kuía kuem tchéli kápere non póterant, túo grémio kontulísti."
+        "pr": "o SÁNK-ta‿et im-ma-ku-LÁ-ta vir-DJÍ-ni-tas, KUÍ-bus te LÁU-di-bus ÉF-fe-ram NÉ-shi-o: KUÍ-a kuem TCHÉ-li KÁ-pe-re non PÓ-te-rant, TÚ-o GRÉ-mi-o kon-tu-LÍS-ti."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -962,18 +962,18 @@ const ORACOES = [
       {
         "pt": "Sois toda formosa, Virgem Maria, e não há mancha original em vós.",
         "la": "Tota pulchra es, Virgo Maria, et macula originalis non est in te.",
-        "pr": "Tóta púlkra‿es, Vírdjo María, et mákula oridjinális non‿est‿in te."
+        "pr": "TÓ-ta PÚL-kra‿es, VÍR-djo ma-RÍ-a, et MÁ-ku-la o-ri-dji-NÁ-lis non‿est‿in te."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -982,18 +982,18 @@ const ORACOES = [
       {
         "pt": "Possuís, ó Virgem Maria, tantos privilégios, quantas são as estrelas no céu.",
         "la": "Plura habes, o Virgo, privilegia quam sidera caelum.",
-        "pr": "Plúra‿ábes, o Vírdjo, privilédjia kuam sídera tchélum."
+        "pr": "PLÚ-ra‿Á-bes, o VÍR-djo, pri-vi-LÉ-dji-a kuam SÍ-de-ra TCHÉ-lum."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1012,18 +1012,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, imperatriz do céu, conduzi-nos convosco aos gozos do paraíso.",
         "la": "Gloria tibi, imperatrix caelorum: duc nos tecum ad gaudia paradisi.",
-        "pr": "Glória tíbi, imperátriks tchelórum: duk nos tékum ad gáudia paradízi."
+        "pr": "GLÓ-ri-a TÍ-bi, im-pe-RÁ-triks tche-LÓ-rum: duk nos TÉ-kum ad GÁU-di-a pa-ra-DÍ-zi."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1032,18 +1032,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, tesoureira das graças do Senhor, dai-nos parte no vosso tesouro.",
         "la": "Gloria tibi, thesauraria gratiarum Domini: fac nos participes thesauri tui.",
-        "pr": "Glória tíbi, tezaurária gratsiárum Dómini: fak nos partítchipes tezáuri túi."
+        "pr": "GLÓ-ri-a TÍ-bi, te-zau-RÁ-ri-a gra-tsi-Á-rum DÓ-mi-ni: fak nos par-TÍ-tchi-pes te-ZÁU-ri TÚ-i."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1052,18 +1052,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, medianeira entre Deus e os homens, tornai-nos propício o Todo-poderoso.",
         "la": "Gloria tibi, mediatrix inter Deum et hominem: fac nobis propitium Omnipotentem.",
-        "pr": "Glória tíbi, mediátriks ínter Déum et‿óminem: fak nóbis propítsium Omnipoténtem."
+        "pr": "GLÓ-ri-a TÍ-bi, me-di-Á-triks ÍN-ter DÉ-um et‿Ó-mi-nem: fak NÓ-bis pro-PÍ-tsi-um om-ni-po-TÊN-tem."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1072,18 +1072,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, que esmagais as heresias e o demônio: sede nossa guia piedosa.",
         "la": "Gloria tibi, quae haereses et daemones conteris: esto nobis pia dux.",
-        "pr": "Glória tíbi, kue érezes et démones kónteris: ésto nóbis pía duks."
+        "pr": "GLÓ-ri-a TÍ-bi, kue É-re-zes et DÉ-mo-nes KÔN-te-ris: ÉS-to NÓ-bis PÍ-a duks."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1102,18 +1102,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, refúgio dos pecadores; intercedei por nós junto do Senhor.",
         "la": "Gloria tibi, refugium peccatorum: intercede pro nobis ad Dominum.",
-        "pr": "Glória tíbi, refúdjium pekkatórum: intertchéde pro nóbis ad Dóminum."
+        "pr": "GLÓ-ri-a TÍ-bi, re-FÚ-dji-um pek-ka-TÓ-rum: in-ter-TCHÉ-de pro NÓ-bis ad DÓ-mi-num."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1122,18 +1122,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, Mãe dos órfãos; fazei que nos seja propício o Pai Todo-Poderoso.",
         "la": "Gloria tibi, orphanorum mater: fac nobis propitium Patrem omnipotentem.",
-        "pr": "Glória tíbi, orfanórum máter: fak nóbis propítsium Pátrem omnipoténtem."
+        "pr": "GLÓ-ri-a TÍ-bi, or-fa-NÓ-rum MÁ-ter: fak NÓ-bis pro-PÍ-tsi-um PÁ-trem om-ni-po-TÊN-tem."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1142,18 +1142,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, alegria dos justos; conduzi-nos convosco às alegrias do céu.",
         "la": "Gloria tibi, laetitia iustorum: duc nos tecum ad gaudia caeli.",
-        "pr": "Glória tíbi, letítsia iustórum: duk nos tékum ad gáudia tchéli."
+        "pr": "GLÓ-ri-a TÍ-bi, le-TÍ-tsi-a ius-TÓ-rum: duk nos TÉ-kum ad GÁU-di-a TCHÉ-li."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1162,18 +1162,18 @@ const ORACOES = [
       {
         "pt": "Glória a Vós, nossa auxiliadora mui prestimosa na vida e na morte; conduzi-nos convosco para o reino do céu.",
         "la": "Gloria tibi, in vita et in morte promptissima adiutrix: duc nos tecum ad regnum caeli.",
-        "pr": "Glória tíbi, in víta‿et‿in mórte promptíssima adiútriks: duk nos tékum ad rénhum tchéli."
+        "pr": "GLÓ-ri-a TÍ-bi, in VÍ-ta‿et‿in MÓR-te promp-TÍS-si-ma ad-IÚ-triks: duk nos TÉ-kum ad RÉ-nhum TCHÉ-li."
       },
       {
         "pt": "Alegrai-Vos, Virgem Maria.",
         "la": "Gaude, Maria Virgo.",
-        "pr": "Gáude, María Vírdjo.",
+        "pr": "GÁU-de, ma-RÍ-a VÍR-djo.",
         "vr": "V"
       },
       {
         "pt": "Alegrai-Vos mil vezes.",
         "la": "Gaude millies.",
-        "pr": "Gáude míllies.",
+        "pr": "GÁU-de MÍL-li-es.",
         "vr": "R"
       },
       {
@@ -1186,77 +1186,77 @@ const ORACOES = [
       {
         "pt": "Oremos.",
         "la": "Oremus.",
-        "pr": "Orémus."
+        "pr": "o-RÉ-mus."
       },
       {
         "pt": "Ave, Maria, Filha de Deus Pai;\nAve, Maria, Mãe de Deus Filho;",
         "la": "Ave, Maria, Filia Dei Patris;\nAve, Maria, Mater Dei Filii;",
-        "pr": "Áve, María, Fília Déi Pátris;\nÁve, María, Máter Déi Fílii;"
+        "pr": "Á-ve, ma-RÍ-a, FÍ-li-a DÉ-i PÁ-tris;\nÁ-ve, ma-RÍ-a, MÁ-ter DÉ-i FÍ-li-i;"
       },
       {
         "pt": "Ave, Maria, Esposa do Espírito Santo;\nAve, Maria, templo da Santíssima Trindade;",
         "la": "Ave, Maria, Sponsa Spiritus Sancti;\nAve, Maria, Templum totius Trinitatis;",
-        "pr": "Áve, María, Spónsa Spíritus Sánkti;\nÁve, María, Témplum totsíus Trinitátis;"
+        "pr": "Á-ve, ma-RÍ-a, SPÔN-sa SPÍ-ri-tus SÁNK-ti;\nÁ-ve, ma-RÍ-a, TÊM-plum to-TSÍ-us tri-ni-TÁ-tis;"
       },
       {
         "pt": "Ave, Maria, Senhora minha, meu bem, meu amor, Rainha do meu coração,",
         "la": "Ave, Maria, Domina mea, bonum meum, dilectio mea, regina cordis mei,",
-        "pr": "Áve, María, Dómina méa, bónum méum, diléktsio méa, redjína kórdis méi,"
+        "pr": "Á-ve, ma-RÍ-a, DÓ-mi-na MÉ-a, BÓ-num MÉ-um, di-LÉK-tsi-o MÉ-a, re-DJÍ-na KÓR-dis MÉ-i,"
       },
       {
         "pt": "Mãe, vida, doçura e esperança minha mui querida, meu coração e minha alma.",
         "la": "mater, vita, dulcedo et spes mea carissima, cor meum et anima mea!",
-        "pr": "máter, víta, dultchédo‿et spes méa karíssima, kor méum et‿ánima méa!"
+        "pr": "MÁ-ter, VÍ-ta, dul-TCHÉ-do‿et spes MÉ-a ka-RÍS-si-ma, kor MÉ-um et‿Á-ni-ma MÉ-a!"
       },
       {
         "pt": "Sou todo vosso, e tudo o que possuo é vosso, ó Virgem sobre todos bendita.",
         "la": "Sum totus tuus, et omnia mea tua sunt, o Virgo super omnia benedicta.",
-        "pr": "Sum tótus túus, et‿ómnia méa túa sunt, o Vírdjo súper ómnia benedíkta."
+        "pr": "sum TÓ-tus TÚ-us, et‿ÔM-ni-a MÉ-a TÚ-a sunt, o VÍR-djo SÚ-per ÔM-ni-a be-ne-DÍK-ta."
       },
       {
         "pt": "Esteja, pois, em mim a vossa alma para engrandecer o Senhor;",
         "la": "Sit ergo in me anima tua ut magnificet Dominum;",
-        "pr": "Sit‿érgo‿in me ánima túa ut manhífitchet Dóminum;"
+        "pr": "sit‿ÉR-go‿in me Á-ni-ma TÚ-a ut ma-NHÍ-fi-tchet DÓ-mi-num;"
       },
       {
         "pt": "esteja em mim vosso espírito para rejubilar em Deus.",
         "la": "sit in me spiritus tuus ut exsultet in Deo.",
-        "pr": "sit‿in me spíritus túus ut eksúltet‿in Déo."
+        "pr": "sit‿in me SPÍ-ri-tus TÚ-us ut ek-SÚL-tet‿in DÉ-o."
       },
       {
         "pt": "Colocai-Vos, ó Virgem fiel, como selo sobre o meu coração,",
         "la": "Pone te, o Virgo fidelis, ut signaculum super cor meum,",
-        "pr": "Póne te, o Vírdjo fidélis, ut sinhákulum súper kor méum,"
+        "pr": "PÓ-ne te, o VÍR-djo fi-DÉ-lis, ut si-NHÁ-ku-lum SÚ-per kor MÉ-um,"
       },
       {
         "pt": "para que, em Vós e por Vós, seja eu achado fiel a Deus.",
         "la": "ut in te et per te Deo fidelis inveniar.",
-        "pr": "ut‿in te‿et per te Déo fidélis invéniar."
+        "pr": "ut‿in te‿et per te DÉ-o fi-DÉ-lis in-VÉ-ni-ar."
       },
       {
         "pt": "Concedei, ó Mãe de misericórdia, que me encontre no número daqueles",
         "la": "Da, o Mater misericordiae, ut inter illos numerer",
-        "pr": "Da, o Máter mizerikórdie, ut‿ínter íllos númerer"
+        "pr": "da, o MÁ-ter mi-ze-ri-KÓR-di-e, ut‿ÍN-ter ÍL-los NÚ-me-rer"
       },
       {
         "pt": "que amais, ensinais, guiais, sustentais e protegeis como filhos.",
         "la": "quos tamquam filios amas, doces, dirigis, foves et protegis.",
-        "pr": "kuos támkuam fílios ámas, dótches, díridjis, fóves et prótedjis."
+        "pr": "kuos TÁM-kuam FÍ-li-os Á-mas, DÓ-tches, DÍ-ri-djis, FÓ-ves et PRÓ-te-djis."
       },
       {
         "pt": "Fazei que, por vosso amor, despreze todas as consolações da terra e aspire só às celestes;",
         "la": "Fac ut amore tui despiciam omnes terrenas consolationes et solis caelestibus inhaeream,",
-        "pr": "Fak ut‿amóre túi despítchiam ómnes terrénas konsolatsiónes et sólis tcheléstibus inéream,"
+        "pr": "fak ut‿a-MÓ-re TÚ-i des-PÍ-tchi-am ÔM-nes ter-RÉ-nas kon-so-la-tsi-Ó-nes et SÓ-lis tche-LÉS-ti-bus i-NÉ-re-am,"
       },
       {
         "pt": "até que, para glória do Pai, Jesus Cristo, vosso Filho, seja formado em mim, pelo Espírito Santo, vosso Esposo fidelíssimo, e por Vós, sua Esposa mui fiel.",
         "la": "donec per Spiritum Sanctum, fidelissimum Sponsum tuum, et per te, fidelissimam ipsius sponsam, formetur in me Iesus Christus ad gloriam Patris.",
-        "pr": "dónek per Spíritum Sánktum, fidelíssimum Spónsum túum, et per te, fidelíssimam ipsíus spónsam, formétur‿in me Iézus Krístus ad glóriam Pátris."
+        "pr": "DÓ-nek per SPÍ-ri-tum SÁNK-tum, fi-de-LÍS-si-mum SPÔN-sum TÚ-um, et per te, fi-de-LÍS-si-mam ip-SÍ-us SPÔN-sam, for-MÉ-tur‿in me IÉ-zus KRÍS-tus ad GLÓ-ri-am PÁ-tris."
       },
       {
         "pt": "Assim seja.",
         "la": "Amen.",
-        "pr": "Ámen."
+        "pr": "Á-men."
       },
       {
         "secao": "À vossa proteção",
@@ -1265,17 +1265,17 @@ const ORACOES = [
       {
         "pt": "À vossa proteção recorremos, santa Mãe de Deus;",
         "la": "Sub tuum praesidium confugimus, sancta Dei Genetrix;",
-        "pr": "Sub túum prezídium konfúdjimus, sánkta Déi Djenétriks;"
+        "pr": "sub TÚ-um pre-ZÍ-di-um kon-FÚ-dji-mus, SÁNK-ta DÉ-i dje-NÉ-triks;"
       },
       {
         "pt": "não desprezeis as nossas súplicas em nossas necessidades;",
         "la": "nostras deprecationes ne despicias in necessitatibus nostris;",
-        "pr": "nóstras deprekatsiónes ne despítchias‿in netchessitátibus nóstris;"
+        "pr": "NÓS-tras de-pre-ka-tsi-Ó-nes ne des-PÍ-tchi-as‿in ne-tches-si-TÁ-ti-bus NÓS-tris;"
       },
       {
         "pt": "mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita. Amém.",
         "la": "sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta. Amen.",
-        "pr": "sed‿a perículis kúnktis líbera nos sémper, Vírdjo glorióza‿et benedíkta. Ámen."
+        "pr": "sed‿a pe-RÍ-cu-lis KÚNK-tis LÍ-be-ra nos SÊM-per, VÍR-djo glo-ri-Ó-za‿et be-ne-DÍK-ta. Á-men."
       }
     ]
   },
@@ -1290,7 +1290,7 @@ const ORACOES = [
       {
         "pt": "Deus vos salve, filha de Deus Pai!\nDeus vos salve, mãe de Deus Filho!\nDeus vos salve, esposa do Espírito Santo!\nDeus vos salve, sacrário da Santíssima Trindade!",
         "la": "Ave, Filia Dei Patris!\nAve, Mater Dei Filii!\nAve, Sponsa Spiritus Sancti!\nAve, Sacrarium totius Trinitatis!",
-        "pr": "Áve, Fília Déi Pátris!\nÁve, Máter Déi Fílii!\nÁve, Spónsa Spíritus Sánkti!\nÁve, Sakrárium totsíus Trinitátis!"
+        "pr": "Á-ve, FÍ-li-a DÉ-i PÁ-tris!\nÁ-ve, MÁ-ter DÉ-i FÍ-li-i!\nÁ-ve, SPÔN-sa SPÍ-ri-tus SÁNK-ti!\nÁ-ve, sa-KRÁ-ri-um to-TSÍ-us tri-ni-TÁ-tis!"
       },
       {
         "secao": "Matinas",
@@ -1299,30 +1299,30 @@ const ORACOES = [
       {
         "pt": "Eia, meus lábios, anunciai agora os louvores e os elogios da bem-aventurada Virgem.",
         "la": "Eia, mea labia, nunc annuntiate laudes et praeconia Virginis beatae.",
-        "pr": "Éia, méa lábia, nunk‿annuntsiáte láudes et prekónia Vírdjinis beáte."
+        "pr": "É-ia, MÉ-a LÁ-bi-a, nunk‿an-nun-tsi-Á-te LÁU-des et pre-KÓ-ni-a VÍR-dji-nis be-Á-te."
       },
       {
         "pt": "Senhora, vinde em meu auxílio.",
         "la": "Domina, in adiutorium meum intende.",
-        "pr": "Dómina, in‿adiutórium méum inténde.",
+        "pr": "DÓ-mi-na, in‿ad-iu-TÓ-ri-um MÉ-um in-TÊN-de.",
         "vr": "V"
       },
       {
         "pt": "Defendei-me com poder da mão dos inimigos.",
         "la": "Me de manu hostium potenter defende.",
-        "pr": "Me de mánu óstium poténter defénde.",
+        "pr": "me de MÁ-nu ÓS-ti-um po-TÊN-ter de-FÊN-de.",
         "vr": "R"
       },
       {
         "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -1331,45 +1331,45 @@ const ORACOES = [
       {
         "pt": "Salve, Senhora do mundo,\nRainha dos céus;\nsalve, Virgem das virgens,\nestrela da manhã.",
         "la": "Salve, mundi Domina,\ncaelorum Regina:\nSalve, Virgo virginum,\nstella matutina.",
-        "pr": "Sálve, múndi Dómina,\ntchelórum Redjína:\nSálve, Vírdjo vírdjinum,\nstélla matutína."
+        "pr": "SÁL-ve, MÚN-di DÓ-mi-na,\ntche-LÓ-rum re-DJÍ-na:\nSÁL-ve, VÍR-djo VÍR-dji-num,\nSTÉL-la ma-tu-TÍ-na."
       },
       {
         "pt": "Salve, cheia de graça,\nclara de luz divina;\nem auxílio do mundo,\nSenhora, apressai-vos.",
         "la": "Salve, plena gratia,\nclara luce divina.\nMundi in auxilium,\nDomina, festina.",
-        "pr": "Sálve, pléna grátsia,\nklára lútche divína.\nMúndi‿in‿auksílium,\nDómina, festína."
+        "pr": "SÁL-ve, PLÉ-na GRÁ-tsi-a,\nKLÁ-ra LÚ-tche di-VÍ-na.\nMÚN-di‿in‿auk-SÍ-li-um,\nDÓ-mi-na, fes-TÍ-na."
       },
       {
         "pt": "Desde a eternidade o Senhor\nvos predestinou\npara Mãe do Verbo unigênito,\npelo qual criou",
         "la": "Ab aeterno Dominus\nte praeordinavit\nmatrem unigeniti\nVerbi, quo creavit",
-        "pr": "Ab‿etérno Dóminus\nte preordinávit\nmátrem unidjéniti\nVérbi, kuo kreávit"
+        "pr": "ab‿e-TÉR-no DÓ-mi-nus\nte pre-or-di-NÁ-vit\nMÁ-trem u-ni-DJÉ-ni-ti\nVÉR-bi, kuo kre-Á-vit"
       },
       {
         "pt": "a terra, o mar e os céus;\ne vos adornou, formosa,\ncomo sua Esposa, vós que\nem Adão não pecastes.\nAmém.",
         "la": "terram, pontum, aethera,\nte pulchram ornavit\nsibi Sponsam, quae\nin Adam non peccavit.\nAmen.",
-        "pr": "térram, póntum, étera,\nte púlkram ornávit\nsíbi Spónsam, kue\nin‿Ádam non pekkávit.\nÁmen."
+        "pr": "TÉR-ram, PÔN-tum, É-te-ra,\nte PÚL-kram or-NÁ-vit\nSÍ-bi SPÔN-sam, kue\nin‿Á-dam non pek-KÁ-vit.\nÁ-men."
       },
       {
         "pt": "Deus a escolheu e a predestinou.",
         "la": "Elegit eam Deus, et praeelegit eam.",
-        "pr": "Elédjit‿éam Déus, et pre‿elédjit‿éam.",
+        "pr": "e-LÉ-djit‿É-am DÉ-us, et pre‿e-LÉ-djit‿É-am.",
         "vr": "V"
       },
       {
         "pt": "Fê-la habitar em seu tabernáculo.",
         "la": "In tabernaculo suo habitare fecit eam.",
-        "pr": "In tabernákulo súo abitáre fétchit‿éam.",
+        "pr": "in ta-ber-NÁ-ku-lo SÚ-o a-bi-TÁ-re FÉ-tchit‿É-am.",
         "vr": "R"
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
@@ -1378,57 +1378,57 @@ const ORACOES = [
       {
         "pt": "Santa Maria, rainha dos céus, mãe de nosso Senhor Jesus Cristo, senhora do mundo, que a nenhum pecador desamparais e nem desprezais,",
         "la": "Sancta Maria, Regina caelorum, Mater Domini nostri Iesu Christi, et mundi Domina, quae nullum derelinquis, et nullum despicis:",
-        "pr": "Sánkta María, Redjína tchelórum, Máter Dómini nóstri Iézu Krísti, et múndi Dómina, kue núllum derelínkuis, et núllum déspitchis:"
+        "pr": "SÁNK-ta ma-RÍ-a, re-DJÍ-na tche-LÓ-rum, MÁ-ter DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, et MÚN-di DÓ-mi-na, kue NÚL-lum de-re-LÍN-kuis, et NÚL-lum DÉS-pi-tchis:"
       },
       {
         "pt": "ponde, senhora, em mim os olhos de vossa piedade e alcançai de vosso amado filho o perdão de todos os meus pecados,",
         "la": "respice me, Domina, clementer oculo pietatis, et impetra mihi apud tuum dilectum Filium cunctorum veniam peccatorum:",
-        "pr": "réspitche me, Dómina, kleménter ókulo pietátis, et‿ímpetra míki ápud túum diléktum Fílium kunktórum véniam pekkatórum:"
+        "pr": "RÉS-pi-tche me, DÓ-mi-na, kle-MÊN-ter Ó-ku-lo pi-e-TÁ-tis, et‿ÍM-pe-tra MÍ-ki Á-pud TÚ-um di-LÉK-tum FÍ-li-um kunk-TÓ-rum VÉ-ni-am pek-ka-TÓ-rum:"
       },
       {
         "pt": "para que eu, que agora venero com devoção vossa Santa e Imaculada Conceição, mereça na outra vida alcançar o prêmio da bem-aventurança,",
         "la": "ut qui nunc tuam sanctam et immaculatam conceptionem devoto affectu recolo, aeternae in futurum beatitudinis bravium capiam,",
-        "pr": "ut kui nunk túam sánktam et‿immakulátam kontcheptsiónem devóto‿afféktu rékolo, etérne‿in futúrum beatitúdinis brávium kápiam,"
+        "pr": "ut kui nunk TÚ-am SÁNK-tam et‿im-ma-ku-LÁ-tam kon-tchep-tsi-Ó-nem de-VÓ-to‿af-FÉK-tu RÉ-ko-lo, e-TÉR-ne‿in fu-TÚ-rum be-a-ti-TÚ-di-nis BRÁ-vi-um KÁ-pi-am,"
       },
       {
         "pt": "pelo merecimento de vosso bendito Filho Jesus Cristo, nosso Senhor, que com o Pai e o Espírito Santo vive e reina para sempre. Amém.",
         "la": "ipso, quem virgo peperisti, donante Domino nostro Iesu Christo: qui cum Patre et Sancto Spiritu vivit et regnat, in Trinitate perfecta, Deus, in saecula saeculorum. Amen.",
-        "pr": "ípso, kuem vírdjo peperísti, donánte Dómino nóstro Iézu Krísto: kui kum Pátre‿et Sánkto Spíritu vívit et rénhat, in Trinitáte perfékta, Déus, in sékula sekulórum. Ámen."
+        "pr": "ÍP-so, kuem VÍR-djo pe-pe-RÍS-ti, do-NÁN-te DÓ-mi-no NÓS-tro IÉ-zu KRÍS-to: kui kum PÁ-tre‿et SÁNK-to SPÍ-ri-tu VÍ-vit et RÉ-nhat, in tri-ni-TÁ-te per-FÉK-ta, DÉ-us, in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
         "pt": "Bendigamos ao Senhor.",
         "la": "Benedicamus Domino.",
-        "pr": "Benedikámus Dómino.",
+        "pr": "be-ne-di-KÁ-mus DÓ-mi-no.",
         "vr": "V"
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "Fidélium ánime per mizerikórdiam Déi rekuiéskant‿in pátche.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i reku-IÉS-kant‿in PÁ-tche.",
         "vr": "V"
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       },
       {
@@ -1438,25 +1438,25 @@ const ORACOES = [
       {
         "pt": "Senhora, vinde em meu auxílio.",
         "la": "Domina, in adiutorium meum intende.",
-        "pr": "Dómina, in‿adiutórium méum inténde.",
+        "pr": "DÓ-mi-na, in‿ad-iu-TÓ-ri-um MÉ-um in-TÊN-de.",
         "vr": "V"
       },
       {
         "pt": "Defendei-me com poder da mão dos inimigos.",
         "la": "Me de manu hostium potenter defende.",
-        "pr": "Me de mánu óstium poténter defénde.",
+        "pr": "me de MÁ-nu ÓS-ti-um po-TÊN-ter de-FÊN-de.",
         "vr": "R"
       },
       {
         "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -1465,45 +1465,45 @@ const ORACOES = [
       {
         "pt": "Salve, Virgem sábia,\ncasa consagrada a Deus,\nadornada com a coluna de sete partes\ne com a mesa.",
         "la": "Salve, Virgo sapiens,\ndomus Deo dicata,\ncolumna septemplici\nmensaque exornata.",
-        "pr": "Sálve, Vírdjo sápiens,\ndómus Déo dikáta,\nkolúmna septémplitchi\nménsakue‿eksornáta."
+        "pr": "SÁL-ve, VÍR-djo SÁ-pi-ens,\nDÓ-mus DÉ-o di-KÁ-ta,\nko-LÚM-na sep-TÊM-pli-tchi\nMÊN-sa-kue‿ek-sor-NÁ-ta."
       },
       {
         "pt": "Preservada de todo\no contágio do mundo;\nsanta desde sempre no seio\nda mãe de quem nascestes.",
         "la": "Ab omni contagio\nmundi praeservata.\nSemper sancta in utero\nmatris, ex qua nata.",
-        "pr": "Ab‿ómni kontádjio\nmúndi prezerváta.\nSémper sánkta‿in‿útero\nmátris, eks kua náta."
+        "pr": "ab‿ÔM-ni kon-TÁ-dji-o\nMÚN-di pre-zer-VÁ-ta.\nSÊM-per SÁNK-ta‿in‿Ú-te-ro\nMÁ-tris, eks kua NÁ-ta."
       },
       {
         "pt": "Vós sois a Mãe dos viventes\ne a porta dos santos,\nnova estrela de Jacó,\nSenhora dos anjos.",
         "la": "Tu Mater viventium,\net porta es sanctorum.\nNova stella Iacob,\nDomina angelorum.",
-        "pr": "Tu Máter vivéntsium,\net pórta‿es sanktórum.\nNóva stélla Iákob,\nDómina andjelórum."
+        "pr": "tu MÁ-ter vi-VÊN-tsi-um,\net PÓR-ta‿es sank-TÓ-rum.\nNÓ-va STÉL-la IÁ-kob,\nDÓ-mi-na an-dje-LÓ-rum."
       },
       {
         "pt": "Terrível ao demônio\ncomo exército em ordem de batalha,\nsede o porto e o refúgio\ndos cristãos.\nAmém.",
         "la": "Zabulo terribilis\nacies castrorum.\nPortus et refugium\nsis Christianorum.\nAmen.",
-        "pr": "Dzábulo terríbilis\nátchies kastrórum.\nPórtus et refúdjium\nsis Kristianórum.\nÁmen."
+        "pr": "DZÁ-bu-lo ter-RÍ-bi-lis\nÁ-tchi-es kas-TRÓ-rum.\nPÓR-tus et re-FÚ-dji-um\nsis kris-ti-a-NÓ-rum.\nÁ-men."
       },
       {
         "pt": "Ele mesmo a criou no Espírito Santo.",
         "la": "Ipse creavit illam in Spiritu Sancto.",
-        "pr": "Ípse kreávit íllam in Spíritu Sánkto.",
+        "pr": "ÍP-se kre-Á-vit ÍL-lam in SPÍ-ri-tu SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "E a derramou sobre todas as suas obras.",
         "la": "Et effudit illam super omnia opera sua.",
-        "pr": "Et‿effúdit íllam súper ómnia ópera súa.",
+        "pr": "et‿ef-FÚ-dit ÍL-lam SÚ-per ÔM-ni-a Ó-pe-ra SÚ-a.",
         "vr": "R"
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
@@ -1512,57 +1512,57 @@ const ORACOES = [
       {
         "pt": "Santa Maria, rainha dos céus, mãe de nosso Senhor Jesus Cristo, senhora do mundo, que a nenhum pecador desamparais e nem desprezais,",
         "la": "Sancta Maria, Regina caelorum, Mater Domini nostri Iesu Christi, et mundi Domina, quae nullum derelinquis, et nullum despicis:",
-        "pr": "Sánkta María, Redjína tchelórum, Máter Dómini nóstri Iézu Krísti, et múndi Dómina, kue núllum derelínkuis, et núllum déspitchis:"
+        "pr": "SÁNK-ta ma-RÍ-a, re-DJÍ-na tche-LÓ-rum, MÁ-ter DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, et MÚN-di DÓ-mi-na, kue NÚL-lum de-re-LÍN-kuis, et NÚL-lum DÉS-pi-tchis:"
       },
       {
         "pt": "ponde, senhora, em mim os olhos de vossa piedade e alcançai de vosso amado filho o perdão de todos os meus pecados,",
         "la": "respice me, Domina, clementer oculo pietatis, et impetra mihi apud tuum dilectum Filium cunctorum veniam peccatorum:",
-        "pr": "réspitche me, Dómina, kleménter ókulo pietátis, et‿ímpetra míki ápud túum diléktum Fílium kunktórum véniam pekkatórum:"
+        "pr": "RÉS-pi-tche me, DÓ-mi-na, kle-MÊN-ter Ó-ku-lo pi-e-TÁ-tis, et‿ÍM-pe-tra MÍ-ki Á-pud TÚ-um di-LÉK-tum FÍ-li-um kunk-TÓ-rum VÉ-ni-am pek-ka-TÓ-rum:"
       },
       {
         "pt": "para que eu, que agora venero com devoção vossa Santa e Imaculada Conceição, mereça na outra vida alcançar o prêmio da bem-aventurança,",
         "la": "ut qui nunc tuam sanctam et immaculatam conceptionem devoto affectu recolo, aeternae in futurum beatitudinis bravium capiam,",
-        "pr": "ut kui nunk túam sánktam et‿immakulátam kontcheptsiónem devóto‿afféktu rékolo, etérne‿in futúrum beatitúdinis brávium kápiam,"
+        "pr": "ut kui nunk TÚ-am SÁNK-tam et‿im-ma-ku-LÁ-tam kon-tchep-tsi-Ó-nem de-VÓ-to‿af-FÉK-tu RÉ-ko-lo, e-TÉR-ne‿in fu-TÚ-rum be-a-ti-TÚ-di-nis BRÁ-vi-um KÁ-pi-am,"
       },
       {
         "pt": "pelo merecimento de vosso bendito Filho Jesus Cristo, nosso Senhor, que com o Pai e o Espírito Santo vive e reina para sempre. Amém.",
         "la": "ipso, quem virgo peperisti, donante Domino nostro Iesu Christo: qui cum Patre et Sancto Spiritu vivit et regnat, in Trinitate perfecta, Deus, in saecula saeculorum. Amen.",
-        "pr": "ípso, kuem vírdjo peperísti, donánte Dómino nóstro Iézu Krísto: kui kum Pátre‿et Sánkto Spíritu vívit et rénhat, in Trinitáte perfékta, Déus, in sékula sekulórum. Ámen."
+        "pr": "ÍP-so, kuem VÍR-djo pe-pe-RÍS-ti, do-NÁN-te DÓ-mi-no NÓS-tro IÉ-zu KRÍS-to: kui kum PÁ-tre‿et SÁNK-to SPÍ-ri-tu VÍ-vit et RÉ-nhat, in tri-ni-TÁ-te per-FÉK-ta, DÉ-us, in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
         "pt": "Bendigamos ao Senhor.",
         "la": "Benedicamus Domino.",
-        "pr": "Benedikámus Dómino.",
+        "pr": "be-ne-di-KÁ-mus DÓ-mi-no.",
         "vr": "V"
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "Fidélium ánime per mizerikórdiam Déi rekuiéskant‿in pátche.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i reku-IÉS-kant‿in PÁ-tche.",
         "vr": "V"
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       },
       {
@@ -1572,25 +1572,25 @@ const ORACOES = [
       {
         "pt": "Senhora, vinde em meu auxílio.",
         "la": "Domina, in adiutorium meum intende.",
-        "pr": "Dómina, in‿adiutórium méum inténde.",
+        "pr": "DÓ-mi-na, in‿ad-iu-TÓ-ri-um MÉ-um in-TÊN-de.",
         "vr": "V"
       },
       {
         "pt": "Defendei-me com poder da mão dos inimigos.",
         "la": "Me de manu hostium potenter defende.",
-        "pr": "Me de mánu óstium poténter defénde.",
+        "pr": "me de MÁ-nu ÓS-ti-um po-TÊN-ter de-FÊN-de.",
         "vr": "R"
       },
       {
         "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -1599,45 +1599,45 @@ const ORACOES = [
       {
         "pt": "Salve, arca da aliança,\ntrono de Salomão,\nbelo arco-íris do céu,\nsarça da visão.",
         "la": "Salve, arca foederis,\nthronus Salomonis,\narcus pulcher aetheris,\nrubus visionis.",
-        "pr": "Sálve, árka féderis,\ntrónus Salomónis,\nárkus púlker éteris,\nrúbus viziónis."
+        "pr": "SÁL-ve, ÁR-ka FÉ-de-ris,\nTRÓ-nus sa-lo-MÓ-nis,\nÁR-kus PÚL-ker É-te-ris,\nRÚ-bus vi-zi-Ó-nis."
       },
       {
         "pt": "Vara que floresce do rebento,\nvelo de Gedeão,\nporta fechada da divindade\ne favo de Sansão.",
         "la": "Virga frondens germinis,\nvellus Gedeonis,\nporta clausa numinis,\nfavusque Samsonis.",
-        "pr": "Vírga fróndens djérminis,\nvéllus Djedeónis,\npórta kláusa núminis,\nfavúskue Samsónis."
+        "pr": "VÍR-ga FRÔN-dens DJÉR-mi-nis,\nVÉL-lus dje-de-Ó-nis,\nPÓR-ta KLÁU-sa NÚ-mi-nis,\nfa-VÚS-kue sam-SÓ-nis."
       },
       {
         "pt": "Convinha que um Filho tão nobre\npreservasse\nda mancha original\nda mãe Eva",
         "la": "Decebat tam nobilem\nnatum praecavere\nab originali\nlabe matris Evae.",
-        "pr": "Detchébat tam nóbilem\nnátum prekavére\nab‿oridjinále\nlábe mátris Éve."
+        "pr": "de-TCHÉ-bat tam NÓ-bi-lem\nNÁ-tum pre-ka-VÉ-re\nab‿o-ri-dji-NÁ-le\nLÁ-be MÁ-tris É-ve."
       },
       {
         "pt": "a Mãe santa que verdadeiramente\nescolhera para si,\nnão permitindo de modo algum\nque estivesse sujeita a culpa alguma.\nAmém.",
         "la": "Almam, quam elegerat,\nGenetricem vere,\nnulli prorsus sinens\nculpae subiacere.\nAmen.",
-        "pr": "Álmam, kuam‿elédjerat,\nDjenetrítchem vére,\nnúlli prórsus sínens\nkúlpe subiatchére.\nÁmen."
+        "pr": "ÁL-mam, kuam‿e-LÉ-dje-rat,\ndje-ne-TRÍ-tchem VÉ-re,\nNÚL-li PRÓR-sus SÍ-nens\nKÚL-pe sub-ia-TCHÉ-re.\nÁ-men."
       },
       {
         "pt": "Eu habito nas alturas.",
         "la": "Ego in altissimis habito.",
-        "pr": "Égo‿in‿altíssimis ábito.",
+        "pr": "É-go‿in‿al-TÍS-si-mis Á-bi-to.",
         "vr": "V"
       },
       {
         "pt": "E o meu trono está numa coluna de nuvem.",
         "la": "Et thronus meus in columna nubis.",
-        "pr": "Et trónus méus in kolúmna núbis.",
+        "pr": "et TRÓ-nus MÉ-us in ko-LÚM-na NÚ-bis.",
         "vr": "R"
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
@@ -1646,57 +1646,57 @@ const ORACOES = [
       {
         "pt": "Santa Maria, rainha dos céus, mãe de nosso Senhor Jesus Cristo, senhora do mundo, que a nenhum pecador desamparais e nem desprezais,",
         "la": "Sancta Maria, Regina caelorum, Mater Domini nostri Iesu Christi, et mundi Domina, quae nullum derelinquis, et nullum despicis:",
-        "pr": "Sánkta María, Redjína tchelórum, Máter Dómini nóstri Iézu Krísti, et múndi Dómina, kue núllum derelínkuis, et núllum déspitchis:"
+        "pr": "SÁNK-ta ma-RÍ-a, re-DJÍ-na tche-LÓ-rum, MÁ-ter DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, et MÚN-di DÓ-mi-na, kue NÚL-lum de-re-LÍN-kuis, et NÚL-lum DÉS-pi-tchis:"
       },
       {
         "pt": "ponde, senhora, em mim os olhos de vossa piedade e alcançai de vosso amado filho o perdão de todos os meus pecados,",
         "la": "respice me, Domina, clementer oculo pietatis, et impetra mihi apud tuum dilectum Filium cunctorum veniam peccatorum:",
-        "pr": "réspitche me, Dómina, kleménter ókulo pietátis, et‿ímpetra míki ápud túum diléktum Fílium kunktórum véniam pekkatórum:"
+        "pr": "RÉS-pi-tche me, DÓ-mi-na, kle-MÊN-ter Ó-ku-lo pi-e-TÁ-tis, et‿ÍM-pe-tra MÍ-ki Á-pud TÚ-um di-LÉK-tum FÍ-li-um kunk-TÓ-rum VÉ-ni-am pek-ka-TÓ-rum:"
       },
       {
         "pt": "para que eu, que agora venero com devoção vossa Santa e Imaculada Conceição, mereça na outra vida alcançar o prêmio da bem-aventurança,",
         "la": "ut qui nunc tuam sanctam et immaculatam conceptionem devoto affectu recolo, aeternae in futurum beatitudinis bravium capiam,",
-        "pr": "ut kui nunk túam sánktam et‿immakulátam kontcheptsiónem devóto‿afféktu rékolo, etérne‿in futúrum beatitúdinis brávium kápiam,"
+        "pr": "ut kui nunk TÚ-am SÁNK-tam et‿im-ma-ku-LÁ-tam kon-tchep-tsi-Ó-nem de-VÓ-to‿af-FÉK-tu RÉ-ko-lo, e-TÉR-ne‿in fu-TÚ-rum be-a-ti-TÚ-di-nis BRÁ-vi-um KÁ-pi-am,"
       },
       {
         "pt": "pelo merecimento de vosso bendito Filho Jesus Cristo, nosso Senhor, que com o Pai e o Espírito Santo vive e reina para sempre. Amém.",
         "la": "ipso, quem virgo peperisti, donante Domino nostro Iesu Christo: qui cum Patre et Sancto Spiritu vivit et regnat, in Trinitate perfecta, Deus, in saecula saeculorum. Amen.",
-        "pr": "ípso, kuem vírdjo peperísti, donánte Dómino nóstro Iézu Krísto: kui kum Pátre‿et Sánkto Spíritu vívit et rénhat, in Trinitáte perfékta, Déus, in sékula sekulórum. Ámen."
+        "pr": "ÍP-so, kuem VÍR-djo pe-pe-RÍS-ti, do-NÁN-te DÓ-mi-no NÓS-tro IÉ-zu KRÍS-to: kui kum PÁ-tre‿et SÁNK-to SPÍ-ri-tu VÍ-vit et RÉ-nhat, in tri-ni-TÁ-te per-FÉK-ta, DÉ-us, in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
         "pt": "Bendigamos ao Senhor.",
         "la": "Benedicamus Domino.",
-        "pr": "Benedikámus Dómino.",
+        "pr": "be-ne-di-KÁ-mus DÓ-mi-no.",
         "vr": "V"
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "Fidélium ánime per mizerikórdiam Déi rekuiéskant‿in pátche.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i reku-IÉS-kant‿in PÁ-tche.",
         "vr": "V"
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       },
       {
@@ -1706,25 +1706,25 @@ const ORACOES = [
       {
         "pt": "Senhora, vinde em meu auxílio.",
         "la": "Domina, in adiutorium meum intende.",
-        "pr": "Dómina, in‿adiutórium méum inténde.",
+        "pr": "DÓ-mi-na, in‿ad-iu-TÓ-ri-um MÉ-um in-TÊN-de.",
         "vr": "V"
       },
       {
         "pt": "Defendei-me com poder da mão dos inimigos.",
         "la": "Me de manu hostium potenter defende.",
-        "pr": "Me de mánu óstium poténter defénde.",
+        "pr": "me de MÁ-nu ÓS-ti-um po-TÊN-ter de-FÊN-de.",
         "vr": "R"
       },
       {
         "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -1733,45 +1733,45 @@ const ORACOES = [
       {
         "pt": "Salve, Virgem Mãe,\ntemplo da Trindade,\nalegria dos anjos,\nmorada da pureza.",
         "la": "Salve, Virgo puerpera,\ntemplum Trinitatis,\nangelorum gaudium,\ncella puritatis.",
-        "pr": "Sálve, Vírdjo puérpera,\ntémplum Trinitátis,\nandjelórum gáudium,\ntchélla puritátis."
+        "pr": "SÁL-ve, VÍR-djo pu-ÉR-pe-ra,\nTÊM-plum tri-ni-TÁ-tis,\nan-dje-LÓ-rum GÁU-di-um,\nTCHÉL-la pu-ri-TÁ-tis."
       },
       {
         "pt": "Consolo dos aflitos,\njardim de delícias,\npalmeira da paciência,\ncedro da castidade.",
         "la": "Solamen moerentium,\nhortus voluptatis,\npalma patientiae,\ncedrus castitatis.",
-        "pr": "Solámen meréntsium,\nórtus voluptátis,\npálma patsiéntsie,\ntchédrus kastitátis."
+        "pr": "so-LÁ-men me-RÊN-tsi-um,\nÓR-tus vo-lup-TÁ-tis,\nPÁL-ma pa-tsi-ÊN-tsi-e,\nTCHÉ-drus kas-ti-TÁ-tis."
       },
       {
         "pt": "Sois terra bendita\ne sacerdotal,\nsanta e isenta\nda culpa original.",
         "la": "Terra es benedicta\net sacerdotalis,\nsancta et immunis\nculpae originalis.",
-        "pr": "Térra‿es benedíkta\net satcherdotális,\nsánkta‿et immúnis\nkúlpe oridjinális."
+        "pr": "TÉR-ra‿es be-ne-DÍK-ta\net sa-tcher-do-TÁ-lis,\nSÁNK-ta‿et im-MÚ-nis\nKÚL-pe o-ri-dji-NÁ-lis."
       },
       {
         "pt": "Cidade do Altíssimo,\nporta oriental:\nem vós está toda a graça,\nó Virgem singular.\nAmém.",
         "la": "Civitas Altissimi,\nporta orientalis:\nin te est omnis gratia,\nVirgo singularis.\nAmen.",
-        "pr": "Tchívitas Altíssimi,\npórta‿orientális:\nin te‿est ómnis grátsia,\nVírdjo singuláris.\nÁmen."
+        "pr": "TCHÍ-vi-tas al-TÍS-si-mi,\nPÓR-ta‿o-ri-en-TÁ-lis:\nin te‿est ÔM-nis GRÁ-tsi-a,\nVÍR-djo sin-gu-LÁ-ris.\nÁ-men."
       },
       {
         "pt": "Como o lírio entre os espinhos,",
         "la": "Sicut lilium inter spinas,",
-        "pr": "Sícut lílium ínter spínas,",
+        "pr": "SÍ-cut LÍ-li-um ÍN-ter SPÍ-nas,",
         "vr": "V"
       },
       {
         "pt": "assim é a minha amiga entre as filhas de Adão.",
         "la": "sic amica mea inter filias Adae.",
-        "pr": "sik‿amíka méa ínter fílias Áde.",
+        "pr": "sik‿a-MÍ-ka MÉ-a ÍN-ter FÍ-li-as Á-de.",
         "vr": "R"
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
@@ -1780,57 +1780,57 @@ const ORACOES = [
       {
         "pt": "Santa Maria, rainha dos céus, mãe de nosso Senhor Jesus Cristo, senhora do mundo, que a nenhum pecador desamparais e nem desprezais,",
         "la": "Sancta Maria, Regina caelorum, Mater Domini nostri Iesu Christi, et mundi Domina, quae nullum derelinquis, et nullum despicis:",
-        "pr": "Sánkta María, Redjína tchelórum, Máter Dómini nóstri Iézu Krísti, et múndi Dómina, kue núllum derelínkuis, et núllum déspitchis:"
+        "pr": "SÁNK-ta ma-RÍ-a, re-DJÍ-na tche-LÓ-rum, MÁ-ter DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, et MÚN-di DÓ-mi-na, kue NÚL-lum de-re-LÍN-kuis, et NÚL-lum DÉS-pi-tchis:"
       },
       {
         "pt": "ponde, senhora, em mim os olhos de vossa piedade e alcançai de vosso amado filho o perdão de todos os meus pecados,",
         "la": "respice me, Domina, clementer oculo pietatis, et impetra mihi apud tuum dilectum Filium cunctorum veniam peccatorum:",
-        "pr": "réspitche me, Dómina, kleménter ókulo pietátis, et‿ímpetra míki ápud túum diléktum Fílium kunktórum véniam pekkatórum:"
+        "pr": "RÉS-pi-tche me, DÓ-mi-na, kle-MÊN-ter Ó-ku-lo pi-e-TÁ-tis, et‿ÍM-pe-tra MÍ-ki Á-pud TÚ-um di-LÉK-tum FÍ-li-um kunk-TÓ-rum VÉ-ni-am pek-ka-TÓ-rum:"
       },
       {
         "pt": "para que eu, que agora venero com devoção vossa Santa e Imaculada Conceição, mereça na outra vida alcançar o prêmio da bem-aventurança,",
         "la": "ut qui nunc tuam sanctam et immaculatam conceptionem devoto affectu recolo, aeternae in futurum beatitudinis bravium capiam,",
-        "pr": "ut kui nunk túam sánktam et‿immakulátam kontcheptsiónem devóto‿afféktu rékolo, etérne‿in futúrum beatitúdinis brávium kápiam,"
+        "pr": "ut kui nunk TÚ-am SÁNK-tam et‿im-ma-ku-LÁ-tam kon-tchep-tsi-Ó-nem de-VÓ-to‿af-FÉK-tu RÉ-ko-lo, e-TÉR-ne‿in fu-TÚ-rum be-a-ti-TÚ-di-nis BRÁ-vi-um KÁ-pi-am,"
       },
       {
         "pt": "pelo merecimento de vosso bendito Filho Jesus Cristo, nosso Senhor, que com o Pai e o Espírito Santo vive e reina para sempre. Amém.",
         "la": "ipso, quem virgo peperisti, donante Domino nostro Iesu Christo: qui cum Patre et Sancto Spiritu vivit et regnat, in Trinitate perfecta, Deus, in saecula saeculorum. Amen.",
-        "pr": "ípso, kuem vírdjo peperísti, donánte Dómino nóstro Iézu Krísto: kui kum Pátre‿et Sánkto Spíritu vívit et rénhat, in Trinitáte perfékta, Déus, in sékula sekulórum. Ámen."
+        "pr": "ÍP-so, kuem VÍR-djo pe-pe-RÍS-ti, do-NÁN-te DÓ-mi-no NÓS-tro IÉ-zu KRÍS-to: kui kum PÁ-tre‿et SÁNK-to SPÍ-ri-tu VÍ-vit et RÉ-nhat, in tri-ni-TÁ-te per-FÉK-ta, DÉ-us, in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
         "pt": "Bendigamos ao Senhor.",
         "la": "Benedicamus Domino.",
-        "pr": "Benedikámus Dómino.",
+        "pr": "be-ne-di-KÁ-mus DÓ-mi-no.",
         "vr": "V"
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "Fidélium ánime per mizerikórdiam Déi rekuiéskant‿in pátche.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i reku-IÉS-kant‿in PÁ-tche.",
         "vr": "V"
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       },
       {
@@ -1840,25 +1840,25 @@ const ORACOES = [
       {
         "pt": "Senhora, vinde em meu auxílio.",
         "la": "Domina, in adiutorium meum intende.",
-        "pr": "Dómina, in‿adiutórium méum inténde.",
+        "pr": "DÓ-mi-na, in‿ad-iu-TÓ-ri-um MÉ-um in-TÊN-de.",
         "vr": "V"
       },
       {
         "pt": "Defendei-me com poder da mão dos inimigos.",
         "la": "Me de manu hostium potenter defende.",
-        "pr": "Me de mánu óstium poténter defénde.",
+        "pr": "me de MÁ-nu ÓS-ti-um po-TÊN-ter de-FÊN-de.",
         "vr": "R"
       },
       {
         "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -1867,45 +1867,45 @@ const ORACOES = [
       {
         "pt": "Salve, cidade de refúgio,\ntorre de Davi\nfortificada com baluartes\ne ornada de armas.",
         "la": "Salve, urbs refugii,\nturrisque munita\nDavid, propugnaculis\narmisque insignita.",
-        "pr": "Sálve, urbs refúdjii,\nturrískue muníta\nDávid, propugnákulis\narmískue‿insinhíta."
+        "pr": "SÁL-ve, urbs re-FÚ-dji-i,\ntur-RÍS-kue mu-NÍ-ta\nDÁ-vid, pro-pug-NÁ-ku-lis\nar-MÍS-kue‿in-si-NHÍ-ta."
       },
       {
         "pt": "Na vossa conceição,\nabrasada de caridade,\no poder do dragão\nfoi por vós esmagado.",
         "la": "In conceptione\ncaritate ignita\ndraconis potestas\nest a te contrita.",
-        "pr": "In kontcheptsióne\nkaritáte‿inhíta\ndrakónis potéstas\nest‿a te kontríta."
+        "pr": "in kon-tchep-tsi-Ó-ne\nka-ri-TÁ-te‿i-NHÍ-ta\ndra-KÓ-nis po-TÉS-tas\nest‿a te kon-TRÍ-ta."
       },
       {
         "pt": "Ó mulher forte\ne Judite invencível!\nBela virgem Abisag,\nque aqueceis o verdadeiro Davi!",
         "la": "O mulier fortis,\net invicta Iudith!\nPulchra Abisag virgo\nverum fovens David!",
-        "pr": "O múlier fórtis,\net‿invíkta Iúdit!\nPúlkra‿Abízag vírdjo\nvérum fóvens Dávid!"
+        "pr": "o MÚ-li-er FÓR-tis,\net‿in-VÍK-ta IÚ-dit!\nPÚL-kra‿a-BÍ-zag VÍR-djo\nVÉ-rum FÓ-vens DÁ-vid!"
       },
       {
         "pt": "Raquel trouxe em seu seio\no salvador do Egito;\no Salvador do mundo\nMaria o trouxe.\nAmém.",
         "la": "Rachel curatorem\nAegypti gestavit:\nSalvatorem mundi\nMaria portavit.\nAmen.",
-        "pr": "Rákel kuratórem\nEdjípti djestávit:\nSalvatórem múndi\nMaría portávit.\nÁmen."
+        "pr": "RÁ-kel ku-ra-TÓ-rem\ne-DJÍP-ti djes-TÁ-vit:\nsal-va-TÓ-rem MÚN-di\nma-RÍ-a por-TÁ-vit.\nÁ-men."
       },
       {
         "pt": "Sois toda formosa, minha amiga.",
         "la": "Tota pulchra es, amica mea.",
-        "pr": "Tóta púlkra‿es, amíka méa.",
+        "pr": "TÓ-ta PÚL-kra‿es, a-MÍ-ka MÉ-a.",
         "vr": "V"
       },
       {
         "pt": "E a mancha original nunca esteve em vós.",
         "la": "Et macula originalis numquam fuit in te.",
-        "pr": "Et mákula oridjinális núnkuam fúit‿in te.",
+        "pr": "et MÁ-ku-la o-ri-dji-NÁ-lis NÚN-kuam FÚ-it‿in te.",
         "vr": "R"
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
@@ -1914,57 +1914,57 @@ const ORACOES = [
       {
         "pt": "Santa Maria, rainha dos céus, mãe de nosso Senhor Jesus Cristo, senhora do mundo, que a nenhum pecador desamparais e nem desprezais,",
         "la": "Sancta Maria, Regina caelorum, Mater Domini nostri Iesu Christi, et mundi Domina, quae nullum derelinquis, et nullum despicis:",
-        "pr": "Sánkta María, Redjína tchelórum, Máter Dómini nóstri Iézu Krísti, et múndi Dómina, kue núllum derelínkuis, et núllum déspitchis:"
+        "pr": "SÁNK-ta ma-RÍ-a, re-DJÍ-na tche-LÓ-rum, MÁ-ter DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, et MÚN-di DÓ-mi-na, kue NÚL-lum de-re-LÍN-kuis, et NÚL-lum DÉS-pi-tchis:"
       },
       {
         "pt": "ponde, senhora, em mim os olhos de vossa piedade e alcançai de vosso amado filho o perdão de todos os meus pecados,",
         "la": "respice me, Domina, clementer oculo pietatis, et impetra mihi apud tuum dilectum Filium cunctorum veniam peccatorum:",
-        "pr": "réspitche me, Dómina, kleménter ókulo pietátis, et‿ímpetra míki ápud túum diléktum Fílium kunktórum véniam pekkatórum:"
+        "pr": "RÉS-pi-tche me, DÓ-mi-na, kle-MÊN-ter Ó-ku-lo pi-e-TÁ-tis, et‿ÍM-pe-tra MÍ-ki Á-pud TÚ-um di-LÉK-tum FÍ-li-um kunk-TÓ-rum VÉ-ni-am pek-ka-TÓ-rum:"
       },
       {
         "pt": "para que eu, que agora venero com devoção vossa Santa e Imaculada Conceição, mereça na outra vida alcançar o prêmio da bem-aventurança,",
         "la": "ut qui nunc tuam sanctam et immaculatam conceptionem devoto affectu recolo, aeternae in futurum beatitudinis bravium capiam,",
-        "pr": "ut kui nunk túam sánktam et‿immakulátam kontcheptsiónem devóto‿afféktu rékolo, etérne‿in futúrum beatitúdinis brávium kápiam,"
+        "pr": "ut kui nunk TÚ-am SÁNK-tam et‿im-ma-ku-LÁ-tam kon-tchep-tsi-Ó-nem de-VÓ-to‿af-FÉK-tu RÉ-ko-lo, e-TÉR-ne‿in fu-TÚ-rum be-a-ti-TÚ-di-nis BRÁ-vi-um KÁ-pi-am,"
       },
       {
         "pt": "pelo merecimento de vosso bendito Filho Jesus Cristo, nosso Senhor, que com o Pai e o Espírito Santo vive e reina para sempre. Amém.",
         "la": "ipso, quem virgo peperisti, donante Domino nostro Iesu Christo: qui cum Patre et Sancto Spiritu vivit et regnat, in Trinitate perfecta, Deus, in saecula saeculorum. Amen.",
-        "pr": "ípso, kuem vírdjo peperísti, donánte Dómino nóstro Iézu Krísto: kui kum Pátre‿et Sánkto Spíritu vívit et rénhat, in Trinitáte perfékta, Déus, in sékula sekulórum. Ámen."
+        "pr": "ÍP-so, kuem VÍR-djo pe-pe-RÍS-ti, do-NÁN-te DÓ-mi-no NÓS-tro IÉ-zu KRÍS-to: kui kum PÁ-tre‿et SÁNK-to SPÍ-ri-tu VÍ-vit et RÉ-nhat, in tri-ni-TÁ-te per-FÉK-ta, DÉ-us, in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
         "pt": "Bendigamos ao Senhor.",
         "la": "Benedicamus Domino.",
-        "pr": "Benedikámus Dómino.",
+        "pr": "be-ne-di-KÁ-mus DÓ-mi-no.",
         "vr": "V"
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "Fidélium ánime per mizerikórdiam Déi rekuiéskant‿in pátche.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i reku-IÉS-kant‿in PÁ-tche.",
         "vr": "V"
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       },
       {
@@ -1974,25 +1974,25 @@ const ORACOES = [
       {
         "pt": "Senhora, vinde em meu auxílio.",
         "la": "Domina, in adiutorium meum intende.",
-        "pr": "Dómina, in‿adiutórium méum inténde.",
+        "pr": "DÓ-mi-na, in‿ad-iu-TÓ-ri-um MÉ-um in-TÊN-de.",
         "vr": "V"
       },
       {
         "pt": "Defendei-me com poder da mão dos inimigos.",
         "la": "Me de manu hostium potenter defende.",
-        "pr": "Me de mánu óstium poténter defénde.",
+        "pr": "me de MÁ-nu ÓS-ti-um po-TÊN-ter de-FÊN-de.",
         "vr": "R"
       },
       {
         "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -2001,45 +2001,45 @@ const ORACOES = [
       {
         "pt": "Salve, relógio\nno qual o sol retrocedeu\ndez linhas:\no Verbo se encarna.",
         "la": "Salve, horologium,\nquo retrogradiatur\nsol in decem lineis;\nVerbum incarnatur.",
-        "pr": "Sálve, orolódjium,\nkuo retrogradiátur\nsol in détchem líneis;\nVérbum inkarnátur."
+        "pr": "SÁL-ve, o-ro-LÓ-dji-um,\nkuo re-tro-gra-di-Á-tur\nsol in DÉ-tchem LÍ-ne-is;\nVÉR-bum in-kar-NÁ-tur."
       },
       {
         "pt": "Para que o homem seja elevado\ndos abismos às alturas,\no Imenso se faz\num pouco menor que os anjos.",
         "la": "Homo ut ab inferis\nad summa attollatur,\nimmensus ab angelis\npaulo minoratur.",
-        "pr": "Ómo‿ut‿ab‿ínferis\nad súmma‿attollátur,\nimménsus ab‿ándjelis\npáulo minorátur."
+        "pr": "Ó-mo‿ut‿ab‿ÍN-fe-ris\nad SÚM-ma‿at-tol-LÁ-tur,\nim-MÊN-sus ab‿ÁN-dje-lis\nPÁU-lo mi-no-RÁ-tur."
       },
       {
         "pt": "Com os raios deste Sol\nMaria resplandece;\naurora que se levanta,\nbrilha em sua conceição.",
         "la": "Solis huius radiis\nMaria coruscat;\nconsurgens aurora\nin conceptu micat.",
-        "pr": "Sólis úius rádiis\nMaría korúskat;\nkonsúrdjens auróra\nin kontchéptu míkat."
+        "pr": "SÓ-lis Ú-ius RÁ-di-is\nma-RÍ-a ko-RÚS-kat;\nkon-SÚR-djens au-RÓ-ra\nin kon-TCHÉP-tu MÍ-kat."
       },
       {
         "pt": "Lírio entre os espinhos,\nque esmaga a cabeça\nda serpente; bela como a lua,\nilumina os que andam errantes.\nAmém.",
         "la": "Lilium inter spinas,\nquae serpentis conterit\ncaput: pulchra ut luna\nerrantes collustrat.\nAmen.",
-        "pr": "Lílium ínter spínas,\nkue serpéntis kónterit\nkáput: púlkra‿ut lúna\nerrántes kollústrat.\nÁmen."
+        "pr": "LÍ-li-um ÍN-ter SPÍ-nas,\nkue ser-PÊN-tis KÔN-te-rit\nKÁ-put: PÚL-kra‿ut LÚ-na\ner-RÁN-tes kol-LÚS-trat.\nÁ-men."
       },
       {
         "pt": "Eu fiz nascer nos céus uma luz que não se apaga.",
         "la": "Ego feci in caelis ut oriretur lumen indeficiens.",
-        "pr": "Égo fétchi‿in tchélis ut‿orirétur lúmen indefítchiens.",
+        "pr": "É-go FÉ-tchi‿in TCHÉ-lis ut‿o-ri-RÉ-tur LÚ-men in-de-FÍ-tchi-ens.",
         "vr": "V"
       },
       {
         "pt": "E como uma névoa cobri toda a terra.",
         "la": "Et quasi nebula texi omnem terram.",
-        "pr": "Et kuázi nébula téksi ómnem térram.",
+        "pr": "et KUÁ-zi NÉ-bu-la TÉK-si ÔM-nem TÉR-ram.",
         "vr": "R"
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
@@ -2048,57 +2048,57 @@ const ORACOES = [
       {
         "pt": "Santa Maria, rainha dos céus, mãe de nosso Senhor Jesus Cristo, senhora do mundo, que a nenhum pecador desamparais e nem desprezais,",
         "la": "Sancta Maria, Regina caelorum, Mater Domini nostri Iesu Christi, et mundi Domina, quae nullum derelinquis, et nullum despicis:",
-        "pr": "Sánkta María, Redjína tchelórum, Máter Dómini nóstri Iézu Krísti, et múndi Dómina, kue núllum derelínkuis, et núllum déspitchis:"
+        "pr": "SÁNK-ta ma-RÍ-a, re-DJÍ-na tche-LÓ-rum, MÁ-ter DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, et MÚN-di DÓ-mi-na, kue NÚL-lum de-re-LÍN-kuis, et NÚL-lum DÉS-pi-tchis:"
       },
       {
         "pt": "ponde, senhora, em mim os olhos de vossa piedade e alcançai de vosso amado filho o perdão de todos os meus pecados,",
         "la": "respice me, Domina, clementer oculo pietatis, et impetra mihi apud tuum dilectum Filium cunctorum veniam peccatorum:",
-        "pr": "réspitche me, Dómina, kleménter ókulo pietátis, et‿ímpetra míki ápud túum diléktum Fílium kunktórum véniam pekkatórum:"
+        "pr": "RÉS-pi-tche me, DÓ-mi-na, kle-MÊN-ter Ó-ku-lo pi-e-TÁ-tis, et‿ÍM-pe-tra MÍ-ki Á-pud TÚ-um di-LÉK-tum FÍ-li-um kunk-TÓ-rum VÉ-ni-am pek-ka-TÓ-rum:"
       },
       {
         "pt": "para que eu, que agora venero com devoção vossa Santa e Imaculada Conceição, mereça na outra vida alcançar o prêmio da bem-aventurança,",
         "la": "ut qui nunc tuam sanctam et immaculatam conceptionem devoto affectu recolo, aeternae in futurum beatitudinis bravium capiam,",
-        "pr": "ut kui nunk túam sánktam et‿immakulátam kontcheptsiónem devóto‿afféktu rékolo, etérne‿in futúrum beatitúdinis brávium kápiam,"
+        "pr": "ut kui nunk TÚ-am SÁNK-tam et‿im-ma-ku-LÁ-tam kon-tchep-tsi-Ó-nem de-VÓ-to‿af-FÉK-tu RÉ-ko-lo, e-TÉR-ne‿in fu-TÚ-rum be-a-ti-TÚ-di-nis BRÁ-vi-um KÁ-pi-am,"
       },
       {
         "pt": "pelo merecimento de vosso bendito Filho Jesus Cristo, nosso Senhor, que com o Pai e o Espírito Santo vive e reina para sempre. Amém.",
         "la": "ipso, quem virgo peperisti, donante Domino nostro Iesu Christo: qui cum Patre et Sancto Spiritu vivit et regnat, in Trinitate perfecta, Deus, in saecula saeculorum. Amen.",
-        "pr": "ípso, kuem vírdjo peperísti, donánte Dómino nóstro Iézu Krísto: kui kum Pátre‿et Sánkto Spíritu vívit et rénhat, in Trinitáte perfékta, Déus, in sékula sekulórum. Ámen."
+        "pr": "ÍP-so, kuem VÍR-djo pe-pe-RÍS-ti, do-NÁN-te DÓ-mi-no NÓS-tro IÉ-zu KRÍS-to: kui kum PÁ-tre‿et SÁNK-to SPÍ-ri-tu VÍ-vit et RÉ-nhat, in tri-ni-TÁ-te per-FÉK-ta, DÉ-us, in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
         "pt": "Bendigamos ao Senhor.",
         "la": "Benedicamus Domino.",
-        "pr": "Benedikámus Dómino.",
+        "pr": "be-ne-di-KÁ-mus DÓ-mi-no.",
         "vr": "V"
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "Fidélium ánime per mizerikórdiam Déi rekuiéskant‿in pátche.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i reku-IÉS-kant‿in PÁ-tche.",
         "vr": "V"
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       },
       {
@@ -2108,37 +2108,37 @@ const ORACOES = [
       {
         "pt": "Converta-nos, Senhora, Jesus Cristo, vosso Filho, aplacado por vossas preces.",
         "la": "Convertat nos, Domina, tuis precibus placatus Iesus Christus Filius tuus.",
-        "pr": "Konvértat nos, Dómina, túis prétchibus plakátus Iézus Krístus Fílius túus.",
+        "pr": "kon-VÉR-tat nos, DÓ-mi-na, TÚ-is PRÉ-tchi-bus pla-KÁ-tus IÉ-zus KRÍS-tus FÍ-li-us TÚ-us.",
         "vr": "V"
       },
       {
         "pt": "E afaste de nós a sua ira.",
         "la": "Et avertat iram suam a nobis.",
-        "pr": "Et‿avértat íram súam a nóbis.",
+        "pr": "et‿a-VÉR-tat Í-ram SÚ-am a NÓ-bis.",
         "vr": "R"
       },
       {
         "pt": "Senhora, vinde em meu auxílio.",
         "la": "Domina, in adiutorium meum intende.",
-        "pr": "Dómina, in‿adiutórium méum inténde.",
+        "pr": "DÓ-mi-na, in‿ad-iu-TÓ-ri-um MÉ-um in-TÊN-de.",
         "vr": "V"
       },
       {
         "pt": "Defendei-me com poder da mão dos inimigos.",
         "la": "Me de manu hostium potenter defende.",
-        "pr": "Me de mánu óstium poténter defénde.",
+        "pr": "me de MÁ-nu ÓS-ti-um po-TÊN-ter de-FÊN-de.",
         "vr": "R"
       },
       {
         "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -2147,45 +2147,45 @@ const ORACOES = [
       {
         "pt": "Salve, Virgem florescente,\nMãe sem mancha,\nRainha de clemência,\ncoroada de estrelas.",
         "la": "Salve, Virgo florens,\nMater illibata,\nRegina clementiae,\nstellis coronata.",
-        "pr": "Sálve, Vírdjo flórens,\nMáter illibáta,\nRedjína kleméntsie,\nstéllis koronáta."
+        "pr": "SÁL-ve, VÍR-djo FLÓ-rens,\nMÁ-ter il-li-BÁ-ta,\nre-DJÍ-na kle-MÊN-tsi-e,\nSTÉL-lis ko-ro-NÁ-ta."
       },
       {
         "pt": "Acima de todos os anjos,\npura e imaculada,\nestais à direita do Rei,\ncom veste de ouro.",
         "la": "Super omnes angelos\npura, immaculata,\natque ad regis dexteram\nstans veste deaurata.",
-        "pr": "Súper ómnes ándjelos\npúra, immakuláta,\nátkue‿ad rédjis déksteram\nstans véste deauráta."
+        "pr": "SÚ-per ÔM-nes ÁN-dje-los\nPÚ-ra, im-ma-ku-LÁ-ta,\nÁT-kue‿ad RÉ-djis DÉKS-te-ram\nstans VÉS-te de-au-RÁ-ta."
       },
       {
         "pt": "Por vós, Mãe da graça,\ndoce esperança dos culpados,\nrefulgente estrela do mar,\nporto dos náufragos,",
         "la": "Per te, Mater gratiae,\ndulcis spes reorum,\nfulgens stella maris,\nportus naufragorum.",
-        "pr": "Per te, Máter grátsie,\ndúltchis spes reórum,\nfúldjens stélla máris,\npórtus naufragórum."
+        "pr": "per te, MÁ-ter GRÁ-tsi-e,\nDÚL-tchis spes re-Ó-rum,\nFÚL-djens STÉL-la MÁ-ris,\nPÓR-tus nau-fra-GÓ-rum."
       },
       {
         "pt": "porta do céu aberta,\nsaúde dos enfermos,\npossamos ver o Rei\nna corte dos santos.\nAmém.",
         "la": "Patens caeli ianua,\nsalus infirmorum,\nvideamus Regem\nin aula sanctorum.\nAmen.",
-        "pr": "Pátens tchéli iánua,\nsálus infirmórum,\nvideámus Rédjem\nin‿áula sanktórum.\nÁmen."
+        "pr": "PÁ-tens TCHÉ-li IÁ-nu-a,\nSÁ-lus in-fir-MÓ-rum,\nvi-de-Á-mus RÉ-djem\nin‿ÁU-la sank-TÓ-rum.\nÁ-men."
       },
       {
         "pt": "Óleo derramado é o vosso nome, Maria.",
         "la": "Oleum effusum, Maria, nomen tuum.",
-        "pr": "Óleum effúzum, María, nómen túum.",
+        "pr": "Ó-le-um ef-FÚ-zum, ma-RÍ-a, NÓ-men TÚ-um.",
         "vr": "V"
       },
       {
         "pt": "Os vossos servos vos amaram muito.",
         "la": "Servi tui dilexerunt te nimis.",
-        "pr": "Sérvi túi dileksérunt te nímis.",
+        "pr": "SÉR-vi TÚ-i di-lek-SÉ-runt te NÍ-mis.",
         "vr": "R"
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
@@ -2194,57 +2194,57 @@ const ORACOES = [
       {
         "pt": "Santa Maria, rainha dos céus, mãe de nosso Senhor Jesus Cristo, senhora do mundo, que a nenhum pecador desamparais e nem desprezais,",
         "la": "Sancta Maria, Regina caelorum, Mater Domini nostri Iesu Christi, et mundi Domina, quae nullum derelinquis, et nullum despicis:",
-        "pr": "Sánkta María, Redjína tchelórum, Máter Dómini nóstri Iézu Krísti, et múndi Dómina, kue núllum derelínkuis, et núllum déspitchis:"
+        "pr": "SÁNK-ta ma-RÍ-a, re-DJÍ-na tche-LÓ-rum, MÁ-ter DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, et MÚN-di DÓ-mi-na, kue NÚL-lum de-re-LÍN-kuis, et NÚL-lum DÉS-pi-tchis:"
       },
       {
         "pt": "ponde, senhora, em mim os olhos de vossa piedade e alcançai de vosso amado filho o perdão de todos os meus pecados,",
         "la": "respice me, Domina, clementer oculo pietatis, et impetra mihi apud tuum dilectum Filium cunctorum veniam peccatorum:",
-        "pr": "réspitche me, Dómina, kleménter ókulo pietátis, et‿ímpetra míki ápud túum diléktum Fílium kunktórum véniam pekkatórum:"
+        "pr": "RÉS-pi-tche me, DÓ-mi-na, kle-MÊN-ter Ó-ku-lo pi-e-TÁ-tis, et‿ÍM-pe-tra MÍ-ki Á-pud TÚ-um di-LÉK-tum FÍ-li-um kunk-TÓ-rum VÉ-ni-am pek-ka-TÓ-rum:"
       },
       {
         "pt": "para que eu, que agora venero com devoção vossa Santa e Imaculada Conceição, mereça na outra vida alcançar o prêmio da bem-aventurança,",
         "la": "ut qui nunc tuam sanctam et immaculatam conceptionem devoto affectu recolo, aeternae in futurum beatitudinis bravium capiam,",
-        "pr": "ut kui nunk túam sánktam et‿immakulátam kontcheptsiónem devóto‿afféktu rékolo, etérne‿in futúrum beatitúdinis brávium kápiam,"
+        "pr": "ut kui nunk TÚ-am SÁNK-tam et‿im-ma-ku-LÁ-tam kon-tchep-tsi-Ó-nem de-VÓ-to‿af-FÉK-tu RÉ-ko-lo, e-TÉR-ne‿in fu-TÚ-rum be-a-ti-TÚ-di-nis BRÁ-vi-um KÁ-pi-am,"
       },
       {
         "pt": "pelo merecimento de vosso bendito Filho Jesus Cristo, nosso Senhor, que com o Pai e o Espírito Santo vive e reina para sempre. Amém.",
         "la": "ipso, quem virgo peperisti, donante Domino nostro Iesu Christo: qui cum Patre et Sancto Spiritu vivit et regnat, in Trinitate perfecta, Deus, in saecula saeculorum. Amen.",
-        "pr": "ípso, kuem vírdjo peperísti, donánte Dómino nóstro Iézu Krísto: kui kum Pátre‿et Sánkto Spíritu vívit et rénhat, in Trinitáte perfékta, Déus, in sékula sekulórum. Ámen."
+        "pr": "ÍP-so, kuem VÍR-djo pe-pe-RÍS-ti, do-NÁN-te DÓ-mi-no NÓS-tro IÉ-zu KRÍS-to: kui kum PÁ-tre‿et SÁNK-to SPÍ-ri-tu VÍ-vit et RÉ-nhat, in tri-ni-TÁ-te per-FÉK-ta, DÉ-us, in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       },
       {
         "pt": "Senhora, protegei a minha oração.",
         "la": "Domina, protege orationem meam.",
-        "pr": "Dómina, prótedje oratsiónem méam.",
+        "pr": "DÓ-mi-na, PRÓ-te-dje o-ra-tsi-Ó-nem MÉ-am.",
         "vr": "V"
       },
       {
         "pt": "E chegue até vós o meu clamor.",
         "la": "Et clamor meus ad te veniat.",
-        "pr": "Et klámor méus ad te véniat.",
+        "pr": "et KLÁ-mor MÉ-us ad te VÉ-ni-at.",
         "vr": "R"
       },
       {
         "pt": "Bendigamos ao Senhor.",
         "la": "Benedicamus Domino.",
-        "pr": "Benedikámus Dómino.",
+        "pr": "be-ne-di-KÁ-mus DÓ-mi-no.",
         "vr": "V"
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "Fidélium ánime per mizerikórdiam Déi rekuiéskant‿in pátche.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i reku-IÉS-kant‿in PÁ-tche.",
         "vr": "V"
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       },
       {
@@ -2254,50 +2254,50 @@ const ORACOES = [
       {
         "pt": "Suplicantes vos oferecemos,\nó Virgem piedosa,\nestes louvores:\nfazei que no caminho\nnos conduzais com feliz percurso,\ne na agonia\nnos assistais,\nó doce Maria. Amém.",
         "la": "Supplices offerimus\ntibi, Virgo pia,\nhaec laudum praeconia:\nfac nos ut in via\nducas cursu prospero,\net in agonia\ntu nobis assiste,\nO dulcis Maria. Amen.",
-        "pr": "Súpplitches offérimus\ntíbi, Vírdjo pía,\nek láudum prekónia:\nfak nos ut‿in vía\ndúkas kúrsu próspero,\net‿in‿agonía\ntu nóbis assíste,\nO dúltchis María. Ámen."
+        "pr": "SÚP-pli-tches of-FÉ-ri-mus\nTÍ-bi, VÍR-djo PÍ-a,\nek LÁU-dum pre-KÓ-ni-a:\nfak nos ut‿in VÍ-a\nDÚ-kas KÚR-su PRÓS-pe-ro,\net‿in‿a-go-NÍ-a\ntu NÓ-bis as-SÍS-te,\no DÚL-tchis ma-RÍ-a. Á-men."
       },
       {
         "pt": "Graças a Deus.",
         "la": "Deo gratias.",
-        "pr": "Déo grátsias.",
+        "pr": "DÉ-o GRÁ-tsi-as.",
         "vr": "R"
       },
       {
         "pt": "Esta é a vara na qual não houve nem o nó da culpa original, nem a casca da culpa atual.",
         "la": "Ant. Haec est virga in qua nec nodus originalis, nec cortex actualis culpae fuit.",
-        "pr": "Ek‿est vírga‿in kua nek nódus oridjinális, nek kórteks aktuális kúlpe fúit."
+        "pr": "ek‿est VÍR-ga‿in kua nek NÓ-dus o-ri-dji-NÁ-lis, nek KÓR-teks ak-tu-Á-lis KÚL-pe FÚ-it."
       },
       {
         "pt": "Na vossa Conceição, ó Virgem, fostes imaculada.",
         "la": "In conceptione tua, Virgo, immaculata fuisti.",
-        "pr": "In kontcheptsióne túa, Vírdjo, immakuláta fuísti.",
+        "pr": "in kon-tchep-tsi-Ó-ne TÚ-a, VÍR-djo, im-ma-ku-LÁ-ta fu-ÍS-ti.",
         "vr": "V"
       },
       {
         "pt": "Rogai por nós ao Pai, cujo Filho destes à luz.",
         "la": "Ora pro nobis Patrem, cuius Filium peperisti.",
-        "pr": "Óra pro nóbis Pátrem, kúius Fílium peperísti.",
+        "pr": "Ó-ra pro NÓ-bis PÁ-trem, KÚ-ius FÍ-li-um pe-pe-RÍS-ti.",
         "vr": "R"
       },
       {
         "pt": "Oremos.",
         "la": "Oremus.",
-        "pr": "Orémus."
+        "pr": "o-RÉ-mus."
       },
       {
         "pt": "Ó Deus, que pela Imaculada Conceição da Virgem preparastes uma digna morada para o vosso Filho,",
         "la": "Deus, qui per immaculatam Virginis Conceptionem dignum Filio tuo habitaculum praeparasti:",
-        "pr": "Déus, kui per immakulátam Vírdjinis Kontcheptsiónem dínhum Fílio túo abitákulum preparásti:"
+        "pr": "DÉ-us, kui per im-ma-ku-LÁ-tam VÍR-dji-nis kon-tchep-tsi-Ó-nem DÍ-nhum FÍ-li-o TÚ-o a-bi-TÁ-ku-lum pre-pa-RÁS-ti:"
       },
       {
         "pt": "nós vos pedimos: vós que, pela morte prevista desse mesmo Filho, a preservastes de toda mancha,",
         "la": "quaesumus, ut qui ex morte eiusdem Filii tui praevisa eam ab omni labe praeservasti,",
-        "pr": "kuézumus, ut kui eks mórte eiúsdem Fílii túi prevíza‿éam ab‿ómni lábe prezervásti,"
+        "pr": "KUÉ-zu-mus, ut kui eks MÓR-te e-IÚS-dem FÍ-li-i TÚ-i pre-VÍ-za‿É-am ab‿ÔM-ni LÁ-be pre-zer-VÁS-ti,"
       },
       {
         "pt": "concedei-nos também, por sua intercessão, chegar até vós purificados. Pelo mesmo Cristo, Senhor nosso. Amém.",
         "la": "nos quoque mundos eius intercessione ad te pervenire concedas. Per eundem Christum Dominum nostrum. Amen.",
-        "pr": "nos kuókue múndos éius intertchessióne ad te perveníre kontchédas. Per eúndem Krístum Dóminum nóstrum. Ámen."
+        "pr": "nos KUÓ-kue MÚN-dos É-ius in-ter-tches-si-Ó-ne ad te per-ve-NÍ-re kon-TCHÉ-das. per e-ÚN-dem KRÍS-tum DÓ-mi-num NÓS-trum. Á-men."
       }
     ],
     "nota": "O português é tradução fiel do latim do Officium Parvum."
@@ -2311,102 +2311,102 @@ const ORACOES = [
       {
         "pt": "Estava a mãe dolorosa\nchorando junto à cruz\nda qual seu Filho pendia.",
         "la": "Stabat Mater dolorosa\niuxta crucem lacrimosa,\ndum pendebat Filius.",
-        "pr": "Stábat Máter doloróza\niúksta krútchem lakrimóza,\ndum pendébat Fílius."
+        "pr": "STÁ-bat MÁ-ter do-lo-RÓ-za\nIÚKS-ta KRÚ-tchem la-kri-MÓ-za,\ndum pen-DÉ-bat FÍ-li-us."
       },
       {
         "pt": "Sua alma soluçante,\ninconsolável e angustiada\nera atravessada por um punhal.",
         "la": "Cuius animam gementem,\ncontristatam et dolentem\npertransivit gladius.",
-        "pr": "Kúius ánimam djeméntem,\nkontristátam et doléntem\npertransívit gládius."
+        "pr": "KÚ-ius Á-ni-mam dje-MÊN-tem,\nkon-tris-TÁ-tam et do-LÊN-tem\nper-tran-SÍ-vit GLÁ-di-us."
       },
       {
         "pt": "Ó, quão triste e aflita\nestava a bendita mãe\ndo Filho Unigênito!",
         "la": "O quam tristis et afflicta\nfuit illa benedicta\nMater Unigeniti!",
-        "pr": "O kuam trístis et‿afflíkta\nfúit ílla benedíkta\nMáter Unidjéniti!"
+        "pr": "o kuam TRÍS-tis et‿af-FLÍK-ta\nFÚ-it ÍL-la be-ne-DÍK-ta\nMÁ-ter u-ni-DJÉ-ni-ti!"
       },
       {
         "pt": "Transpassada de dor,\nchorava, vendo\no tormento do seu Filho.",
         "la": "Quae maerebat et dolebat\net tremebat, cum videbat\nNati poenas incliti.",
-        "pr": "Kue merébat et dolébat\net tremébat, kum vidébat\nNáti pénas ínkliti."
+        "pr": "kue me-RÉ-bat et do-LÉ-bat\net tre-MÉ-bat, kum vi-DÉ-bat\nNÁ-ti PÉ-nas ÍN-kli-ti."
       },
       {
         "pt": "Quem poderia não se entristecer\nao contemplar a Mãe de Cristo\nsofrendo tanto suplício?",
         "la": "Quis est homo qui non fleret,\nMatrem Christi si videret\nin tanto supplicio?",
-        "pr": "Kuis‿est‿ómo kui non fléret,\nMátrem Krísti si vidéret\nin tánto supplítchio?"
+        "pr": "kuis‿est‿Ó-mo kui non FLÉ-ret,\nMÁ-trem KRÍS-ti si vi-DÉ-ret\nin TÁN-to sup-PLÍ-tchi-o?"
       },
       {
         "pt": "Quem poderia conter as lágrimas\nvendo a mãe de Cristo\ndolorida junto ao seu Filho?",
         "la": "Quis non posset contristari\npiam Matrem contemplari\ndolentem cum Filio?",
-        "pr": "Kuis non pósset kontristári\npíam Mátrem kontemplári\ndoléntem kum Fílio?"
+        "pr": "kuis non PÓS-set kon-tris-TÁ-ri\nPÍ-am MÁ-trem kon-tem-PLÁ-ri\ndo-LÊN-tem kum FÍ-li-o?"
       },
       {
         "pt": "Pelos pecados do seu povo\nEla viu Jesus no tormento,\nflagelado por seus súditos.",
         "la": "Pro peccatis suae gentis\nIesum vidit in tormentis\net flagellis subditum.",
-        "pr": "Pro pekkátis súe djéntis\nIézum vídit in torméntis\net fladjéllis súbditum."
+        "pr": "pro pek-KÁ-tis SÚ-e DJÊN-tis\nIÉ-zum VÍ-dit in tor-MÊN-tis\net fla-DJÉL-lis SÚB-di-tum."
       },
       {
         "pt": "Viu seu doce Filho\nmorrendo desolado\nao entregar seu espírito.",
         "la": "Vidit suum dulcem Natum\nmorientem desolatum,\ndum emisit spiritum.",
-        "pr": "Vídit súum dúltchem Nátum\nmoriéntem dezolátum,\ndum‿emízit spíritum."
+        "pr": "VÍ-dit SÚ-um DÚL-tchem NÁ-tum\nmo-ri-ÊN-tem de-zo-LÁ-tum,\ndum‿e-MÍ-zit SPÍ-ri-tum."
       },
       {
         "pt": "Ó mãe, fonte de amor,\nfaz-me sentir toda a tua dor\npara que eu chore contigo.",
         "la": "Eia, Mater, fons amoris,\nme sentire vim doloris\nfac, ut tecum lugeam.",
-        "pr": "Éia, Máter, fons amóris,\nme sentíre vim dolóris\nfak, ut tékum lúdjeam."
+        "pr": "É-ia, MÁ-ter, fons a-MÓ-ris,\nme sen-TÍ-re vim do-LÓ-ris\nfak, ut TÉ-kum LÚ-dje-am."
       },
       {
         "pt": "Faz com que meu coração arda\nno amor a Cristo Senhor\npara que possa consolá-lo.",
         "la": "Fac, ut ardeat cor meum\nin amando Christum Deum,\nut sibi complaceam.",
-        "pr": "Fak, ut árdeat kor méum\nin‿amándo Krístum Déum,\nut síbi komplátcheam."
+        "pr": "fak, ut ÁR-de-at kor MÉ-um\nin‿a-MÁN-do KRÍS-tum DÉ-um,\nut SÍ-bi kom-PLÁ-tche-am."
       },
       {
         "pt": "Mãe Santa, marca profundamente\nno meu coração\nas chagas do teu Filho crucificado.",
         "la": "Sancta Mater, istud agas,\nCrucifixi fige plagas\ncordi meo valide.",
-        "pr": "Sánkta Máter, ístud‿ágas,\nKrutchifíksi fídje plágas\nkórdi méo válide."
+        "pr": "SÁNK-ta MÁ-ter, ÍS-tud‿Á-gas,\nkru-tchi-FÍK-si FÍ-dje PLÁ-gas\nKÓR-di MÉ-o VÁ-li-de."
       },
       {
         "pt": "Por mim, teu Filho coberto de chagas\nquis sofrer seus tormentos,\nquero compartilhá-los.",
         "la": "Tui Nati vulnerati,\ntam dignati pro me pati,\npoenas mecum divide.",
-        "pr": "Túi Náti vulneráti,\ntam dinháti pro me páti,\npénas mékum dívide."
+        "pr": "TÚ-i NÁ-ti vul-ne-RÁ-ti,\ntam di-NHÁ-ti pro me PÁ-ti,\nPÉ-nas MÉ-kum DÍ-vi-de."
       },
       {
         "pt": "Faz com que eu chore\ne que carregue com Ele a sua cruz\nenquanto dure a minha existência.",
         "la": "Fac me vere tecum flere,\nCrucifixo condolere,\ndonec ego vixero.",
-        "pr": "Fak me vére tékum flére,\nKrutchifíkso kondolére,\ndónek‿égo víksero."
+        "pr": "fak me VÉ-re TÉ-kum FLÉ-re,\nkru-tchi-FÍK-so kon-do-LÉ-re,\nDÓ-nek‿É-go VÍK-se-ro."
       },
       {
         "pt": "Quero estar em pé\nao teu lado, junto à cruz\nchorando junto a ti.",
         "la": "Iuxta crucem tecum stare,\nte libenter sociare\nin planctu desidero.",
-        "pr": "Iúksta krútchem tékum stáre,\nte libénter sotchiáre\nin plánktu dezídero."
+        "pr": "IÚKS-ta KRÚ-tchem TÉ-kum STÁ-re,\nte li-BÊN-ter so-tchi-Á-re\nin PLÁNK-tu de-ZÍ-de-ro."
       },
       {
         "pt": "Virgem das virgens notável,\nnão sejas rigorosa comigo,\ndeixa-me chorar junto a ti.",
         "la": "Virgo virginum praeclara,\nmihi iam non sis amara,\nfac me tecum plangere.",
-        "pr": "Vírdjo vírdjinum preklára,\nmíki iam non sis‿amára,\nfak me tékum plándjere."
+        "pr": "VÍR-djo VÍR-dji-num pre-KLÁ-ra,\nMÍ-ki iam non sis‿a-MÁ-ra,\nfak me TÉ-kum PLÁN-dje-re."
       },
       {
         "pt": "Faz com que eu compartilhe a morte de Cristo\nque participe da sua paixão\ne que rememore suas chagas.",
         "la": "Fac, ut portem Christi mortem,\npassionis eius sortem,\net plagas recolere.",
-        "pr": "Fak, ut pórtem Krísti mórtem,\npassiónis éius sórtem,\net plágas rekólere."
+        "pr": "fak, ut PÓR-tem KRÍS-ti MÓR-tem,\npas-si-Ó-nis É-ius SÓR-tem,\net PLÁ-gas re-KÓ-le-re."
       },
       {
         "pt": "Faz com que me firam suas feridas,\nque sofra o padecimento da cruz\npelo amor do teu Filho.",
         "la": "Fac me plagis vulnerari,\ncruce hac inebriari\nob amorem Filii.",
-        "pr": "Fak me plágis vulnerári,\nkrútche‿ak‿inebriári\nob‿amórem Fílii."
+        "pr": "fak me PLÁ-gis vul-ne-RÁ-ri,\nKRÚ-tche‿ak‿i-ne-bri-Á-ri\nob‿a-MÓ-rem FÍ-li-i."
       },
       {
         "pt": "Inflamado e elevado pelas chamas,\nseja defendido por ti, ó Virgem,\nno dia do Juízo Final.",
         "la": "Inflammatus et accensus,\nper te, Virgo, sim defensus\nin die iudicii.",
-        "pr": "Inflammátus et‿attchénsus,\nper te, Vírdjo, sim defénsus\nin díe iudítchii."
+        "pr": "in-flam-MÁ-tus et‿at-TCHÊN-sus,\nper te, VÍR-djo, sim de-FÊN-sus\nin DÍ-e iu-DÍ-tchi-i."
       },
       {
         "pt": "Faz com que eu seja custodiado pela cruz,\nfortalecido pela morte de Cristo\ne confortado pela graça.",
         "la": "Fac me cruce custodiri,\nmorte Christi praemuniri,\nconfoveri gratia.",
-        "pr": "Fak me krútche kustodíri,\nmórte Krísti premuníri,\nkonfovéri grátsia."
+        "pr": "fak me KRÚ-tche kus-to-DÍ-ri,\nMÓR-te KRÍS-ti pre-mu-NÍ-ri,\nkon-fo-VÉ-ri GRÁ-tsi-a."
       },
       {
         "pt": "Quando o corpo morrer,\nfaz com que minha alma alcance\na glória do Paraíso. Amém.",
         "la": "Quando corpus morietur,\nfac, ut animae donetur\nparadisi gloria. Amen.",
-        "pr": "Kuándo kórpus moriétur,\nfak, ut‿ánime donétur\nparadízi glória. Ámen."
+        "pr": "KUÁN-do KÓR-pus mo-ri-É-tur,\nfak, ut‿Á-ni-me do-NÉ-tur\npa-ra-DÍ-zi GLÓ-ri-a. Á-men."
       }
     ]
   },
@@ -2419,82 +2419,82 @@ const ORACOES = [
       {
         "pt": "A vós, ó Deus, louvamos,\na vós, Senhor, cantamos.\nA vós, Eterno Pai,\nadora toda a terra.",
         "la": "Te Deum laudamus:\nte Dominum confitemur.\nTe aeternum Patrem\nomnis terra veneratur.",
-        "pr": "Te Déum laudámus:\nte Dóminum konfitémur.\nTe etérnum Pátrem\nómnis térra venerátur."
+        "pr": "te DÉ-um lau-DÁ-mus:\nte DÓ-mi-num kon-fi-TÉ-mur.\nte e-TÉR-num PÁ-trem\nÔM-nis TÉR-ra ve-ne-RÁ-tur."
       },
       {
         "pt": "A vós cantam os anjos,\nos céus e seus poderes:\nSois Santo, Santo, Santo,\nSenhor, Deus do universo!",
         "la": "Tibi omnes angeli,\ntibi caeli et universae potestates:\ntibi cherubim et seraphim\nincessabili voce proclamant:\nSanctus, Sanctus, Sanctus\nDominus Deus Sabaoth.",
-        "pr": "Tíbi ómnes ándjeli,\ntíbi tchéli‿et‿univérse potestátes:\ntíbi kérubim et sérafim\nintchessábili vótche proklámant:\nSánktus, Sánktus, Sánktus\nDóminus Déus Sábaot."
+        "pr": "TÍ-bi ÔM-nes ÁN-dje-li,\nTÍ-bi TCHÉ-li‿et‿u-ni-VÉR-se po-tes-TÁ-tes:\nTÍ-bi KÉ-ru-bim et SÉ-ra-fim\nin-tches-SÁ-bi-li VÓ-tche pro-KLÁ-mant:\nSÁNK-tus, SÁNK-tus, SÁNK-tus\nDÓ-mi-nus DÉ-us SÁ-ba-ot."
       },
       {
         "pt": "Proclamam céus e terra\na vossa imensa glória.\nA vós celebra o coro\nglorioso dos Apóstolos,",
         "la": "Pleni sunt caeli et terra\nmaiestatis gloriae tuae.\nTe gloriosus\nApostolorum chorus,",
-        "pr": "Pléni sunt tchéli‿et térra\nmaiestátis glórie túe.\nTe gloriózus\nApostolórum kórus,"
+        "pr": "PLÉ-ni sunt TCHÉ-li‿et TÉR-ra\nma-ies-TÁ-tis GLÓ-ri-e TÚ-e.\nte glo-ri-Ó-zus\na-pos-to-LÓ-rum KÓ-rus,"
       },
       {
         "pt": "vos louva dos Profetas\na nobre multidão\ne o luminoso exército\ndos vossos santos Mártires.",
         "la": "te prophetarum\nlaudabilis numerus,\nte martyrum candidatus\nlaudat exercitus.",
-        "pr": "te profetárum\nlaudábilis númerus,\nte mártirum kandidátus\nláudat eksértchitus."
+        "pr": "te pro-fe-TÁ-rum\nlau-DÁ-bi-lis NÚ-me-rus,\nte MÁR-ti-rum kan-di-DÁ-tus\nLÁU-dat ek-SÉR-tchi-tus."
       },
       {
         "pt": "A vós por toda a terra\nproclama a Santa Igreja,\nó Pai onipotente,\nde imensa majestade,",
         "la": "Te per orbem terrarum\nsancta confitetur Ecclesia,\nPatrem\nimmensae maiestatis;",
-        "pr": "Te per órbem terrárum\nsánkta konfitétur Eklézia,\nPátrem\nimménse maiestátis;"
+        "pr": "te per ÓR-bem ter-RÁ-rum\nSÁNK-ta kon-fi-TÉ-tur e-KLÉ-zi-a,\nPÁ-trem\nim-MÊN-se ma-ies-TÁ-tis;"
       },
       {
         "pt": "e adora juntamente\no vosso Filho único,\nDeus vivo e verdadeiro,\ne ao vosso Santo Espírito.",
         "la": "venerandum tuum verum\net unicum Filium;\nSanctum quoque\nParaclitum Spiritum.",
-        "pr": "venerándum túum vérum\net‿únikum Fílium;\nSánktum kuókue\nParáklitum Spíritum."
+        "pr": "ve-ne-RÁN-dum TÚ-um VÉ-rum\net‿Ú-ni-kum FÍ-li-um;\nSÁNK-tum KUÓ-kue\npa-RÁ-kli-tum SPÍ-ri-tum."
       },
       {
         "pt": "Ó Cristo, Rei da glória,\ndo Pai eterno Filho,\nnascestes duma Virgem,\na fim de nos salvar.",
         "la": "Tu rex gloriae,\nChriste.\nTu Patris\nsempiternus es Filius.\nTu, ad liberandum suscepturus hominem,\nnon horruisti Virginis uterum.",
-        "pr": "Tu Reks glórie,\nKríste.\nTu Pátris\nsempitérnus es Fílius.\nTu, ad liberándum sucheptúrus óminem,\nnon orruísti Vírdjinis úterum."
+        "pr": "tu reks GLÓ-ri-e,\nKRÍS-te.\ntu PÁ-tris\nsem-pi-TÉR-nus es FÍ-li-us.\ntu, ad li-be-RÁN-dum su-shep-TÚ-rus Ó-mi-nem,\nnon or-ru-ÍS-ti VÍR-dji-nis Ú-te-rum."
       },
       {
         "pt": "Sofrendo vós a morte,\nda morte triunfastes,\nabrindo aos que têm fé\ndos céus o reino eterno.",
         "la": "Tu, devicto mortis aculeo,\naperuisti credentibus regna caelorum.",
-        "pr": "Tu, devíkto mórtis akúleo,\naperuísti kredéntibus rénha tchelórum."
+        "pr": "tu, de-VÍK-to MÓR-tis a-KÚ-le-o,\na-pe-ru-ÍS-ti kre-DÊN-ti-bus RÉ-nha tche-LÓ-rum."
       },
       {
         "pt": "Sentastes à direita\nde Deus, do Pai na glória.\nNós cremos que de novo\nvireis como juiz.",
         "la": "Tu ad dexteram Dei sedes,\nin gloria Patris.\nIudex crederis\nesse venturus.",
-        "pr": "Tu ad déksteram Déi sédes,\nin glória Pátris.\nIúdeks kréderis\nésse ventúrus."
+        "pr": "tu ad DÉKS-te-ram DÉ-i SÉ-des,\nin GLÓ-ri-a PÁ-tris.\nIÚ-deks KRÉ-de-ris\nÉS-se ven-TÚ-rus."
       },
       {
         "pt": "Portanto, vos pedimos:\nsalvai os vossos servos,\nque vós, Senhor, remistes\ncom sangue precioso.",
         "la": "Te ergo quaesumus, tuis famulis subveni,\nquos pretioso sanguine redemisti.",
-        "pr": "Te‿érgo kuézumus, túis fámulis súbveni,\nkuos pretsiózo sángüine redemísti."
+        "pr": "te‿ÉR-go KUÉ-zu-mus, TÚ-is FÁ-mu-lis SÚB-ve-ni,\nkuos pre-tsi-Ó-zo SÁN-güi-ne re-de-MÍS-ti."
       },
       {
         "pt": "Fazei-nos ser contados,\nSenhor, vos suplicamos,\nem meio a vossos santos\nna vossa eterna glória.",
         "la": "Aeterna fac cum sanctis tuis\nin gloria numerari.",
-        "pr": "Etérna fak kum sánktis túis\nin glória numerári."
+        "pr": "e-TÉR-na fak kum SÁNK-tis TÚ-is\nin GLÓ-ri-a nu-me-RÁ-ri."
       },
       {
         "pt": "Salvai o vosso povo.\nSenhor, abençoai-o.\nRegei-nos e guardai-nos\naté a vida eterna.",
         "la": "Salvum fac populum tuum, Domine,\net benedic hereditati tuae.\nEt rege eos,\net extolle illos usque in aeternum.",
-        "pr": "Sálvum fak pópulum túum, Dómine,\net bénedik ereditáti túe.\nEt rédje‿éos,\net‿ekstólle íllos úskue‿in‿etérnum."
+        "pr": "SÁL-vum fak PÓ-pu-lum TÚ-um, DÓ-mi-ne,\net BÉ-ne-dik e-re-di-TÁ-ti TÚ-e.\net RÉ-dje‿É-os,\net‿eks-TÓL-le ÍL-los ÚS-kue‿in‿e-TÉR-num."
       },
       {
         "pt": "Senhor, em cada dia,\nfiéis, vos bendizemos,\nlouvamos vosso nome\nagora e pelos séculos.",
         "la": "Per singulos dies\nbenedicimus te;\net laudamus nomen tuum in saeculum,\net in saeculum saeculi.",
-        "pr": "Per síngulos díes\nbenedítchimus te;\net laudámus nómen túum in sékulum,\net‿in sékulum sékuli."
+        "pr": "per SÍN-gu-los DÍ-es\nbe-ne-DÍ-tchi-mus te;\net lau-DÁ-mus NÓ-men TÚ-um in SÉ-ku-lum,\net‿in SÉ-ku-lum SÉ-ku-li."
       },
       {
         "pt": "Dignai-vos, neste dia,\nguardar-nos do pecado.\nSenhor, tende piedade\nde nós, que a vós clamamos.",
         "la": "Dignare, Domine, die isto\nsine peccato nos custodire.\nMiserere nostri, Domine,\nmiserere nostri.",
-        "pr": "Dinháre, Dómine, díe ísto\nsíne pekkáto nos kustodíre.\nMizerére nóstri, Dómine,\nmizerére nóstri."
+        "pr": "di-NHÁ-re, DÓ-mi-ne, DÍ-e ÍS-to\nSÍ-ne pek-KÁ-to nos kus-to-DÍ-re.\nmi-ze-RÉ-re NÓS-tri, DÓ-mi-ne,\nmi-ze-RÉ-re NÓS-tri."
       },
       {
         "pt": "Que desça sobre nós,\nSenhor, a vossa graça,\nporque em vós pusemos\na nossa confiança.",
         "la": "Fiat misericordia tua, Domine, super nos,\nquemadmodum speravimus in te.",
-        "pr": "Fíat mizerikórdia túa, Dómine, súper nos,\nkuemádmodum sperávimus in te."
+        "pr": "FÍ-at mi-ze-ri-KÓR-di-a TÚ-a, DÓ-mi-ne, SÚ-per nos,\nkue-MÁD-mo-dum spe-RÁ-vi-mus in te."
       },
       {
         "pt": "Fazei que eu, para sempre,\nnão seja envergonhado:\nEm vós, Senhor, confio,\nsois vós minha esperança!",
         "la": "In te, Domine, speravi:\nnon confundar in aeternum.",
-        "pr": "In te, Dómine, sperávi:\nnon konfúndar in‿etérnum."
+        "pr": "in te, DÓ-mi-ne, spe-RÁ-vi:\nnon kon-FÚN-dar in‿e-TÉR-num."
       }
     ]
   },
@@ -2506,37 +2506,37 @@ const ORACOES = [
       {
         "pt": "Ó, vinde, Espírito Criador,\nas nossas almas visitai\ne enchei os nossos corações\ncom vossos dons celestiais.",
         "la": "Veni, Creator Spiritus,\nmentes tuorum visita,\nimple superna gratia,\nquae tu creasti pectora.",
-        "pr": "Véni, Kreátor Spíritus,\nméntes tuórum vízita,\nímple supérna grátsia,\nkue tu kreásti péktora."
+        "pr": "VÉ-ni, kre-Á-tor SPÍ-ri-tus,\nMÊN-tes tu-Ó-rum VÍ-zi-ta,\nÍM-ple su-PÉR-na GRÁ-tsi-a,\nkue tu kre-ÁS-ti PÉK-to-ra."
       },
       {
         "pt": "Vós sois chamado o Intercessor,\ndo Deus excelso o dom sem par,\na fonte viva, o fogo, o amor,\na unção divina e salutar.",
         "la": "Qui diceris Paraclitus,\ndonum Dei altissimi,\nfons vivus, ignis, caritas,\net spiritalis unctio.",
-        "pr": "Kui dítcheris Paráklitus,\ndónum Déi altíssimi,\nfons vívus, ínhis, káritas,\net spiritális únktsio."
+        "pr": "kui DÍ-tche-ris pa-RÁ-kli-tus,\nDÓ-num DÉ-i al-TÍS-si-mi,\nfons VÍ-vus, Í-nhis, KÁ-ri-tas,\net spi-ri-TÁ-lis ÚNK-tsi-o."
       },
       {
         "pt": "Sois doador dos sete dons\ne sois poder na mão do Pai,\npor Ele prometido a nós,\npor nós seus feitos proclamai.",
         "la": "Tu septiformis munere,\ndextrae Dei tu digitus,\ntu rite promissum Patris,\nsermone ditans guttura.",
-        "pr": "Tu septifórmis múnere,\ndékstre Déi tu dídjitus,\ntu ríte promíssum Pátris,\nsermóne dítans gúttura."
+        "pr": "tu sep-ti-FÓR-mis MÚ-ne-re,\nDÉKS-tre DÉ-i tu DÍ-dji-tus,\ntu RÍ-te pro-MÍS-sum PÁ-tris,\nser-MÓ-ne DÍ-tans GÚT-tu-ra."
       },
       {
         "pt": "A nossa mente iluminai,\nos corações enchei de amor,\nnossa fraqueza encorajai,\nqual força eterna e protetor.",
         "la": "Accende lumen sensibus,\ninfunde amorem cordibus,\ninfirma nostri corporis\nvirtute firmans perpeti.",
-        "pr": "Attchénde lúmen sénsibus,\ninfúnde‿amórem kórdibus,\ninfírma nóstri kórporis\nvirtúte fírmans pérpeti."
+        "pr": "at-TCHÊN-de LÚ-men SÊN-si-bus,\nin-FÚN-de‿a-MÓ-rem KÓR-di-bus,\nin-FÍR-ma NÓS-tri KÓR-po-ris\nvir-TÚ-te FÍR-mans PÉR-pe-ti."
       },
       {
         "pt": "Nosso inimigo repeli,\ne concedei-nos vossa paz;\nse pela graça nos guiais,\no mal deixamos para trás.",
         "la": "Hostem repellas longius,\npacemque dones protinus;\nductore sic te praevio\nvitemus omne noxium.",
-        "pr": "Óstem repéllas lóndjius,\npatchémkue dónes prótinus;\nduktóre sik te prévio\nvitémus ómne nóksium."
+        "pr": "ÓS-tem re-PÉL-las LÔN-dji-us,\npa-TCHÊM-kue DÓ-nes PRÓ-ti-nus;\nduk-TÓ-re sik te PRÉ-vi-o\nvi-TÉ-mus ÔM-ne NÓK-si-um."
       },
       {
         "pt": "Ao Pai e ao Filho Salvador\npor vós possamos conhecer;\nque procedeis do seu amor\nfazei-nos sempre firmes crer.",
         "la": "Per te sciamus da Patrem,\nnoscamus atque Filium,\nte utriusque Spiritum\ncredamus omni tempore.",
-        "pr": "Per te chiámus da Pátrem,\nnoskámus átkue Fílium,\nte utriúskue Spíritum\nkredámus ómni témpore."
+        "pr": "per te shi-Á-mus da PÁ-trem,\nnos-KÁ-mus ÁT-kue FÍ-li-um,\nte u-tri-ÚS-kue SPÍ-ri-tum\nkre-DÁ-mus ÔM-ni TÊM-po-re."
       },
       {
         "pt": "Glorifiquemos a Deus Pai,\ne ao Filho que ressuscitou,\ne ao Santo Espírito de Deus,\npor infinitos séculos.\nAmém.",
         "la": "Deo Patri sit gloria,\net Filio, qui a mortuis\nsurrexit, ac Paraclito,\nin saeculorum saecula.\nAmen.",
-        "pr": "Déo Pátri sit glória,\net Fílio, kui‿a mórtuis\nsurréksit, ak Paráklito,\nin sekulórum sékula.\nÁmen."
+        "pr": "DÉ-o PÁ-tri sit GLÓ-ri-a,\net FÍ-li-o, kui‿a MÓR-tu-is\nsur-RÉK-sit, ak pa-RÁ-kli-to,\nin se-ku-LÓ-rum SÉ-ku-la.\nÁ-men."
       }
     ]
   },
@@ -2549,69 +2549,69 @@ const ORACOES = [
       {
         "pt": "Rainha do Céu, alegrai-Vos, aleluia.",
         "la": "Regina caeli, laetare, alleluia.",
-        "pr": "Redjína tchéli, letáre, allelúia.",
+        "pr": "re-DJÍ-na TCHÉ-li, le-TÁ-re, al-le-LÚ-ia.",
         "vr": "V"
       },
       {
         "pt": "Porque Aquele que merecestes trazer em vosso seio, aleluia,",
         "la": "Quia quem meruisti portare, alleluia,",
-        "pr": "Kuía kuem meruísti portáre, allelúia,",
+        "pr": "KUÍ-a kuem me-ru-ÍS-ti por-TÁ-re, al-le-LÚ-ia,",
         "vr": "R"
       },
       {
         "pt": "ressuscitou como disse, aleluia.",
         "la": "Resurrexit, sicut dixit, alleluia.",
-        "pr": "Resurréksit, sícut díksit, allelúia.",
+        "pr": "re-sur-RÉK-sit, SÍ-cut DÍK-sit, al-le-LÚ-ia.",
         "vr": "V"
       },
       {
         "pt": "Rogai por nós a Deus, aleluia.",
         "la": "Ora pro nobis Deum, alleluia.",
-        "pr": "Óra pro nóbis Déum, allelúia.",
+        "pr": "Ó-ra pro NÓ-bis DÉ-um, al-le-LÚ-ia.",
         "vr": "R"
       },
       {
         "pt": "Exultai e alegrai-Vos, ó Virgem Maria, aleluia.",
         "la": "Gaude et laetare, Virgo Maria, alleluia.",
-        "pr": "Gáude‿et letáre, Vírdjo María, allelúia.",
+        "pr": "GÁU-de‿et le-TÁ-re, VÍR-djo ma-RÍ-a, al-le-LÚ-ia.",
         "vr": "V"
       },
       {
         "pt": "Pois o Senhor ressuscitou verdadeiramente, aleluia.",
         "la": "Quia surrexit Dominus vere, alleluia.",
-        "pr": "Kuía surréksit Dóminus vére, allelúia.",
+        "pr": "KUÍ-a sur-RÉK-sit DÓ-mi-nus VÉ-re, al-le-LÚ-ia.",
         "vr": "R"
       },
       {
         "pt": "Oremos.",
         "la": "Oremus.",
-        "pr": "Orémus."
+        "pr": "o-RÉ-mus."
       },
       {
         "pt": "Ó Deus, que Vos dignastes alegrar o mundo com a Ressurreição do Vosso Filho, Nosso Senhor Jesus Cristo,",
         "la": "Deus, qui per resurrectionem Filii tui Domini nostri Iesu Christi mundum laetificare dignatus es:",
-        "pr": "Déus, kui per resurrektsiónem Fílii túi Dómini nóstri Iézu Krísti múndum letifikáre dinhátus es:"
+        "pr": "DÉ-us, kui per re-sur-rek-tsi-Ó-nem FÍ-li-i TÚ-i DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti MÚN-dum le-ti-fi-KÁ-re di-NHÁ-tus es:"
       },
       {
         "pt": "concedei-nos, Vos suplicamos, a graça de alcançarmos pela proteção da Virgem Maria, Sua Mãe, as alegrias da vida eterna.",
         "la": "praesta, quaesumus, ut, per eius Genitricem Virginem Mariam, perpetuae capiamus gaudia vitae.",
-        "pr": "présta, kuézumus, ut, per éius Djenitrítchem Vírdjinem Maríam, perpétue kapiámus gáudia víte."
+        "pr": "PRÉS-ta, KUÉ-zu-mus, ut, per É-ius dje-ni-TRÍ-tchem VÍR-dji-nem ma-RÍ-am, per-PÉ-tu-e ka-pi-Á-mus GÁU-di-a VÍ-te."
       },
       {
         "pt": "Pelo mesmo Cristo Nosso Senhor. Amém.",
         "la": "Per eundem Christum Dominum nostrum. Amen.",
-        "pr": "Per eúndem Krístum Dóminum nóstrum. Ámen."
+        "pr": "per e-ÚN-dem KRÍS-tum DÓ-mi-num NÓS-trum. Á-men."
       },
       {
         "pt": "Glória ao Pai, ao Filho e ao Espírito Santo.",
         "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
-        "pr": "Glória Pátri, et Fílio, et Spirítui Sánkto.",
+        "pr": "GLÓ-ri-a PÁ-tri, et FÍ-li-o, et spi-RÍ-tu-i SÁNK-to.",
         "vr": "V"
       },
       {
         "pt": "Como era no princípio, agora e sempre. Amém.",
         "la": "Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-        "pr": "Sícut‿érat‿in printchípio, et nunk, et sémper, et‿in sékula sekulórum. Ámen.",
+        "pr": "SÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk, et SÊM-per, et‿in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
         "vr": "R"
       },
       {
@@ -2628,22 +2628,22 @@ const ORACOES = [
       {
         "pt": "Canta, ó língua, o mistério\ndo Corpo glorioso,\ne do Sangue precioso\nque derramou, para a redenção do mundo,\no fruto do ventre bendito,\no rei de todas as nações.",
         "la": "Pange, lingua, gloriosi\ncorporis mysterium,\nsanguinisque pretiosi,\nquem in mundi pretium\nfructus ventris generosi\nRex effudit gentium.",
-        "pr": "Pándje, língua, gloriózi\nkórporis mistérium,\nsangüinískue pretsiózi,\nkuem‿in múndi prétsium\nfrúktus véntris djenerózi\nReks effúdit djéntsium."
+        "pr": "PÁN-dje, LÍN-gua, glo-ri-Ó-zi\nKÓR-po-ris mis-TÉ-ri-um,\nsan-güi-NÍS-kue pre-tsi-Ó-zi,\nkuem‿in MÚN-di PRÉ-tsi-um\nFRÚK-tus VÊN-tris dje-ne-RÓ-zi\nreks ef-FÚ-dit DJÊN-tsi-um."
       },
       {
         "pt": "Dado a nós, nascido para nós,\nde uma Virgem Imaculada,\npassou sua vida neste mundo\nsemeando a Palavra (Boa Nova)\ne selou o tempo deste exílio\ncom entrega admirável.",
         "la": "Nobis datus, nobis natus\nex intacta Virgine,\net in mundo conversatus,\nsparso verbi semine,\nsui moras incolatus\nmiro clausit ordine.",
-        "pr": "Nóbis dátus, nóbis nátus\neks‿intákta Vírdjine,\net‿in múndo konversátus,\nspárso vérbi sémine,\nsúi móras inkolátus\nmíro kláuzit órdine."
+        "pr": "NÓ-bis DÁ-tus, NÓ-bis NÁ-tus\neks‿in-TÁK-ta VÍR-dji-ne,\net‿in MÚN-do kon-ver-SÁ-tus,\nSPÁR-so VÉR-bi SÉ-mi-ne,\nSÚ-i MÓ-ras in-ko-LÁ-tus\nMÍ-ro KLÁU-zit ÓR-di-ne."
       },
       {
         "pt": "Na noite da Última Ceia,\nreunido aos seus escolhidos,\ncumprindo toda a Lei,\nconforme o que foi prescrito,\ndeu-se, por suas próprias mãos,\ncomo alimento para todos eles.",
         "la": "In supremae nocte cenae\nrecumbens cum fratribus,\nobservata lege plene\ncibis in legalibus,\ncibum turbae duodenae\nse dat suis manibus.",
-        "pr": "In supréme nókte tchéne\nrekúmbens kum frátribus,\nobserváta lédje pléne\ntchíbis in legálibus,\ntchíbum túrbe duodéne\nse dat súis mánibus."
+        "pr": "in su-PRÉ-me NÓK-te TCHÉ-ne\nre-KÚM-bens kum FRÁ-tri-bus,\nob-ser-VÁ-ta LÉ-dje PLÉ-ne\nTCHÍ-bis in le-GÁ-li-bus,\nTCHÍ-bum TÚR-be du-o-DÉ-ne\nse dat SÚ-is MÁ-ni-bus."
       },
       {
         "pt": "O Verbo é feito Carne no pão verdadeiro,\nconvertido pela Palavra,\ne o vinho puro se faz Sangue de Cristo.\nE se falha a razão (para reconhecer este mistério)\nbasta apenas a fé\npara confirmar (este mistério) num coração sincero.",
         "la": "Verbum caro panem verum\nverbo carnem efficit,\nfitque sanguis Christi merum,\net, si sensus deficit,\nad firmandum cor sincerum\nsola fides sufficit.",
-        "pr": "Vérbum káro pánem vérum\nvérbo kárnem éffitchit,\nfítkue sángüis Krísti mérum,\net, si sénsus défitchit,\nad firmándum kor sintchérum\nsóla fídes súffitchit."
+        "pr": "VÉR-bum KÁ-ro PÁ-nem VÉ-rum\nVÉR-bo KÁR-nem ÉF-fi-tchit,\nFÍT-kue SÁN-güis KRÍS-ti MÉ-rum,\net, si SÊN-sus DÉ-fi-tchit,\nad fir-MÁN-dum kor sin-TCHÉ-rum\nSÓ-la FÍ-des SÚF-fi-tchit."
       },
       {
         "secao": "Tantum Ergo",
@@ -2652,12 +2652,12 @@ const ORACOES = [
       {
         "pt": "Tão sublime Sacramento\nveneramos prostrados:\ne que a antiga lei\nceda lugar ao novo rito;\na fé venha suprir\na fraqueza dos sentidos.",
         "la": "Tantum ergo Sacramentum\nveneremur cernui,\net antiquum documentum\nnovo cedat ritui;\npraestet fides supplementum\nsensuum defectui.",
-        "pr": "Tántum‿érgo Sakraméntum\nvenerémur tchérnui,\net‿antíkuum dokuméntum\nnóvo tchédat rítui;\npréstet fídes suppleméntum\nsénsuum deféktui."
+        "pr": "TÁN-tum‿ÉR-go sa-kra-MÊN-tum\nve-ne-RÉ-mur TCHÉR-nu-i,\net‿an-TÍ-kuum do-ku-MÊN-tum\nNÓ-vo TCHÉ-dat RÍ-tu-i;\nPRÉS-tet FÍ-des sup-ple-MÊN-tum\nSÊN-su-um de-FÉK-tu-i."
       },
       {
         "pt": "Ao Pai e ao Filho\nlouvor e glória,\nsaudação, honra, virtude\nassim como a bênção.\nAo que de ambos procede (Espírito Santo)\nsejam dados os mesmos louvores.\nAmém.",
         "la": "Genitori Genitoque\nlaus et iubilatio,\nsalus, honor, virtus quoque\nsit et benedictio;\nprocedenti ab utroque\ncompar sit laudatio.\nAmen.",
-        "pr": "Djenitóri Djenitókue\nláus et iubilátsio,\nsálus, ónor, vírtus kuókue\nsit et benedíktsio;\nprotchedénti‿ab‿utrókue\nkómpar sit laudátsio.\nÁmen."
+        "pr": "dje-ni-TÓ-ri dje-ni-TÓ-kue\nLÁUS et iu-bi-LÁ-tsi-o,\nSÁ-lus, Ó-nor, VÍR-tus KUÓ-kue\nsit et be-ne-DÍK-tsi-o;\npro-tche-DÊN-ti‿ab‿u-TRÓ-kue\nKÔM-par sit lau-DÁ-tsi-o.\nÁ-men."
       }
     ]
   },
@@ -2670,92 +2670,92 @@ const ORACOES = [
       {
         "pt": "Deus, nosso Pai, eu Vos ofereço todo o dia de hoje:",
         "la": "Deus, Pater noster, offero tibi totum hunc diem:",
-        "pr": "Déus, Páter nóster, óffero tíbi tótum unk díem:"
+        "pr": "DÉ-us, PÁ-ter NÓS-ter, ÓF-fe-ro TÍ-bi TÓ-tum unk DÍ-em:"
       },
       {
         "pt": "minhas orações e obras, meus pensamentos e palavras, minhas alegrias e sofrimentos;",
         "la": "orationes et opera mea, cogitationes et verba mea, gaudia et dolores meos;",
-        "pr": "oratsiónes et‿ópera méa, kodjitatsiónes et vérba méa, gáudia‿et dolóres méos;"
+        "pr": "o-ra-tsi-Ó-nes et‿Ó-pe-ra MÉ-a, ko-dji-ta-tsi-Ó-nes et VÉR-ba MÉ-a, GÁU-di-a‿et do-LÓ-res MÉ-os;"
       },
       {
         "pt": "todo o meu coração, com seus afetos e afeições;",
         "la": "totum cor meum cum suis affectibus et amoribus;",
-        "pr": "tótum kor méum kum súis afféktibus et‿amóribus;"
+        "pr": "TÓ-tum kor MÉ-um kum SÚ-is af-FÉK-ti-bus et‿a-MÓ-ri-bus;"
       },
       {
         "pt": "toda a minha alma e meu entendimento;",
         "la": "totam animam meam et intellectum meum;",
-        "pr": "tótam ánimam méam et‿intelléktum méum;"
+        "pr": "TÓ-tam Á-ni-mam MÉ-am et‿in-tel-LÉK-tum MÉ-um;"
       },
       {
         "pt": "todas as minhas penitências, sacrifícios e todo o meu amor.",
         "la": "omnes paenitentias, sacrificia et omnem amorem meum.",
-        "pr": "ómnes peniténtsias, sakrifítchia‿et ómnem amórem méum."
+        "pr": "ÔM-nes pe-ni-TÊN-tsi-as, sa-kri-FÍ-tchi-a‿et ÔM-nem a-MÓ-rem MÉ-um."
       },
       {
         "pt": "Ofereço-Vos tudo isso por meio das mãos maternais de Maria, minha querida Mãe,",
         "la": "Haec omnia tibi offero per maternas manus Mariae, carissimae Matris meae,",
-        "pr": "Ek‿ómnia tíbi óffero per matérnas mánus Maríe, karíssime Mátris mée,"
+        "pr": "ek‿ÔM-ni-a TÍ-bi ÓF-fe-ro per ma-TÉR-nas MÁ-nus ma-RÍ-e, ka-RÍS-si-me MÁ-tris MÉ-e,"
       },
       {
         "pt": "pois sou inteiramente dela e pertenço a Jesus por suas mãos.",
         "la": "quia totus eius sum et per manus eius ad Iesum pertineo.",
-        "pr": "kuía tótus éius sum et per mánus éius ad Iézum pertíneo."
+        "pr": "KUÍ-a TÓ-tus É-ius sum et per MÁ-nus É-ius ad IÉ-zum per-TÍ-ne-o."
       },
       {
         "pt": "Recebei este oferecimento em reparação de nossas ofensas",
         "la": "Suscipe hanc oblationem in reparationem offensionum nostrarum",
-        "pr": "Súchipe‿ank oblatsiónem in reparatsiónem offensiónum nostrárum"
+        "pr": "SÚ-shi-pe‿ank o-bla-tsi-Ó-nem in re-pa-ra-tsi-Ó-nem of-fen-si-Ó-num nos-TRÁ-rum"
       },
       {
         "pt": "e em união com o Coração de Vosso Filho, meu Amado Jesus Cristo,",
         "la": "et in unione cum Corde Filii tui, dilecti mei Iesu Christi,",
-        "pr": "et‿in unióne kum Kórde Fílii túi, dilékti méi Iézu Krísti,"
+        "pr": "et‿in u-ni-Ó-ne kum KÓR-de FÍ-li-i TÚ-i, di-LÉK-ti MÉ-i IÉ-zu KRÍS-ti,"
       },
       {
         "pt": "que continua a oferecer-Se a Vós na Eucaristia pela salvação do mundo.",
         "la": "qui in Eucharistia pro mundi salute tibi se offerre non desinit.",
-        "pr": "kui‿in Eukarístia pro múndi salúte tíbi se offérre non dézinit."
+        "pr": "kui‿in e-u-ka-RÍS-ti-a pro MÚN-di sa-LÚ-te TÍ-bi se of-FÉR-re non DÉ-zi-nit."
       },
       {
         "pt": "Confio à Santíssima Virgem a disposição dos frutos espirituais das minhas boas obras,",
         "la": "Beatissimae Virgini committo dispositionem fructuum spiritualium bonorum operum meorum,",
-        "pr": "Beatíssime Vírdjini kommítto dispozitsiónem frúktuum spirituálium bonórum óperum meórum,"
+        "pr": "be-a-TÍS-si-me VÍR-dji-ni kom-MÍT-to dis-po-zi-tsi-Ó-nem FRÚK-tu-um spi-ri-tu-Á-li-um bo-NÓ-rum Ó-pe-rum me-Ó-rum,"
       },
       {
         "pt": "para que sejam aplicados segundo a Vossa santa vontade e para a Vossa maior glória.",
         "la": "ut secundum sanctam voluntatem tuam et ad maiorem gloriam tuam applicentur.",
-        "pr": "ut sekúndum sánktam voluntátem túam et‿ad maiórem glóriam túam applitchéntur."
+        "pr": "ut se-KÚN-dum SÁNK-tam vo-lun-TÁ-tem TÚ-am et‿ad ma-IÓ-rem GLÓ-ri-am TÚ-am ap-pli-TCHÊN-tur."
       },
       {
         "pt": "Espírito Santo, meu íntimo Amigo, que guiastes Jesus em sua missão terrena,",
         "la": "Spiritus Sancte, intime Amice mi, qui Iesum in terrena eius missione duxisti,",
-        "pr": "Spíritus Sánkte, íntime Amítche mi, kui Iézum in terréna éius missióne duksísti,"
+        "pr": "SPÍ-ri-tus SÁNK-te, ÍN-ti-me a-MÍ-tche mi, kui IÉ-zum in ter-RÉ-na É-ius mis-si-Ó-ne duk-SÍS-ti,"
       },
       {
         "pt": "sede meu guia, minha luz e meu amparo neste dia.",
         "la": "esto dux meus, lux mea et praesidium meum hodie.",
-        "pr": "ésto duks méus, luks méa‿et prezídium méum ódie."
+        "pr": "ÉS-to duks MÉ-us, luks MÉ-a‿et pre-ZÍ-di-um MÉ-um Ó-di-e."
       },
       {
         "pt": "Ensinai-me a escutar Vossa voz, a corresponder às Vossas inspirações",
         "la": "Doce me vocem tuam audire, inspirationibus tuis respondere",
-        "pr": "Dótche me vótchem túam audíre, inspiratsiónibus túis respondére"
+        "pr": "DÓ-tche me VÓ-tchem TÚ-am au-DÍ-re, ins-pi-ra-tsi-Ó-ni-bus TÚ-is res-pon-DÉ-re"
       },
       {
         "pt": "e a ser testemunha do amor do Pai, seguindo os passos de Jesus.",
         "la": "et amoris Patris testem esse, vestigia Iesu sequendo.",
-        "pr": "et‿amóris Pátris téstem ésse, vestídjia Iézu sekuéndo."
+        "pr": "et‿a-MÓ-ris PÁ-tris TÉS-tem ÉS-se, ves-TÍ-dji-a IÉ-zu se-KUÊN-do."
       },
       {
         "pt": "Com Maria, Mãe de Jesus, Mãe da Igreja e minha preciosa Mãe,",
         "la": "Cum Maria, Matre Iesu, Matre Ecclesiae et pretiosa Matre mea,",
-        "pr": "Kum María, Mátre Iézu, Mátre Eklézie‿et pretsióza Mátre méa,"
+        "pr": "kum ma-RÍ-a, MÁ-tre IÉ-zu, MÁ-tre e-KLÉ-zi-e‿et pre-tsi-Ó-za MÁ-tre MÉ-a,"
       },
       {
         "pt": "uni-me à missão de Vosso Filho e rezo especialmente pelas intenções que o Santo Padre confia à Igreja neste mês:",
         "la": "coniunge me missioni Filii tui, et praesertim oro pro intentionibus quas Summus Pontifex hoc mense Ecclesiae committit:",
-        "pr": "koniúndje me missióni Fílii túi, et prezértim óro pro intentsiónibus kuas Súmmus Pontífeks ok ménse Eklézie kommíttit:"
+        "pr": "kon-IÚN-dje me mis-si-Ó-ni FÍ-li-i TÚ-i, et pre-ZÉR-tim Ó-ro pro in-ten-tsi-Ó-ni-bus kuas SÚM-mus pon-TÍ-feks ok MÊN-se e-KLÉ-zi-e kom-MÍT-tit:"
       },
       {
         "intencao": true
@@ -2787,7 +2787,7 @@ const ORACOES = [
       {
         "pt": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno; levai as almas todas para o céu e socorrei principalmente as que mais precisarem da vossa misericórdia.",
         "la": "O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, perduc in caelum omnes animas, praesertim illas quae misericordiae tuae maxime indigent.",
-        "pr": "O mi Iézu, dimítte nóbis débita nóstra, líbera nos ab‿ínhe inférni, perdúk in tchélum ómnes ánimas, prezértim íllas kue mizerikórdie túe máksime indídjent."
+        "pr": "o mi IÉ-zu, di-MÍT-te NÓ-bis DÉ-bi-ta NÓS-tra, LÍ-be-ra nos ab‿Í-nhe in-FÉR-ni, per-DÚK in TCHÉ-lum ÔM-nes Á-ni-mas, pre-ZÉR-tim ÍL-las kue mi-ze-ri-KÓR-di-e TÚ-e MÁK-si-me in-DÍ-djent."
       }
     ],
     "versos": [
@@ -2969,7 +2969,7 @@ const ORACOES = [
       {
         "pt": "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
         "la": "Sanctus Deus, Sanctus Fortis, Sanctus Immortalis, miserere nobis et totius mundi.",
-        "pr": "Sánktus Déus, Sánktus Fórtis, Sánktus Immortális, mizerére nóbis et totsíus múndi."
+        "pr": "SÁNK-tus DÉ-us, SÁNK-tus FÓR-tis, SÁNK-tus im-mor-TÁ-lis, mi-ze-RÉ-re NÓ-bis et to-TSÍ-us MÚN-di."
       },
       {
         "rubrica": "(3 vezes)",
@@ -2978,19 +2978,19 @@ const ORACOES = [
       {
         "pt": "Ó Sangue e Água que jorrastes do Coração de Jesus como fonte de misericórdia para nós, eu confio em Vós!",
         "la": "O Sanguis et Aqua, qui ex Corde Iesu ut fons misericordiae pro nobis scaturisti, confido in te!",
-        "pr": "O Sángüis et‿Ákua, kui eks Kórde Iézu ut fons mizerikórdie pro nóbis skaturísti, konfído‿in te!"
+        "pr": "o SÁN-güis et‿Á-kua, kui eks KÓR-de IÉ-zu ut fons mi-ze-ri-KÓR-di-e pro NÓ-bis ska-tu-RÍS-ti, kon-FÍ-do‿in te!"
       }
     ],
     "dezena": [
       {
         "pt": "Eterno Pai, eu Vos ofereço o Corpo e Sangue, Alma e Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
         "la": "Pater aeterne, offero tibi Corpus et Sanguinem, Animam et Divinitatem dilectissimi Filii tui, Domini nostri Iesu Christi, in propitiationem pro peccatis nostris et totius mundi.",
-        "pr": "Páter etérne, óffero tíbi Kórpus et Sángüinem, Ánimam et Divinitátem dilektíssimi Fílii túi, Dómini nóstri Iézu Krísti, in propitsiatsiónem pro pekkátis nóstris et totsíus múndi."
+        "pr": "PÁ-ter e-TÉR-ne, ÓF-fe-ro TÍ-bi KÓR-pus et SÁN-güi-nem, Á-ni-mam et di-vi-ni-TÁ-tem di-lek-TÍS-si-mi FÍ-li-i TÚ-i, DÓ-mi-ni NÓS-tri IÉ-zu KRÍS-ti, in pro-pi-tsi-a-tsi-Ó-nem pro pek-KÁ-tis NÓS-tris et to-TSÍ-us MÚN-di."
       },
       {
         "pt": "Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
         "la": "Pro dolorosa eius passione, miserere nobis et totius mundi.",
-        "pr": "Pro doloróza éius passióne, mizerére nóbis et totsíus múndi."
+        "pr": "pro do-lo-RÓ-za É-ius pas-si-Ó-ne, mi-ze-RÉ-re NÓ-bis et to-TSÍ-us MÚN-di."
       },
       {
         "rubrica": "(10 vezes)",
@@ -3011,17 +3011,17 @@ const ORACOES = [
       {
         "pt": "Ó Jesus crucificado! Prostrados aos vossos pés, nós vos oferecemos as lágrimas daquela que, com amor tão compassivo, vos acompanhou no caminho doloroso do Calvário.",
         "la": "O Iesu crucifixe! Ad pedes tuos provoluti, offerimus tibi lacrimas illius quae, tam compatienti amore, te in via dolorosa Calvariae comitata est.",
-        "pr": "O Iézu krutchifíkse! Ad pédes túos provolúti, offérimus tíbi lákrimas íllius kue, tam kompatsiénti amóre, te‿in vía doloróza Kalvárie komitáta‿est."
+        "pr": "o IÉ-zu kru-tchi-FÍK-se! ad PÉ-des TÚ-os pro-vo-LÚ-ti, of-FÉ-ri-mus TÍ-bi LÁ-kri-mas ÍL-li-us kue, tam kom-pa-tsi-ÊN-ti a-MÓ-re, te‿in VÍ-a do-lo-RÓ-za kal-VÁ-ri-e ko-mi-TÁ-ta‿est."
       },
       {
         "pt": "Fazei, ó bom Mestre, que nós saibamos aproveitar as lições que elas nos dão,",
         "la": "Fac, o bone Magister, ut lectiones quas ipsae nobis praebent in fructum convertere sciamus,",
-        "pr": "Fak, o bóne Madjíster, ut lektsiónes kuas ípse nóbis prébent in frúktum konvértere chiámus,"
+        "pr": "fak, o BÓ-ne ma-DJÍS-ter, ut lek-tsi-Ó-nes kuas ÍP-se NÓ-bis PRÉ-bent in FRÚK-tum kon-VÉR-te-re shi-Á-mus,"
       },
       {
         "pt": "para que, na terra, realizando a vossa santíssima vontade, possamos um dia, no céu, vos louvar por toda a eternidade. Amém.",
         "la": "ut, in terra sanctissimam voluntatem tuam implentes, te in caelo per omnem aeternitatem laudare aliquando possimus. Amen.",
-        "pr": "ut, in térra sanktíssimam voluntátem túam impléntes, te‿in tchélo per ómnem eternitátem laudáre‿alikuándo possímus. Ámen."
+        "pr": "ut, in TÉR-ra sank-TÍS-si-mam vo-lun-TÁ-tem TÚ-am im-PLÊN-tes, te‿in TCHÉ-lo per ÔM-nem e-ter-ni-TÁ-tem lau-DÁ-re‿a-li-KUÁN-do pos-SÍ-mus. Á-men."
       },
       {
         "secao": "Sete grupos",
@@ -3036,7 +3036,7 @@ const ORACOES = [
       {
         "pt": "Ó Jesus, olhai para as lágrimas daquela que mais vos amou na terra, e mais vos ama no céu.",
         "la": "O Iesu, respice lacrimas illius quae te maxime in terra dilexit, et maxime in caelo diligit.",
-        "pr": "O Iézu, réspitche lákrimas íllius kue te máksime‿in térra díleksit, et máksime‿in tchélo dílidjit."
+        "pr": "o IÉ-zu, RÉS-pi-tche LÁ-kri-mas ÍL-li-us kue te MÁK-si-me‿in TÉR-ra DÍ-lek-sit, et MÁK-si-me‿in TCHÉ-lo DÍ-li-djit."
       },
       {
         "rotulo": "Nas contas pequenas"
@@ -3044,7 +3044,7 @@ const ORACOES = [
       {
         "pt": "Ó Jesus, atendei às nossas súplicas, pelas lágrimas de vossa Mãe Santíssima.",
         "la": "O Iesu, exaudi preces nostras per lacrimas sanctissimae Matris tuae.",
-        "pr": "O Iézu, eksáudi prétches nóstras per lákrimas sanktíssime Mátris túe."
+        "pr": "o IÉ-zu, ek-SÁU-di PRÉ-tches NÓS-tras per LÁ-kri-mas sank-TÍS-si-me MÁ-tris TÚ-e."
       },
       {
         "rubrica": "(7 vezes)",
@@ -3060,7 +3060,7 @@ const ORACOES = [
       {
         "pt": "Ó Jesus, olhai para as lágrimas daquela que mais vos amou na terra, e mais vos ama no céu.",
         "la": "O Iesu, respice lacrimas illius quae te maxime in terra dilexit, et maxime in caelo diligit.",
-        "pr": "O Iézu, réspitche lákrimas íllius kue te máksime‿in térra díleksit, et máksime‿in tchélo dílidjit."
+        "pr": "o IÉ-zu, RÉS-pi-tche LÁ-kri-mas ÍL-li-us kue te MÁK-si-me‿in TÉR-ra DÍ-lek-sit, et MÁK-si-me‿in TCHÉ-lo DÍ-li-djit."
       },
       {
         "rubrica": "(3 vezes)",
@@ -3072,17 +3072,17 @@ const ORACOES = [
       {
         "pt": "Ó Maria, Mãe do amor, das dores e da misericórdia, nós vos suplicamos: uni as vossas súplicas às nossas,",
         "la": "O Maria, Mater amoris, dolorum et misericordiae, te supplices rogamus: preces tuas nostris adiunge,",
-        "pr": "O María, Máter amóris, dolórum et mizerikórdie, te súpplitches rogámus: prétches túas nóstris adiúndje,"
+        "pr": "o ma-RÍ-a, MÁ-ter a-MÓ-ris, do-LÓ-rum et mi-ze-ri-KÓR-di-e, te SÚP-pli-tches ro-GÁ-mus: PRÉ-tches TÚ-as NÓS-tris ad-IÚN-dje,"
       },
       {
         "pt": "a fim de que Jesus, vosso divino Filho, a quem nos dirigimos em nome de vossas lágrimas maternas, atenda as nossas preces",
         "la": "ut Iesus, divinus Filius tuus, ad quem in nomine maternarum lacrimarum tuarum confugimus, preces nostras exaudiat,",
-        "pr": "ut Iézus, divínus Fílius túus, ad kuem‿in nómine maternárum lakrimárum tuárum konfúdjimus, prétches nóstras eksáudiat,"
+        "pr": "ut IÉ-zus, di-VÍ-nus FÍ-li-us TÚ-us, ad kuem‿in NÓ-mi-ne ma-ter-NÁ-rum la-kri-MÁ-rum tu-Á-rum kon-FÚ-dji-mus, PRÉ-tches NÓS-tras ek-SÁU-di-at,"
       },
       {
         "pt": "e se digne conceder-nos, com as graças que lhe pedimos, a coroa da vida eterna. Amém.",
         "la": "et cum gratiis quas ab eo petimus, coronam vitae aeternae nobis largiri dignetur. Amen.",
-        "pr": "et kum grátsiis kuas ab‿éo pétimus, korónam víte etérne nóbis lardjíri dinhétur. Ámen."
+        "pr": "et kum GRÁ-tsi-is kuas ab‿É-o PÉ-ti-mus, ko-RÓ-nam VÍ-te e-TÉR-ne NÓ-bis lar-DJÍ-ri di-NHÉ-tur. Á-men."
       }
     ]
   },
@@ -3095,52 +3095,52 @@ const ORACOES = [
       {
         "pt": "A minh'alma engrandece o Senhor\ne se alegrou o meu espírito em Deus, meu Salvador;",
         "la": "Magnificat\nanima mea Dominum,\net exsultavit spiritus meus\nin Deo salvatore meo,",
-        "pr": "Manhífikat\nánima méa Dóminum,\net‿eksultávit spíritus méus\nin Déo salvatóre méo,"
+        "pr": "ma-NHÍ-fi-kat\nÁ-ni-ma MÉ-a DÓ-mi-num,\net‿ek-sul-TÁ-vit SPÍ-ri-tus MÉ-us\nin DÉ-o sal-va-TÓ-re MÉ-o,"
       },
       {
         "pt": "pois ele viu a pequenez de sua serva,\ndesde agora as gerações hão de chamar-me de bendita.",
         "la": "quia respexit humilitatem ancillae suae.\nEcce enim ex hoc beatam me dicent omnes generationes,",
-        "pr": "kuía respéksit umilitátem antchílle súe.\nÉttche‿énim eks‿ok beátam me dítchent ómnes djeneratsiónes,"
+        "pr": "KUÍ-a res-PÉK-sit u-mi-li-TÁ-tem an-TCHÍL-le SÚ-e.\nÉT-tche‿É-nim eks‿ok be-Á-tam me DÍ-tchent ÔM-nes dje-ne-ra-tsi-Ó-nes,"
       },
       {
         "pt": "O Poderoso fez em mim maravilhas\ne Santo é o seu nome!",
         "la": "quia fecit mihi magna, qui potens est,\net sanctum nomen eius,",
-        "pr": "kuía fétchit míki mánha, kui pótens est,\net sánktum nómen éius,"
+        "pr": "KUÍ-a FÉ-tchit MÍ-ki MÁ-nha, kui PÓ-tens est,\net SÁNK-tum NÓ-men É-ius,"
       },
       {
         "pt": "Seu amor, de geração em geração,\nchega a todos que o respeitam;",
         "la": "et misericordia eius in progenies et progenies\ntimentibus eum.",
-        "pr": "et mizerikórdia‿éius in prodjénies et prodjénies\ntiméntibus éum."
+        "pr": "et mi-ze-ri-KÓR-di-a‿É-ius in pro-DJÉ-ni-es et pro-DJÉ-ni-es\nti-MÊN-ti-bus É-um."
       },
       {
         "pt": "Demonstrou o poder de seu braço,\ndispersou os orgulhosos.",
         "la": "Fecit potentiam in brachio suo,\ndispersit superbos mente cordis sui;",
-        "pr": "Fétchit poténtsiam in brákio súo,\ndispérsit supérbos ménte kórdis súi;"
+        "pr": "FÉ-tchit po-TÊN-tsi-am in BRÁ-ki-o SÚ-o,\ndis-PÉR-sit su-PÉR-bos MÊN-te KÓR-dis SÚ-i;"
       },
       {
         "pt": "Derrubou os poderosos de seus tronos\ne os humildes exaltou.",
         "la": "deposuit potentes de sede\net exaltavit humiles;",
-        "pr": "depózuit poténtes de séde\net‿eksaltávit úmiles;"
+        "pr": "de-PÓ-zu-it po-TÊN-tes de SÉ-de\net‿ek-sal-TÁ-vit Ú-mi-les;"
       },
       {
         "pt": "De bens saciou os famintos,\ne despediu, sem nada, os ricos.",
         "la": "esurientes implevit bonis\net divites dimisit inanes.",
-        "pr": "ezuriéntes implévit bónis\net dívites dimízit inánes."
+        "pr": "e-zu-ri-ÊN-tes im-PLÉ-vit BÓ-nis\net DÍ-vi-tes di-MÍ-zit i-NÁ-nes."
       },
       {
         "pt": "Acolheu Israel, seu servidor,\nfiel ao seu amor,",
         "la": "Suscepit Israel puerum suum,\nrecordatus misericordiae,",
-        "pr": "Suchépit Ízrael púerum súum,\nrekordátus mizerikórdie,"
+        "pr": "su-SHÉ-pit ÍZ-ra-el PÚ-e-rum SÚ-um,\nre-kor-DÁ-tus mi-ze-ri-KÓR-di-e,"
       },
       {
         "pt": "como havia prometido aos nossos pais,\nem favor de Abraão e de seus filhos para sempre.",
         "la": "sicut locutus est ad patres nostros,\nAbraham et semini eius in saecula.",
-        "pr": "sícut lokútus‿est ad pátres nóstros,\nÁbraam et sémini‿éius in sékula."
+        "pr": "SÍ-cut lo-KÚ-tus‿est ad PÁ-tres NÓS-tros,\nÁ-bra-am et SÉ-mi-ni‿É-ius in SÉ-ku-la."
       },
       {
         "pt": "Glória ao Pai e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre. Amém.",
         "la": "Gloria Patri et Filio\net Spiritui Sancto.\nSicut erat in principio, et nunc et semper,\net in saecula saeculorum. Amen.",
-        "pr": "Glória Pátri‿et Fílio\net Spirítui Sánkto.\nSícut‿érat‿in printchípio, et nunk‿et sémper,\net‿in sékula sekulórum. Ámen."
+        "pr": "GLÓ-ri-a PÁ-tri‿et FÍ-li-o\net spi-RÍ-tu-i SÁNK-to.\nSÍ-cut‿É-rat‿in prin-TCHÍ-pi-o, et nunk‿et SÊM-per,\net‿in SÉ-ku-la se-ku-LÓ-rum. Á-men."
       }
     ]
   },
@@ -3156,39 +3156,39 @@ const ORACOES = [
       {
         "pt": "Vinde, Espírito Santo,\nenchei os corações dos vossos fiéis\ne acendei neles o fogo do Vosso Amor.",
         "la": "Veni, Sancte Spiritus,\nreple tuorum corda fidelium,\net tui amoris in eis ignem accende.",
-        "pr": "Véni, Sánkte Spíritus,\nréple tuórum kórda fidélium,\net túi amóris in‿éis ínhem attchénde."
+        "pr": "VÉ-ni, SÁNK-te SPÍ-ri-tus,\nRÉ-ple tu-Ó-rum KÓR-da fi-DÉ-li-um,\net TÚ-i a-MÓ-ris in‿É-is Í-nhem at-TCHÊN-de."
       },
       {
         "pt": "Enviai o Vosso Espírito e tudo será criado.",
         "la": "Emitte Spiritum tuum et creabuntur.",
-        "pr": "Emítte Spíritum túum et kreabúntur.",
+        "pr": "e-MÍT-te SPÍ-ri-tum TÚ-um et kre-a-BÚN-tur.",
         "vr": "V"
       },
       {
         "pt": "E renovareis a face da terra.",
         "la": "Et renovabis faciem terrae.",
-        "pr": "Et renovábis fátchiem térre.",
+        "pr": "et re-no-VÁ-bis FÁ-tchi-em TÉR-re.",
         "vr": "R"
       },
       {
         "pt": "Oremos.",
         "la": "Oremus.",
-        "pr": "Orémus."
+        "pr": "o-RÉ-mus."
       },
       {
         "pt": "Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo,",
         "la": "Deus, qui corda fidelium Sancti Spiritus illustratione docuisti,",
-        "pr": "Déus, kui kórda fidélium Sánkti Spíritus illustratsióne dokuísti,"
+        "pr": "DÉ-us, kui KÓR-da fi-DÉ-li-um SÁNK-ti SPÍ-ri-tus il-lus-tra-tsi-Ó-ne do-KUÍS-ti,"
       },
       {
         "pt": "fazei que apreciemos retamente todas as coisas segundo o mesmo Espírito e gozemos da sua consolação.",
         "la": "da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere.",
-        "pr": "da nóbis in‿eódem Spíritu rékta sápere, et de‿éius sémper konsolatsióne gaudére."
+        "pr": "da NÓ-bis in‿e-Ó-dem SPÍ-ri-tu RÉK-ta SÁ-pe-re, et de‿É-ius SÊM-per kon-so-la-tsi-Ó-ne gau-DÉ-re."
       },
       {
         "pt": "Por Cristo Senhor Nosso. Amém.",
         "la": "Per Christum Dominum nostrum. Amen.",
-        "pr": "Per Krístum Dóminum nóstrum. Ámen."
+        "pr": "per KRÍS-tum DÓ-mi-num NÓS-trum. Á-men."
       },
       {
         "secao": "Vinde, Espírito Criador",
@@ -3197,69 +3197,69 @@ const ORACOES = [
       {
         "pt": "Vinde, Espírito Criador,\nvisitai as almas dos Vossos,\nenchei de graça celestial\nos corações que criastes.",
         "la": "Veni, Creator Spiritus,\nmentes tuorum visita,\nimple superna gratia,\nquae tu creasti pectora.",
-        "pr": "Véni, Kreátor Spíritus,\nméntes tuórum vízita,\nímple supérna grátsia,\nkue tu kreásti péktora."
+        "pr": "VÉ-ni, kre-Á-tor SPÍ-ri-tus,\nMÊN-tes tu-Ó-rum VÍ-zi-ta,\nÍM-ple su-PÉR-na GRÁ-tsi-a,\nkue tu kre-ÁS-ti PÉK-to-ra."
       },
       {
         "pt": "Sois o Divino Consolador,\no dom do Deus Altíssimo,\nfonte viva, o fogo, a caridade,\na unção dos espirituais.",
         "la": "Qui diceris Paraclitus,\ndonum Dei altissimi,\nfons vivus, ignis, caritas,\net spiritalis unctio.",
-        "pr": "Kui dítcheris Paráklitus,\ndónum Déi altíssimi,\nfons vívus, ínhis, káritas,\net spiritális únktsio."
+        "pr": "kui DÍ-tche-ris pa-RÁ-kli-tus,\nDÓ-num DÉ-i al-TÍS-si-mi,\nfons VÍ-vus, Í-nhis, KÁ-ri-tas,\net spi-ri-TÁ-lis ÚNK-tsi-o."
       },
       {
         "pt": "Com os Vossos sete dons,\nsois o dedo da direita de Deus,\nsolene promessa do Pai,\ninspirando nossas palavras.",
         "la": "Tu septiformis munere,\ndextrae Dei tu digitus,\ntu rite promissum Patris,\nsermone ditans guttura.",
-        "pr": "Tu septifórmis múnere,\ndékstre Déi tu dídjitus,\ntu ríte promíssum Pátris,\nsermóne dítans gúttura."
+        "pr": "tu sep-ti-FÓR-mis MÚ-ne-re,\nDÉKS-tre DÉ-i tu DÍ-dji-tus,\ntu RÍ-te pro-MÍS-sum PÁ-tris,\nser-MÓ-ne DÍ-tans GÚT-tu-ra."
       },
       {
         "pt": "Acendei a luz nos sentidos;\ninsuflai o amor nos corações,\namparai na constante virtude\na nossa carne enfraquecida.",
         "la": "Accende lumen sensibus,\ninfunde amorem cordibus,\ninfirma nostri corporis\nvirtute firmans perpeti.",
-        "pr": "Attchénde lúmen sénsibus,\ninfúnde‿amórem kórdibus,\ninfírma nóstri kórporis\nvirtúte fírmans pérpeti."
+        "pr": "at-TCHÊN-de LÚ-men SÊN-si-bus,\nin-FÚN-de‿a-MÓ-rem KÓR-di-bus,\nin-FÍR-ma NÓS-tri KÓR-po-ris\nvir-TÚ-te FÍR-mans PÉR-pe-ti."
       },
       {
         "pt": "Afastai para longe o inimigo,\ntrazei-nos prontamente a paz;\nassim guiados por Vós\nevitaremos todo o mal.",
         "la": "Hostem repellas longius,\npacemque dones protinus;\nductore sic te praevio\nvitemus omne noxium.",
-        "pr": "Óstem repéllas lóndjius,\npatchémkue dónes prótinus;\nduktóre sik te prévio\nvitémus ómne nóksium."
+        "pr": "ÓS-tem re-PÉL-las LÔN-dji-us,\npa-TCHÊM-kue DÓ-nes PRÓ-ti-nus;\nduk-TÓ-re sik te PRÉ-vi-o\nvi-TÉ-mus ÔM-ne NÓK-si-um."
       },
       {
         "pt": "Por Vós explicar-se-á o Pai,\ne conheceremos o Filho;\ndai-nos crer sempre em Vós,\nEspírito do Pai e do Filho.",
         "la": "Per te sciamus da Patrem,\nnoscamus atque Filium,\nteque utriusque Spiritum\ncredamus omni tempore.",
-        "pr": "Per te chiámus da Pátrem,\nnoskámus átkue Fílium,\ntékue utriúskue Spíritum\nkredámus ómni témpore."
+        "pr": "per te shi-Á-mus da PÁ-trem,\nnos-KÁ-mus ÁT-kue FÍ-li-um,\nTÉ-kue u-tri-ÚS-kue SPÍ-ri-tum\nkre-DÁ-mus ÔM-ni TÊM-po-re."
       },
       {
         "pt": "Glória ao Pai, Senhor,\nao Filho que ressuscitou,\nassim como ao Consolador,\npor todos os séculos. Amém.",
         "la": "Deo Patri sit gloria,\net Filio, qui a mortuis\nsurrexit, ac Paraclito,\nin saeculorum saecula.\nAmen.",
-        "pr": "Déo Pátri sit glória,\net Fílio, kui‿a mórtuis\nsurréksit, ak Paráklito,\nin sekulórum sékula.\nÁmen."
+        "pr": "DÉ-o PÁ-tri sit GLÓ-ri-a,\net FÍ-li-o, kui‿a MÓR-tu-is\nsur-RÉK-sit, ak pa-RÁ-kli-to,\nin se-ku-LÓ-rum SÉ-ku-la.\nÁ-men."
       },
       {
         "pt": "Enviai, Senhor, o vosso Espírito e tudo será criado.",
         "la": "Emitte Spiritum tuum et creabuntur.",
-        "pr": "Emítte Spíritum túum et kreabúntur.",
+        "pr": "e-MÍT-te SPÍ-ri-tum TÚ-um et kre-a-BÚN-tur.",
         "vr": "V"
       },
       {
         "pt": "E renovareis a face da terra.",
         "la": "Et renovabis faciem terrae.",
-        "pr": "Et renovábis fátchiem térre.",
+        "pr": "et re-no-VÁ-bis FÁ-tchi-em TÉR-re.",
         "vr": "R"
       },
       {
         "pt": "Oremos.",
         "la": "Oremus.",
-        "pr": "Orémus."
+        "pr": "o-RÉ-mus."
       },
       {
         "pt": "Ó Deus, que ilustrastes os corações dos fiéis com as luzes do Espírito Santo,",
         "la": "Deus, qui corda fidelium Sancti Spiritus illustratione docuisti,",
-        "pr": "Déus, kui kórda fidélium Sánkti Spíritus illustratsióne dokuísti,"
+        "pr": "DÉ-us, kui KÓR-da fi-DÉ-li-um SÁNK-ti SPÍ-ri-tus il-lus-tra-tsi-Ó-ne do-KUÍS-ti,"
       },
       {
         "pt": "dai-nos, pelo mesmo Espírito, procurar o que é reto, e nos alegrarmos sempre com a sua consolação.",
         "la": "da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere.",
-        "pr": "da nóbis in‿eódem Spíritu rékta sápere, et de‿éius sémper konsolatsióne gaudére."
+        "pr": "da NÓ-bis in‿e-Ó-dem SPÍ-ri-tu RÉK-ta SÁ-pe-re, et de‿É-ius SÊM-per kon-so-la-tsi-Ó-ne gau-DÉ-re."
       },
       {
         "pt": "Por Jesus Cristo Nosso Senhor. Amém.",
         "la": "Per Christum Dominum nostrum. Amen.",
-        "pr": "Per Krístum Dóminum nóstrum. Ámen."
+        "pr": "per KRÍS-tum DÓ-mi-num NÓS-trum. Á-men."
       }
     ]
   },
@@ -3273,77 +3273,77 @@ const ORACOES = [
       {
         "pt": "Alma de Maria, santificai-me.",
         "la": "Anima Mariae, sanctifica me.",
-        "pr": "Ánima Maríe, sanktífika me."
+        "pr": "Á-ni-ma ma-RÍ-e, sank-TÍ-fi-ka me."
       },
       {
         "pt": "Coração de Maria, inflamai-me.",
         "la": "Cor Mariae, inflamma me.",
-        "pr": "Kor Maríe, inflámma me."
+        "pr": "kor ma-RÍ-e, in-FLÁM-ma me."
       },
       {
         "pt": "Mãos de Maria, amparai-me.",
         "la": "Manus Mariae, sustenta me.",
-        "pr": "Mánus Maríe, susténta me."
+        "pr": "MÁ-nus ma-RÍ-e, sus-TÊN-ta me."
       },
       {
         "pt": "Olhos imaculados de Maria, olhai-me.",
         "la": "Oculi immaculati Mariae, respicite me.",
-        "pr": "Ókuli‿immakuláti Maríe, respítchite me."
+        "pr": "Ó-ku-li‿im-ma-ku-LÁ-ti ma-RÍ-e, res-PÍ-tchi-te me."
       },
       {
         "pt": "Lábios de Maria, falai-me.",
         "la": "Labia Mariae, loquimini mihi.",
-        "pr": "Lábia Maríe, lokuímini míki."
+        "pr": "LÁ-bi-a ma-RÍ-e, lo-KUÍ-mi-ni MÍ-ki."
       },
       {
         "pt": "Dores de Maria, fortalecei-me.",
         "la": "Dolores Mariae, confortate me.",
-        "pr": "Dolóres Maríe, konfortáte me."
+        "pr": "do-LÓ-res ma-RÍ-e, kon-for-TÁ-te me."
       },
       {
         "pt": "Ó doce Maria, atendei-me.",
         "la": "O dulcis Maria, exaudi me.",
-        "pr": "O dúltchis María, eksáudi me."
+        "pr": "o DÚL-tchis ma-RÍ-a, ek-SÁU-di me."
       },
       {
         "pt": "No coração de Jesus, escondei-me.",
         "la": "In Corde Iesu absconde me.",
-        "pr": "In Kórde Iézu abskónde me."
+        "pr": "in KÓR-de IÉ-zu abs-KÔN-de me."
       },
       {
         "pt": "Não permitais que de vós me afaste.",
         "la": "Ne permittas me a te separari.",
-        "pr": "Ne permíttas me‿a te separári."
+        "pr": "ne per-MÍT-tas me‿a te se-pa-RÁ-ri."
       },
       {
         "pt": "Dos meus inimigos, defendei-me.",
         "la": "Ab inimicis meis defende me.",
-        "pr": "Ab‿inimítchis méis defénde me."
+        "pr": "ab‿i-ni-MÍ-tchis MÉ-is de-FÊN-de me."
       },
       {
         "pt": "Na hora da morte, chamai-me",
         "la": "In hora mortis meae voca me",
-        "pr": "In óra mórtis mée vóka me"
+        "pr": "in Ó-ra MÓR-tis MÉ-e VÓ-ka me"
       },
       {
         "pt": "e levai-me para o meu querido Jesus,",
         "la": "et duc me ad dilectum meum Iesum,",
-        "pr": "et duk me ad diléktum méum Iézum,"
+        "pr": "et duk me ad di-LÉK-tum MÉ-um IÉ-zum,"
       },
       {
         "pt": "para convosco O amar e louvar",
         "la": "ut tecum eum amem et laudem",
-        "pr": "ut tékum éum ámem et láudem"
+        "pr": "ut TÉ-kum É-um Á-mem et LÁU-dem"
       },
       {
         "pt": "por todos os séculos dos séculos.",
         "la": "in saecula saeculorum.",
-        "pr": "in sékula sekulórum."
+        "pr": "in SÉ-ku-la se-ku-LÓ-rum."
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen."
+        "pr": "Á-men."
       }
     ]
   },
@@ -3357,72 +3357,72 @@ const ORACOES = [
       {
         "pt": "Alma de Cristo, santificai-me.",
         "la": "Anima Christi, sanctifica me.",
-        "pr": "Ánima Krísti, sanktífika me."
+        "pr": "Á-ni-ma KRÍS-ti, sank-TÍ-fi-ka me."
       },
       {
         "pt": "Corpo de Cristo, salvai-me.",
         "la": "Corpus Christi, salva me.",
-        "pr": "Kórpus Krísti, sálva me."
+        "pr": "KÓR-pus KRÍS-ti, SÁL-va me."
       },
       {
         "pt": "Sangue de Cristo, inebriai-me.",
         "la": "Sanguis Christi, inebria me.",
-        "pr": "Sángüis Krísti, inébria me."
+        "pr": "SÁN-güis KRÍS-ti, i-NÉ-bri-a me."
       },
       {
         "pt": "Água do lado de Cristo, lavai-me.",
         "la": "Aqua lateris Christi, lava me.",
-        "pr": "Ákua láteris Krísti, láva me."
+        "pr": "Á-kua LÁ-te-ris KRÍS-ti, LÁ-va me."
       },
       {
         "pt": "Paixão de Cristo, confortai-me.",
         "la": "Passio Christi, conforta me.",
-        "pr": "Pássio Krísti, konfórta me."
+        "pr": "PÁS-si-o KRÍS-ti, kon-FÓR-ta me."
       },
       {
         "pt": "Ó bom Jesus, ouvi-me.",
         "la": "O bone Iesu, exaudi me.",
-        "pr": "O bóne Iézu, eksáudi me."
+        "pr": "o BÓ-ne IÉ-zu, ek-SÁU-di me."
       },
       {
         "pt": "Dentro de Vossas chagas, escondei-me.",
         "la": "Intra tua vulnera absconde me.",
-        "pr": "Íntra túa vúlnera abskónde me."
+        "pr": "ÍN-tra TÚ-a VÚL-ne-ra abs-KÔN-de me."
       },
       {
         "pt": "Não permitais que me separe de Vós.",
         "la": "Ne permittas me separari a te.",
-        "pr": "Ne permíttas me separári‿a te."
+        "pr": "ne per-MÍT-tas me se-pa-RÁ-ri‿a te."
       },
       {
         "pt": "Do espírito maligno, defendei-me.",
         "la": "Ab hoste maligno defende me.",
-        "pr": "Ab‿óste malínho defénde me."
+        "pr": "ab‿ÓS-te ma-LÍ-nho de-FÊN-de me."
       },
       {
         "pt": "Na hora da morte, chamai-me",
         "la": "In hora mortis meae voca me.",
-        "pr": "In óra mórtis mée vóka me."
+        "pr": "in Ó-ra MÓR-tis MÉ-e VÓ-ka me."
       },
       {
         "pt": "e mandai-me ir para Vós,",
         "la": "Et iube me venire ad te,",
-        "pr": "Et iúbe me veníre‿ad te,"
+        "pr": "et IÚ-be me ve-NÍ-re‿ad te,"
       },
       {
         "pt": "para que com os vossos Santos Vos louve",
         "la": "ut cum Sanctis tuis laudem te",
-        "pr": "ut kum Sánktis túis láudem te"
+        "pr": "ut kum SÁNK-tis TÚ-is LÁU-dem te"
       },
       {
         "pt": "por todos os séculos dos séculos.",
         "la": "in saecula saeculorum.",
-        "pr": "in sékula sekulórum."
+        "pr": "in SÉ-ku-la se-ku-LÓ-rum."
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen."
+        "pr": "Á-men."
       }
     ]
   },
@@ -3435,37 +3435,37 @@ const ORACOES = [
       {
         "pt": "Eu vos adoro devotamente, ó Divindade escondida,\nque verdadeiramente oculta-se sob estas aparências.\nA Vós, meu coração submete-se todo por inteiro,\nporque, vos contemplando, tudo desfalece.",
         "la": "Adoro te devote, latens Deitas,\nquae sub his figuris vere latitas:\ntibi se cor meum totum subiicit,\nquia te contemplans totum deficit.",
-        "pr": "Adóro te devóte, látens Déitas,\nkue sub is figúris vére látitas:\ntíbi se kor méum tótum subíitchit,\nkuía te kontémplans tótum défitchit."
+        "pr": "a-DÓ-ro te de-VÓ-te, LÁ-tens DÉ-i-tas,\nkue sub is fi-GÚ-ris VÉ-re LÁ-ti-tas:\nTÍ-bi se kor MÉ-um TÓ-tum su-BÍ-i-tchit,\nKUÍ-a te kon-TÊM-plans TÓ-tum DÉ-fi-tchit."
       },
       {
         "pt": "A vista, o tato, o gosto falham com relação a Vós,\nmas, somente em vos ouvir, em tudo creio.\nCreio em tudo aquilo que disse o Filho de Deus,\nnada mais verdadeiro que esta Palavra de Verdade.",
         "la": "Visus, tactus, gustus in te fallitur,\nsed auditu solo tuto creditur;\ncredo quidquid dixit Dei Filius:\nnil hoc verbo veritatis verius.",
-        "pr": "Vízus, táktus, gústus in te fállitur,\nsed audítu sólo túto kréditur;\nkrédo kuídkuid díksit Déi Fílius:\nnil ok vérbo veritátis vérius."
+        "pr": "VÍ-zus, TÁK-tus, GÚS-tus in te FÁL-li-tur,\nsed au-DÍ-tu SÓ-lo TÚ-to KRÉ-di-tur;\nKRÉ-do KUÍD-kuid DÍK-sit DÉ-i FÍ-li-us:\nnil ok VÉR-bo ve-ri-TÁ-tis VÉ-ri-us."
       },
       {
         "pt": "Na cruz, estava oculta somente a vossa Divindade,\nmas aqui, oculta-se também a vossa Humanidade.\nEu, contudo, crendo e professando ambas,\npeço aquilo que pediu o ladrão arrependido.",
         "la": "In cruce latebat sola Deitas,\nat hic latet simul et humanitas;\nambo tamen credens atque confitens,\npeto quod petivit latro paenitens.",
-        "pr": "In krútche latébat sóla Déitas,\nat ik látet símul et umánitas;\námbo támen krédens átkue kónfitens,\npéto kuod petívit látro pénitens."
+        "pr": "in KRÚ-tche la-TÉ-bat SÓ-la DÉ-i-tas,\nat ik LÁ-tet SÍ-mul et u-MÁ-ni-tas;\nÁM-bo TÁ-men KRÉ-dens ÁT-kue KÔN-fi-tens,\nPÉ-to kuod pe-TÍ-vit LÁ-tro PÉ-ni-tens."
       },
       {
         "pt": "Não vejo, como Tomé, as vossas chagas;\nentretanto, vos confesso meu Senhor e meu Deus.\nFazei que eu sempre creia mais em Vós,\nem vós esperar e vos amar.",
         "la": "Plagas, sicut Thomas, non intueor;\nDeum tamen meum te confiteor;\nfac me tibi semper magis credere,\nin te spem habere, te diligere.",
-        "pr": "Plágas, sícut Tómas, non intúeor;\nDéum támen méum te konfíteor;\nfak me tíbi sémper mádjis krédere,\nin te spem abére, te dilídjere."
+        "pr": "PLÁ-gas, SÍ-cut TÓ-mas, non in-TÚ-e-or;\nDÉ-um TÁ-men MÉ-um te kon-FÍ-te-or;\nfak me TÍ-bi SÊM-per MÁ-djis KRÉ-de-re,\nin te spem a-BÉ-re, te di-LÍ-dje-re."
       },
       {
         "pt": "Ó memorial da morte do Senhor,\nPão vivo que dá vida aos homens,\nfazei que minha alma viva de Vós,\ne que a ela seja sempre doce este saber.",
         "la": "O memoriale mortis Domini!\nPanis vivus, vitam praestans homini,\npraesta meae menti de te vivere\net te illi semper dulce sapere.",
-        "pr": "O memoriále mórtis Dómini!\nPánis vívus, vítam préstans ómini,\nprésta mée ménti de te vívere\net te ílli sémper dúltche sápere."
+        "pr": "o me-mo-ri-Á-le MÓR-tis DÓ-mi-ni!\nPÁ-nis VÍ-vus, VÍ-tam PRÉS-tans Ó-mi-ni,\nPRÉS-ta MÉ-e MÊN-ti de te VÍ-ve-re\net te ÍL-li SÊM-per DÚL-tche SÁ-pe-re."
       },
       {
         "pt": "Senhor Jesus, bondoso pelicano,\nlava-me, eu que sou imundo, em teu sangue,\npois que uma única gota faz salvar\ntodo o mundo e apagar todo pecado.",
         "la": "Pie pellicane, Iesu Domine,\nme immundum munda tuo sanguine,\ncuius una stilla salvum facere\ntotum mundum quit ab omni scelere.",
-        "pr": "Píe pellikáne, Iézu Dómine,\nme‿immúndum múnda túo sángüine,\nkúius úna stílla sálvum fátchere\ntótum múndum kuit ab‿ómni chélere."
+        "pr": "PÍ-e pel-li-KÁ-ne, IÉ-zu DÓ-mi-ne,\nme‿im-MÚN-dum MÚN-da TÚ-o SÁN-güi-ne,\nKÚ-ius Ú-na STÍL-la SÁL-vum FÁ-tche-re\nTÓ-tum MÚN-dum kuit ab‿ÔM-ni SHÉ-le-re."
       },
       {
         "pt": "Ó Jesus, que velado agora vejo,\npeço que se realize aquilo que tanto desejo:\nque eu veja claramente vossa face revelada,\nque eu seja feliz contemplando a vossa glória.\nAmém.",
         "la": "Iesu, quem velatum nunc aspicio,\noro fiat illud quod tam sitio:\nut te revelata cernens facie,\nvisu sim beatus tuae gloriae.\nAmen.",
-        "pr": "Iézu, kuem velátum nunk‿aspítchio,\nóro fíat íllud kuod tam sítsio:\nut te reveláta tchérnens fátchie,\nvízu sim beátus túe glórie.\nÁmen."
+        "pr": "IÉ-zu, kuem ve-LÁ-tum nunk‿as-PÍ-tchi-o,\nÓ-ro FÍ-at ÍL-lud kuod tam SÍ-tsi-o:\nut te re-ve-LÁ-ta TCHÉR-nens FÁ-tchi-e,\nVÍ-zu sim be-Á-tus TÚ-e GLÓ-ri-e.\nÁ-men."
       }
     ]
   },
@@ -3477,27 +3477,27 @@ const ORACOES = [
       {
         "pt": "Eis-me aqui, ó bom e dulcíssimo Jesus! De joelhos ante a vossa divina presença eu vos peço e suplico, com todo fervor de minha alma,",
         "la": "En ego, o bone et dulcissime Iesu, ante conspectum tuum genibus me provolvo, ac maximo animi ardore te oro atque obtestor,",
-        "pr": "En‿égo, o bóne‿et dultchíssime Iézu, ánte konspéktum túum djénibus me provólvo, ak máksimo ánimi ardóre te óro‿átkue obtéstor,"
+        "pr": "en‿É-go, o BÓ-ne‿et dul-TCHÍS-si-me IÉ-zu, ÁN-te kons-PÉK-tum TÚ-um DJÉ-ni-bus me pro-VÓL-vo, ak MÁK-si-mo Á-ni-mi ar-DÓ-re te Ó-ro‿ÁT-kue ob-TÉS-tor,"
       },
       {
         "pt": "que vos digneis gravar em meu coração os mais vivos sentimentos de fé, de esperança e de caridade, de verdadeiro arrependimento de meus pecados e vontade firmíssima de me emendar,",
         "la": "ut meum in cor vividos fidei, spei et caritatis sensus, atque veram peccatorum meorum paenitentiam, eaque emendandi firmissimam voluntatem velis imprimere;",
-        "pr": "ut méum in kor vívidos fídei, spéi‿et karitátis sénsus, átkue véram pekkatórum meórum peniténtsiam, eákue emendándi firmíssimam voluntátem vélis imprímere;"
+        "pr": "ut MÉ-um in kor VÍ-vi-dos FÍ-de-i, SPÉ-i‿et ka-ri-TÁ-tis SÊN-sus, ÁT-kue VÉ-ram pek-ka-TÓ-rum me-Ó-rum pe-ni-TÊN-tsi-am, e-Á-kue e-men-DÁN-di fir-MÍS-si-mam vo-lun-TÁ-tem VÉ-lis im-PRÍ-me-re;"
       },
       {
         "pt": "enquanto com sincero afeto e íntima dor de coração considero e medito em vossas cinco chagas,",
         "la": "dum magno animi affectu et dolore tua quinque vulnera mecum ipse considero ac mente contemplor,",
-        "pr": "dum mánho ánimi afféktu‿et dolóre túa kuínkue vúlnera mékum ípse konsídero‿ak ménte kontémplor,"
+        "pr": "dum MÁ-nho Á-ni-mi af-FÉK-tu‿et do-LÓ-re TÚ-a KUÍN-kue VÚL-ne-ra MÉ-kum ÍP-se kon-SÍ-de-ro‿ak MÊN-te kon-TÊM-plor,"
       },
       {
         "pt": "tendo bem presentes aquelas palavras que o Profeta Davi já dizia de Vós, ó bom Jesus:",
         "la": "illud prae oculis habens, quod iam in ore ponebat tuo David propheta de te, o bone Iesu:",
-        "pr": "íllud pre‿ókulis ábens, kuod iam in‿óre ponébat túo Dávid proféta de te, o bóne Iézu:"
+        "pr": "ÍL-lud pre‿Ó-ku-lis Á-bens, kuod iam in‿Ó-re po-NÉ-bat TÚ-o DÁ-vid pro-FÉ-ta de te, o BÓ-ne IÉ-zu:"
       },
       {
         "pt": "“Transpassaram minhas mãos e meus pés, e contaram todos os meus ossos” (cf. Sl 22,16b-17b).",
         "la": "“Foderunt manus meas et pedes meos: dinumeraverunt omnia ossa mea.”",
-        "pr": "Fodérunt mánus méas et pédes méos: dinumeravérunt ómnia óssa méa."
+        "pr": "fo-DÉ-runt MÁ-nus MÉ-as et PÉ-des MÉ-os: di-nu-me-ra-VÉ-runt ÔM-ni-a ÓS-sa MÉ-a."
       }
     ]
   },
@@ -3535,7 +3535,7 @@ const ORACOES = [
       {
         "pt": "Virgem santa e imaculada, não há palavras dignas do vosso louvor:\npor vós, recebemos o Salvador do mundo, Jesus Cristo, nosso Senhor.",
         "la": "Sancta et immaculata Virgo, nulla verba laude tua digna sunt:\nper te recepimus Salvatorem mundi, Iesum Christum, Dominum nostrum.",
-        "pr": "Sánkta‿et immakuláta Vírdjo, núlla vérba láude túa dínha sunt:\nper te retchépimus Salvatórem múndi, Iézum Krístum, Dóminum nóstrum."
+        "pr": "SÁNK-ta‿et im-ma-ku-LÁ-ta VÍR-djo, NÚL-la VÉR-ba LÁU-de TÚ-a DÍ-nha sunt:\nper te re-TCHÉ-pi-mus sal-va-TÓ-rem MÚN-di, IÉ-zum KRÍS-tum, DÓ-mi-num NÓS-trum."
       },
       {
         "rotulo": "Oferecimento"
@@ -3543,17 +3543,17 @@ const ORACOES = [
       {
         "pt": "Ó piedosíssima Virgem Maria, purificai nossos lábios e nossos corações, para que possamos, dignamente, recitar a coroa de vossas alegrias.",
         "la": "O piissima Virgo Maria, munda labia et corda nostra, ut coronam gaudiorum tuorum digne recitare valeamus.",
-        "pr": "O piíssima Vírdjo María, múnda lábia‿et kórda nóstra, ut korónam gaudiórum tuórum dínhe retchitáre valeámus."
+        "pr": "o pi-ÍS-si-ma VÍR-djo ma-RÍ-a, MÚN-da LÁ-bi-a‿et KÓR-da NÓS-tra, ut ko-RÓ-nam gau-di-Ó-rum tu-Ó-rum DÍ-nhe re-tchi-TÁ-re va-le-Á-mus."
       },
       {
         "pt": "Nós vo-la oferecemos, para gloriar-vos, para implorar vosso auxílio, pelas necessidades da Igreja e de nosso País, para satisfazer em tudo a justiça divina.",
         "la": "Eam tibi offerimus ad te glorificandam, ad auxilium tuum implorandum, pro necessitatibus Ecclesiae et patriae nostrae, et ut divinae iustitiae in omnibus satisfaciamus.",
-        "pr": "Éam tíbi offérimus ad te glorifikándam, ad‿auksílium túum implorándum, pro netchessitátibus Eklézie‿et pátrie nóstre, et ut divíne iustítsie‿in ómnibus satisfatchiámus."
+        "pr": "É-am TÍ-bi of-FÉ-ri-mus ad te glo-ri-fi-KÁN-dam, ad‿auk-SÍ-li-um TÚ-um im-plo-RÁN-dum, pro ne-tches-si-TÁ-ti-bus e-KLÉ-zi-e‿et PÁ-tri-e NÓS-tre, et ut di-VÍ-ne ius-TÍ-tsi-e‿in ÔM-ni-bus sa-tis-fa-tchi-Á-mus."
       },
       {
         "pt": "Nós nos unimos a todas as intenções do Sagrado Coração de Jesus e do vosso Coração Imaculado.",
         "la": "Omnibus intentionibus Sacri Cordis Iesu et Immaculati Cordis tui nos coniungimus.",
-        "pr": "Ómnibus intentsiónibus Sákri Kórdis Iézu‿et Immakuláti Kórdis túi nos koniúndjimus."
+        "pr": "ÔM-ni-bus in-ten-tsi-Ó-ni-bus SÁ-kri KÓR-dis IÉ-zu‿et im-ma-ku-LÁ-ti KÓR-dis TÚ-i nos kon-IÚN-dji-mus."
       },
       {
         "incluir": "credo"
@@ -3614,17 +3614,17 @@ const ORACOES = [
       {
         "pt": "Lembrai-vos, ó puríssima Virgem Maria, que nunca se ouviu dizer que algum daqueles que tenha recorrido à Vossa proteção, implorado a Vossa assistência e reclamado o Vosso socorro, fosse por Vós desamparado.",
         "la": "Memorare, o piissima Virgo Maria, non esse auditum a saeculo, quemquam ad tua currentem praesidia, tua implorantem auxilia, tua petentem suffragia, esse derelictum.",
-        "pr": "Memoráre, o piíssima Vírdjo María, non ésse audítum a sékulo, kuémkuam ad túa kurréntem prezídia, túa implorántem auksília, túa peténtem suffrádjia, ésse derelíktum."
+        "pr": "me-mo-RÁ-re, o pi-ÍS-si-ma VÍR-djo ma-RÍ-a, non ÉS-se au-DÍ-tum a SÉ-ku-lo, KUÊM-kuam ad TÚ-a kur-RÊN-tem pre-ZÍ-di-a, TÚ-a im-plo-RÁN-tem auk-SÍ-li-a, TÚ-a pe-TÊN-tem suf-FRÁ-dji-a, ÉS-se de-re-LÍK-tum."
       },
       {
         "pt": "Animado eu, pois, de igual confiança, a Vós, Virgem entre todas singular, como a Mãe recorro, de Vós me valho, e, gemendo sob o peso dos meus pecados, me prostro aos Vossos pés.",
         "la": "Ego tali animatus confidentia, ad te, Virgo virginum, Mater, curro, ad te venio, coram te gemens peccator assisto.",
-        "pr": "Égo táli animátus konfidéntsia, ad te, Vírdjo vírdjinum, Máter, kúrro, ad te vénio, kóram te djémens pekkátor assísto."
+        "pr": "É-go TÁ-li a-ni-MÁ-tus kon-fi-DÊN-tsi-a, ad te, VÍR-djo VÍR-dji-num, MÁ-ter, KÚR-ro, ad te VÉ-ni-o, KÓ-ram te DJÉ-mens pek-KÁ-tor as-SÍS-to."
       },
       {
         "pt": "Não desprezeis as minhas súplicas, ó Mãe do Filho de Deus humanado, mas dignai-Vos de as ouvir propícia e de me alcançar o que Vos rogo. Amém.",
         "la": "Noli, Mater Verbi, verba mea despicere, sed audi propitia et exaudi. Amen.",
-        "pr": "Nóli, Máter Vérbi, vérba méa despítchere, sed áudi propítsia‿et eksáudi. Ámen."
+        "pr": "NÓ-li, MÁ-ter VÉR-bi, VÉR-ba MÉ-a des-PÍ-tche-re, sed ÁU-di pro-PÍ-tsi-a‿et ek-SÁU-di. Á-men."
       }
     ]
   },
@@ -3637,52 +3637,52 @@ const ORACOES = [
       {
         "pt": "Altíssimo, onipotente, bom Senhor,\nteus são o louvor, a glória, a honra e toda a bênção.\nSomente a ti, Altíssimo, convêm,\ne ninguém mais é digno de te nomear.",
         "la": "Altissime, omnipotens, bone Domine,\ntuae sunt laudes, gloria et honor et omnis benedictio.\nTibi soli, Altissime, conveniunt,\net nullus homo dignus est te nominare.",
-        "pr": "Altíssime, omnípotens, bóne Dómine,\ntúe sunt láudes, glória‿et ónor et‿ómnis benedíktsio.\nTíbi sóli, Altíssime, konvéniunt,\net núllus ómo dínhus est te nomináre."
+        "pr": "al-TÍS-si-me, om-NÍ-po-tens, BÓ-ne DÓ-mi-ne,\nTÚ-e sunt LÁU-des, GLÓ-ri-a‿et Ó-nor et‿ÔM-nis be-ne-DÍK-tsi-o.\nTÍ-bi SÓ-li, al-TÍS-si-me, kon-VÉ-ni-unt,\net NÚL-lus Ó-mo DÍ-nhus est te no-mi-NÁ-re."
       },
       {
         "pt": "Louvado sejas, meu Senhor, com todas as tuas criaturas,\nespecialmente o nobre irmão sol,\nque faz o dia e com ele nos ilumina.\nÉ belo e radiante num grande esplendor:\ncarrega a tua face.",
         "la": "Laudatus sis, mi Domine, cum universis creaturis tuis,\npraesertim domino fratre sole,\nqui dies est, et illuminas nos per ipsum.\nEt ipse pulcher et radians cum magno splendore:\nde te, Altissime, gerit significationem.",
-        "pr": "Laudátus sis, mi Dómine, kum univérsis kreatúris túis,\nprezértim dómino frátre sóle,\nkui díes est, et‿illúminas nos per ípsum.\nEt ípse púlker et rádians kum mánho splendóre:\nde te, Altíssime, djérit sinhifikatsiónem."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, kum u-ni-VÉR-sis kre-a-TÚ-ris TÚ-is,\npre-ZÉR-tim DÓ-mi-no FRÁ-tre SÓ-le,\nkui DÍ-es est, et‿il-LÚ-mi-nas nos per ÍP-sum.\net ÍP-se PÚL-ker et RÁ-di-ans kum MÁ-nho splen-DÓ-re:\nde te, al-TÍS-si-me, DJÉ-rit si-nhi-fi-ka-tsi-Ó-nem."
       },
       {
         "pt": "Louvado sejas, meu Senhor, pela irmã lua e as estrelas,\nque no céu formaste, claras e preciosas e belas.",
         "la": "Laudatus sis, mi Domine, per sororem lunam et stellas:\nin caelo formasti illas claras et pretiosas et pulchras.",
-        "pr": "Laudátus sis, mi Dómine, per sorórem lúnam et stéllas:\nin tchélo formásti íllas kláras et pretsiózas et púlkras."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, per so-RÓ-rem LÚ-nam et STÉL-las:\nin TCHÉ-lo for-MÁS-ti ÍL-las KLÁ-ras et pre-tsi-Ó-zas et PÚL-kras."
       },
       {
         "pt": "Louvado sejas, meu Senhor, pelo irmão vento,\npelo ar nublado e sereno e todo o clima,\ndonde tiram sustento as tuas criaturas.",
         "la": "Laudatus sis, mi Domine, per fratrem ventum\net per aerem et nubilum et serenum et omne tempus,\nper quod creaturis tuis das sustentamentum.",
-        "pr": "Laudátus sis, mi Dómine, per frátrem véntum\net per áerem et núbilum et serénum et‿ómne témpus,\nper kuod kreatúris túis das sustentaméntum."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, per FRÁ-trem VÊN-tum\net per Á-e-rem et NÚ-bi-lum et se-RÉ-num et‿ÔM-ne TÊM-pus,\nper kuod kre-a-TÚ-ris TÚ-is das sus-ten-ta-MÊN-tum."
       },
       {
         "pt": "Louvado sejas, meu Senhor, pela irmã água,\nque é muito útil e humilde e preciosa e casta.",
         "la": "Laudatus sis, mi Domine, per sororem aquam,\nquae multum utilis est et humilis et pretiosa et casta.",
-        "pr": "Laudátus sis, mi Dómine, per sorórem ákuam,\nkue múltum útilis est et‿úmilis et pretsióza‿et kásta."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, per so-RÓ-rem Á-kuam,\nkue MÚL-tum Ú-ti-lis est et‿Ú-mi-lis et pre-tsi-Ó-za‿et KÁS-ta."
       },
       {
         "pt": "Louvado sejas, meu Senhor, pelo irmão fogo,\ncom que a noite se alumia,\npois ele é belo e alegre e vigoroso e forte.",
         "la": "Laudatus sis, mi Domine, per fratrem ignem,\nper quem illuminas noctem:\net ipse pulcher est et iucundus et robustus et fortis.",
-        "pr": "Laudátus sis, mi Dómine, per frátrem ínhem,\nper kuem illúminas nóktem:\net ípse púlker est et iukúndus et robústus et fórtis."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, per FRÁ-trem Í-nhem,\nper kuem il-LÚ-mi-nas NÓK-tem:\net ÍP-se PÚL-ker est et iu-KÚN-dus et ro-BÚS-tus et FÓR-tis."
       },
       {
         "pt": "Louvado sejas, meu Senhor, pela nossa irmã mãe terra,\nque nos sustenta e governa\ne produz diversos frutos com flores furta-cores e ervas.",
         "la": "Laudatus sis, mi Domine, per sororem nostram matrem terram,\nquae nos sustentat et gubernat,\net producit diversos fructus cum coloratis floribus et herba.",
-        "pr": "Laudátus sis, mi Dómine, per sorórem nóstram mátrem térram,\nkue nos susténtat et gubérnat,\net prodútchit divérsos frúktus kum kolorátis flóribus et‿érba."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, per so-RÓ-rem NÓS-tram MÁ-trem TÉR-ram,\nkue nos sus-TÊN-tat et gu-BÉR-nat,\net pro-DÚ-tchit di-VÉR-sos FRÚK-tus kum ko-lo-RÁ-tis FLÓ-ri-bus et‿ÉR-ba."
       },
       {
         "pt": "Louvado sejas, meu Senhor, pelos que perdoam por teu amor\ne suportam doenças e aflições.\nFelizes aqueles que as sustentam em paz,\npois por ti, Altíssimo, serão coroados.",
         "la": "Laudatus sis, mi Domine, per illos qui parcunt propter amorem tuum\net sustinent infirmitatem et tribulationem.\nBeati qui ea sustinebunt in pace,\nquia a te, Altissime, coronabuntur.",
-        "pr": "Laudátus sis, mi Dómine, per íllos kui párkunt própter amórem túum\net sústinent infirmitátem et tribulatsiónem.\nBeáti kui‿éa sustinébunt in pátche,\nkuía‿a te, Altíssime, koronabúntur."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, per ÍL-los kui PÁR-kunt PRÓP-ter a-MÓ-rem TÚ-um\net SÚS-ti-nent in-fir-mi-TÁ-tem et tri-bu-la-tsi-Ó-nem.\nbe-Á-ti kui‿É-a sus-ti-NÉ-bunt in PÁ-tche,\nKUÍ-a‿a te, al-TÍS-si-me, ko-ro-na-BÚN-tur."
       },
       {
         "pt": "Louvado sejas, meu Senhor, por nossa irmã a morte corporal,\nda qual ninguém que vive pode escapar.\nAi daqueles que morrem em pecados mortais,\nfelizes os que ela achar na tua santíssima vontade,\npois a morte segunda não lhes fará mal.",
         "la": "Laudatus sis, mi Domine, per sororem nostram mortem corporalem,\nquam nullus homo vivens potest effugere:\nvae illis qui morientur in peccatis mortalibus;\nbeati quos inveniet in tuis sanctissimis voluntatibus,\nquia mors secunda non faciet illis malum.",
-        "pr": "Laudátus sis, mi Dómine, per sorórem nóstram mórtem korporálem,\nkuam núllus ómo vívens pótest effúdjere:\nve íllis kui moriéntur in pekkátis mortálibus;\nbeáti kuos invéniet in túis sanktíssimis voluntátibus,\nkuía mors sekúnda non fátchiet íllis málum."
+        "pr": "lau-DÁ-tus sis, mi DÓ-mi-ne, per so-RÓ-rem NÓS-tram MÓR-tem kor-po-RÁ-lem,\nkuam NÚL-lus Ó-mo VÍ-vens PÓ-test ef-FÚ-dje-re:\nve ÍL-lis kui mo-ri-ÊN-tur in pek-KÁ-tis mor-TÁ-li-bus;\nbe-Á-ti kuos in-VÉ-ni-et in TÚ-is sank-TÍS-si-mis vo-lun-TÁ-ti-bus,\nKUÍ-a mors se-KÚN-da non FÁ-tchi-et ÍL-lis MÁ-lum."
       },
       {
         "pt": "Louvai e bendizei ao meu Senhor,\ne agradecei e servi-o com toda humildade.",
         "la": "Laudate et benedicite Domino meo et gratias agite\net servite ei cum magna humilitate.",
-        "pr": "Laudáte‿et benedítchite Dómino méo‿et grátsias ádjite\net servíte‿éi kum mánha umilitáte."
+        "pr": "lau-DÁ-te‿et be-ne-DÍ-tchi-te DÓ-mi-no MÉ-o‿et GRÁ-tsi-as Á-dji-te\net ser-VÍ-te‿É-i kum MÁ-nha u-mi-li-TÁ-te."
       }
     ]
   },
@@ -3702,7 +3702,7 @@ const ORACOES = [
       {
         "pt": "Mãe Misericordiosa, lembrai-nos sempre as Dores do vosso Filho Jesus.",
         "la": "Mater misericors, semper nobis in memoriam revoca dolores Filii tui Iesu.",
-        "pr": "Máter mizérikors, sémper nóbis in memóriam révoka dolóres Fílii túi Iézu."
+        "pr": "MÁ-ter mi-ZÉ-ri-kors, SÊM-per NÓ-bis in me-MÓ-ri-am RÉ-vo-ka do-LÓ-res FÍ-li-i TÚ-i IÉ-zu."
       }
     ],
     "versos": [
@@ -3713,7 +3713,7 @@ const ORACOES = [
       {
         "pt": "Em nome do Pai, do Filho e do Espírito Santo. Amém.",
         "la": "In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
-        "pr": "In nómine Pátris, et Fílii, et Spíritus Sánkti. Ámen."
+        "pr": "in NÓ-mi-ne PÁ-tris, et FÍ-li-i, et SPÍ-ri-tus SÁNK-ti. Á-men."
       },
       {
         "rotulo": "Oferecimento"
@@ -3721,17 +3721,17 @@ const ORACOES = [
       {
         "pt": "Meu Deus, eu Vos ofereço este Terço para Vossa glória, para honrar a Vossa Santa Mãe, a Virgem Santíssima, para partilhar e meditar o seu sofrimento.",
         "la": "Deus meus, offero tibi hanc coronam ad gloriam tuam, ad honorandam sanctam Matrem tuam, beatissimam Virginem, ut eius dolores participem et mediter.",
-        "pr": "Déus méus, óffero tíbi ank korónam ad glóriam túam, ad onorándam sánktam Mátrem túam, beatíssimam Vírdjinem, ut éius dolóres partítchipem et méditer."
+        "pr": "DÉ-us MÉ-us, ÓF-fe-ro TÍ-bi ank ko-RÓ-nam ad GLÓ-ri-am TÚ-am, ad o-no-RÁN-dam SÁNK-tam MÁ-trem TÚ-am, be-a-TÍS-si-mam VÍR-dji-nem, ut É-ius do-LÓ-res par-TÍ-tchi-pem et MÉ-di-ter."
       },
       {
         "pt": "Humildemente Vos peço que me concedais o verdadeiro arrependimento de todos os meus pecados.",
         "la": "Humiliter te rogo ut mihi veram omnium peccatorum meorum paenitentiam concedas.",
-        "pr": "Umíliter te rógo ut míki véram ómnium pekkatórum meórum peniténtsiam kontchédas."
+        "pr": "u-MÍ-li-ter te RÓ-go ut MÍ-ki VÉ-ram ÔM-ni-um pek-ka-TÓ-rum me-Ó-rum pe-ni-TÊN-tsi-am kon-TCHÉ-das."
       },
       {
         "pt": "Dai-me sabedoria e humildade, para que possa receber todas as indulgências contidas nesta oração.",
         "la": "Da mihi sapientiam et humilitatem, ut omnes indulgentias huic orationi adnexas consequi valeam.",
-        "pr": "Da míki sapiéntsiam et umilitátem, ut‿ómnes indulgéntsias úik oratsióni adnéksas kónsekui valéam."
+        "pr": "da MÍ-ki sa-pi-ÊN-tsi-am et u-mi-li-TÁ-tem, ut‿ÔM-nes in-dul-GÊN-tsi-as Ú-ik o-ra-tsi-Ó-ni ad-NÉK-sas KÔN-se-kui va-LÉ-am."
       },
       {
         "rotulo": "Ato de contrição"
@@ -3739,17 +3739,17 @@ const ORACOES = [
       {
         "pt": "Ó meu Deus, estou muito arrependido de Vos ter ofendido e detesto todos os meus pecados,",
         "la": "Deus meus, vehementer me paenitet te offendisse, et omnia peccata mea detestor,",
-        "pr": "Déus méus, veeménter me pénitet te offendísse, et‿ómnia pekkáta méa detéstor,"
+        "pr": "DÉ-us MÉ-us, ve-e-MÊN-ter me PÉ-ni-tet te of-fen-DÍS-se, et‿ÔM-ni-a pek-KÁ-ta MÉ-a de-TÉS-tor,"
       },
       {
         "pt": "porque temo a perda do Céu e as dores do Inferno, mas sobretudo porque ofendem a Vós, meu Deus, que sois todo bom e merecedor de todo o meu amor.",
         "la": "quia caeli amissionem et inferni poenas timeo, sed praesertim quia te offendunt, Deus meus, qui es omnino bonus et omni amore meo dignus.",
-        "pr": "kuía tchéli amissiónem et‿inférni pénas tímeo, sed prezértim kuía te offéndunt, Déus méus, kui es‿ómnino bónus et‿ómni amóre méo dínhus."
+        "pr": "KUÍ-a TCHÉ-li a-mis-si-Ó-nem et‿in-FÉR-ni PÉ-nas TÍ-me-o, sed pre-ZÉR-tim KUÍ-a te of-FÊN-dunt, DÉ-us MÉ-us, kui es‿ÔM-ni-no BÓ-nus et‿ÔM-ni a-MÓ-re MÉ-o DÍ-nhus."
       },
       {
         "pt": "Resolvo firmemente, com a ajuda da Vossa graça, confessar os meus pecados, fazer penitência e emendar a minha vida. Amém.",
         "la": "Firmiter propono, adiuvante gratia tua, peccata mea confiteri, paenitentiam agere et vitam meam emendare. Amen.",
-        "pr": "Fírmiter propóno, adiuvánte grátsia túa, pekkáta méa konfitéri, peniténtsiam ádjere‿et vítam méam emendáre. Ámen."
+        "pr": "FÍR-mi-ter pro-PÓ-no, ad-iu-VÁN-te GRÁ-tsi-a TÚ-a, pek-KÁ-ta MÉ-a kon-fi-TÉ-ri, pe-ni-TÊN-tsi-am Á-dje-re‿et VÍ-tam MÉ-am e-men-DÁ-re. Á-men."
       },
       {
         "incluir": "ave-maria",
@@ -3758,7 +3758,7 @@ const ORACOES = [
       {
         "pt": "Mãe Misericordiosa, lembrai-nos sempre as Dores do vosso Filho Jesus.",
         "la": "Mater misericors, semper nobis in memoriam revoca dolores Filii tui Iesu.",
-        "pr": "Máter mizérikors, sémper nóbis in memóriam révoka dolóres Fílii túi Iézu."
+        "pr": "MÁ-ter mi-ZÉ-ri-kors, SÊM-per NÓ-bis in me-MÓ-ri-am RÉ-vo-ka do-LÓ-res FÍ-li-i TÚ-i IÉ-zu."
       },
       {
         "secao": "As Sete Espadas de Dor",
@@ -3823,17 +3823,17 @@ const ORACOES = [
       {
         "pt": "Rainha dos Mártires, o vosso coração sofreu muito. Peço-vos, pelos méritos das lágrimas que derramastes nestes tempos terríveis e dolorosos,",
         "la": "Regina Martyrum, cor tuum multum passum est. Rogo te, per merita lacrimarum quas his temporibus terribilibus et dolorosis fudisti,",
-        "pr": "Redjína Mártirum, kor túum múltum pássum‿est. Rógo te, per mérita lakrimárum kuas is témporibus terribílibus et dolorózis fudísti,"
+        "pr": "re-DJÍ-na MÁR-ti-rum, kor TÚ-um MÚL-tum PÁS-sum‿est. RÓ-go te, per MÉ-ri-ta la-kri-MÁ-rum kuas is TÊM-po-ri-bus ter-ri-BÍ-li-bus et do-lo-RÓ-zis fu-DÍS-ti,"
       },
       {
         "pt": "que me alcanceis, a mim e a todos os pecadores do mundo, a graça da sinceridade e do arrependimento completo. Amém.",
         "la": "ut mihi et omnibus mundi peccatoribus gratiam sinceritatis et plenae paenitentiae impetres. Amen.",
-        "pr": "ut míki‿et ómnibus múndi pekkatóribus grátsiam sintcheritátis et pléne peniténtsie‿ímpetres. Ámen."
+        "pr": "ut MÍ-ki‿et ÔM-ni-bus MÚN-di pek-ka-TÓ-ri-bus GRÁ-tsi-am sin-tche-ri-TÁ-tis et PLÉ-ne pe-ni-TÊN-tsi-e‿ÍM-pe-tres. Á-men."
       },
       {
         "pt": "Maria, que foi concebida sem pecado e que sofreu por nós, rogai por nós.",
         "la": "Maria, sine peccato concepta, quae pro nobis passa es, ora pro nobis.",
-        "pr": "María, síne pekkáto kontchépta, kue pro nóbis pássa‿es, óra pro nóbis."
+        "pr": "ma-RÍ-a, SÍ-ne pek-KÁ-to kon-TCHÉP-ta, kue pro NÓ-bis PÁS-sa‿es, Ó-ra pro NÓ-bis."
       },
       {
         "rubrica": "(3 vezes)",
@@ -3842,7 +3842,7 @@ const ORACOES = [
       {
         "pt": "Em nome do Pai, do Filho e do Espírito Santo. Amém.",
         "la": "In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
-        "pr": "In nómine Pátris, et Fílii, et Spíritus Sánkti. Ámen."
+        "pr": "in NÓ-mi-ne PÁ-tris, et FÍ-li-i, et SPÍ-ri-tus SÁNK-ti. Á-men."
       }
     ]
   },
@@ -3855,22 +3855,22 @@ const ORACOES = [
       {
         "pt": "À vossa proteção recorremos, Santa Mãe de Deus;",
         "la": "Sub tuum praesidium confugimus, sancta Dei Genetrix;",
-        "pr": "Sub túum prezídium konfúdjimus, sánkta Déi Djenétriks;"
+        "pr": "sub TÚ-um pre-ZÍ-di-um kon-FÚ-dji-mus, SÁNK-ta DÉ-i dje-NÉ-triks;"
       },
       {
         "pt": "não desprezeis as nossas súplicas em nossas necessidades;",
         "la": "nostras deprecationes ne despicias in necessitatibus nostris;",
-        "pr": "nóstras deprekatsiónes ne despítchias‿in netchessitátibus nóstris;"
+        "pr": "NÓS-tras de-pre-ka-tsi-Ó-nes ne des-PÍ-tchi-as‿in ne-tches-si-TÁ-ti-bus NÓS-tris;"
       },
       {
         "pt": "mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita.",
         "la": "sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta.",
-        "pr": "sed‿a perículis kúnktis líbera nos sémper, Vírdjo glorióza‿et benedíkta."
+        "pr": "sed‿a pe-RÍ-cu-lis KÚNK-tis LÍ-be-ra nos SÊM-per, VÍR-djo glo-ri-Ó-za‿et be-ne-DÍK-ta."
       },
       {
         "pt": "Amém.",
         "la": "Amen.",
-        "pr": "Ámen.",
+        "pr": "Á-men.",
         "vr": "R"
       }
     ]
@@ -3885,7 +3885,7 @@ const ORACOES = [
       {
         "pt": "Sou todo vosso, e tudo o que é meu é vosso.",
         "la": "Tuus totus ego sum, et omnia mea tua sunt.",
-        "pr": "Túus tótus‿égo sum, et‿ómnia méa túa sunt."
+        "pr": "TÚ-us TÓ-tus‿É-go sum, et‿ÔM-ni-a MÉ-a TÚ-a sunt."
       }
     ]
   }
