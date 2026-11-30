@@ -3950,5 +3950,113 @@ const ORACOES = [
         "vr": "R"
       }
     ]
+  },
+  {
+    "id": "terco-sagrado-coracao",
+    "titulo": "Terço do Sagrado Coração de Jesus",
+    "tituloLatim": "Corona Sacratissimi Cordis Iesu",
+    "nota": "O latim da oração das dezenas e da jaculatória é tradução do português.",
+    "dezena": [
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Lembrai-vos, ó misericordiosíssimo Jesus, que sois Pai, bondosíssimo e cheio de ternura para com os vossos filhos.",
+        "la": "Memento, o misericordissime Iesu, te Patrem esse benignissimum et erga filios tuos tenerrimum.",
+        "pr": "me-MÊN-to, o mi-ze-ri-kor-DÍS-si-me IÉ-zu, te PÁ-trem ÉS-se be-ni-NHÍS-si-mum et ÉR-ga FÍ-li-os TÚ-os te-NÉR-ri-mum."
+      },
+      {
+        "pt": "Certo de vosso infinito amor, entrego-me ao Vosso coração, com alegria e doce confiança em minhas súplicas, segundo vossas palavras:",
+        "la": "Infiniti amoris tui certus, Cordi tuo me trado, cum gaudio et dulci fiducia in precibus meis, secundum verba tua:",
+        "pr": "in-fi-NÍ-ti a-MÓ-ris TÚ-i TCHÉR-tus, KÓR-di TÚ-o me TRÁ-do, kum GÁU-di-o‿et DÚL-tchi fi-DÚ-tchi-a‿in PRÉ-tchi-bus MÉ-is, se-KÚN-dum VÉR-ba TÚ-a:"
+      },
+      {
+        "pt": "“Pedi e recebereis. Buscai e achareis. Batei e abrir-se-vos-á.”",
+        "la": "“Petite, et accipietis; quaerite, et invenietis; pulsate, et aperietur vobis.”",
+        "pr": "PÉ-ti-te, et at-tchi-pi-É-tis; KUÉ-ri-te, et in-ve-ni-É-tis; pul-SÁ-te, et a-pe-ri-É-tur VÓ-bis."
+      },
+      {
+        "pt": "Eu bato, procuro e peço esta graça que me é tão necessária:",
+        "la": "Ego pulso, quaero et peto hanc gratiam mihi tam necessariam:",
+        "pr": "É-go PÚL-so, KUÉ-ro‿et PÉ-to ank GRÁ-tsi-am MÍ-ki tam ne-tches-SÁ-ri-am:"
+      },
+      {
+        "rubrica": "(pedir a graça)",
+        "vezes": true
+      },
+      {
+        "pt": "Tudo para maior glória de Deus e bem de vossos filhos. Amém.",
+        "la": "Omnia ad maiorem Dei gloriam et filiorum tuorum bonum. Amen.",
+        "pr": "ÔM-ni-a ad ma-IÓ-rem DÉ-i GLÓ-ri-am et fi-li-Ó-rum tu-Ó-rum BÓ-num. Á-men."
+      },
+      {
+        "rotulo": "Jaculatória"
+      },
+      {
+        "pt": "Sagrado Coração de Jesus, eu confio em vós.",
+        "la": "Sacratissimum Cor Iesu, in te confido.",
+        "pr": "sa-kra-TÍS-si-mum kor IÉ-zu, in te kon-FÍ-do."
+      },
+      {
+        "rubrica": "(10 vezes)",
+        "vezes": true
+      },
+      {
+        "incluir": "gloria"
+      }
+    ],
+    "versos": [
+      {
+        "secao": "Início",
+        "secaoLatim": "Initium"
+      },
+      {
+        "incluir": "sinal-da-cruz"
+      },
+      {
+        "incluir": "credo"
+      },
+      {
+        "incluir": "pai-nosso"
+      },
+      {
+        "incluir": "ave-maria",
+        "vezes": "3 vezes"
+      },
+      {
+        "incluir": "gloria"
+      },
+      {
+        "secao": "Dezenas",
+        "secaoLatim": "Decades"
+      },
+      {
+        "misterio": "",
+        "ordem": "1ª dezena"
+      },
+      {
+        "misterio": "",
+        "ordem": "2ª dezena"
+      },
+      {
+        "misterio": "",
+        "ordem": "3ª dezena"
+      },
+      {
+        "misterio": "",
+        "ordem": "4ª dezena"
+      },
+      {
+        "misterio": "",
+        "ordem": "5ª dezena"
+      },
+      {
+        "secao": "Encerramento",
+        "secaoLatim": "Conclusio"
+      },
+      {
+        "incluir": "salve-rainha"
+      }
+    ]
   }
 ];
