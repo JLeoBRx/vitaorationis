@@ -1329,12 +1329,12 @@ const ORACOES = [
         "rubrica": "Hino"
       },
       {
-        "pt": "Deus vos salve,\nVirgem Senhora do mundo,\nrainha dos céus,\ne das virgens, Virgem.",
+        "pt": "Deus vos salve,\nVirgem Senhora do mundo,\nrainha dos céus,\ne das virgens, Virgem.\n\nEstrela da manhã,",
         "la": "Salve, mundi Domina,\ncaelorum Regina:\nSalve, Virgo virginum,\nstella matutina.",
         "pr": "Sálve, múndi Dómina,\ntchelórum Redjína:\nSálve, Vírdjo vírdjinum,\nstélla matutína."
       },
       {
-        "pt": "Estrela da manhã,\nDeus vos salve,\ncheia de graça divina,\nformosa e louçã.\n\nDai pressa, Senhora,\nem favor do mundo,\npois vos reconhece\ncomo defensora.",
+        "pt": "Deus vos salve,\ncheia de graça divina,\nformosa e louçã.\n\nDai pressa, Senhora,\nem favor do mundo,\npois vos reconhece\ncomo defensora.",
         "la": "Salve, plena gratia,\nclara luce divina.\nMundi in auxilium,\nDomina, festina.",
         "pr": "Sálve, pléna grátsia,\nklára lútche divína.\nMúndi‿in‿auksílium,\nDómina, festína."
       },
@@ -1463,12 +1463,12 @@ const ORACOES = [
         "rubrica": "Hino"
       },
       {
-        "pt": "Deus vos salve, mesa\npara Deus ornada,\ncoluna sagrada,\nde grande firmeza.\n\nCasa dedicada\na Deus sempiterno,\nsempre preservada,\nVirgem, do pecado.",
+        "pt": "Deus vos salve, mesa\npara Deus ornada,\ncoluna sagrada,\nde grande firmeza.\n\nCasa dedicada\na Deus sempiterno,",
         "la": "Salve, Virgo sapiens,\ndomus Deo dicata,\ncolumna septemplici\nmensaque exornata.",
         "pr": "Sálve, Vírdjo sápiens,\ndómus Déo dikáta,\nkolúmna septémplitchi\nménsakue‿eksornáta."
       },
       {
-        "pt": "Antes que nascida\nfostes, Virgem santa,\nno ventre ditoso\nde Ana concebida.",
+        "pt": "Sempre preservada,\nVirgem, do pecado.\n\nAntes que nascida\nfostes, Virgem santa,\nno ventre ditoso\nde Ana concebida.",
         "la": "Ab omni contagio\nmundi praeservata.\nSemper sancta in utero\nmatris, ex qua nata.",
         "pr": "Ab‿ómni kontádjio\nmúndi prezerváta.\nSémper sánkta‿in‿útero\nmátris, eks kua náta."
       },
@@ -1597,14 +1597,9 @@ const ORACOES = [
         "rubrica": "Hino"
       },
       {
-        "pt": "Deus vos salve, trono\ndo grão Salomão,\narca do concerto,\nvelo de Gedeão!",
-        "la": "Salve, arca foederis,\nthronus Salomonis,\narcus pulcher aetheris,\nrubus visionis.",
-        "pr": "Sálve, árka féderis,\ntrónus Salomónis,\nárkus púlker éteris,\nrúbus viziónis."
-      },
-      {
-        "pt": "Íris do céu clara,\nsarça da visão,\nfavo de Sansão,\nflorescente vara,",
-        "la": "Virga frondens germinis,\nvellus Gedeonis,\nporta clausa numinis,\nfavusque Samsonis.",
-        "pr": "Vírga fróndens djérminis,\nvéllus Djedeónis,\npórta kláusa núminis,\nfavúskue Samsónis."
+        "pt": "Deus vos salve, trono\ndo grão Salomão,\narca do concerto,\nvelo de Gedeão!\n\nÍris do céu clara,\nsarça da visão,\nfavo de Sansão,\nflorescente vara,",
+        "la": "Salve, arca foederis,\nthronus Salomonis,\narcus pulcher aetheris,\nrubus visionis.\n\nVirga frondens germinis,\nvellus Gedeonis,\nporta clausa numinis,\nfavusque Samsonis.",
+        "pr": "Sálve, árka féderis,\ntrónus Salomónis,\nárkus púlker éteris,\nrúbus viziónis.\n\nVírga fróndens djérminis,\nvéllus Djedeónis,\npórta kláusa núminis,\nfavúskue Samsónis."
       },
       {
         "pt": "a qual escolheu\npara ser mãe sua,\ne de vós nasceu\no Filho de Deus.\n\nAssim vos livrou\nda culpa original;\nde nenhum pecado\nhá em vós sinal.",
@@ -1731,14 +1726,9 @@ const ORACOES = [
         "pr": "Sálve, Vírdjo puérpera,\ntémplum Trinitátis,\nandjelórum gáudium,\ntchélla puritátis."
       },
       {
-        "pt": "Que alegrais os tristes\ncom vossa clemência,\nhorto de deleites,\npalma de paciência.",
-        "la": "Solamen moerentium,\nhortus voluptatis,\npalma patientiae,\ncedrus castitatis.",
-        "pr": "Solámen meréntsium,\nórtus voluptátis,\npálma patsiéntsie,\ntchédrus kastitátis."
-      },
-      {
-        "pt": "Sois terra bendita\ne sacerdotal.\nSois da castidade\nsímbolo real.",
-        "la": "Terra es benedicta\net sacerdotalis,\nsancta et immunis\nculpae originalis.",
-        "pr": "Térra‿es benedíkta\net satcherdotális,\nsánkta‿et immúnis\nkúlpe oridjinális."
+        "pt": "Que alegrais os tristes\ncom vossa clemência,\nhorto de deleites,\npalma de paciência.\n\nSois terra bendita\ne sacerdotal.\nSois da castidade\nsímbolo real.",
+        "la": "Solamen moerentium,\nhortus voluptatis,\npalma patientiae,\ncedrus castitatis.\n\nTerra es benedicta\net sacerdotalis,\nsancta et immunis\nculpae originalis.",
+        "pr": "Solámen meréntsium,\nórtus voluptátis,\npálma patsiéntsie,\ntchédrus kastitátis.\n\nTérra‿es benedíkta\net satcherdotális,\nsánkta‿et immúnis\nkúlpe oridjinális."
       },
       {
         "pt": "Cidade do Altíssimo,\nporta oriental,\nsois a mesma graça,\nVirgem singular.",
@@ -2150,14 +2140,9 @@ const ORACOES = [
         "pr": "Súper ómnes ándjelos\npúra, immakuláta,\nátkue‿ad rédjis déksteram\nstans véste deauráta."
       },
       {
-        "pt": "Por vós, Mãe da graça,\nmereçamos ver\na Deus nas alturas\ncom todo prazer.\n\nPois sois esperança\ndos pobres errantes,\ne seguro porto\ndos navegantes.",
-        "la": "Per te, Mater gratiae,\ndulcis spes reorum,\nfulgens stella maris,\nportus naufragorum.",
-        "pr": "Per te, Máter grátsie,\ndúltchis spes reórum,\nfúldjens stélla máris,\npórtus naufragórum."
-      },
-      {
-        "pt": "Estrela do mar\ne saúde certa,\ne porta que estais\npara o céu aberta.",
-        "la": "Patens caeli ianua,\nsalus infirmorum,\nvideamus Regem\nin aula sanctorum.\nAmen.",
-        "pr": "Pátens tchéli iánua,\nsálus infirmórum,\nvideámus Rédjem\nin‿áula sanktórum.\nÁmen."
+        "pt": "Por vós, Mãe da graça,\nmereçamos ver\na Deus nas alturas\ncom todo prazer.\n\nPois sois esperança\ndos pobres errantes,\ne seguro porto\ndos navegantes.\n\nEstrela do mar\ne saúde certa,\ne porta que estais\npara o céu aberta.",
+        "la": "Per te, Mater gratiae,\ndulcis spes reorum,\nfulgens stella maris,\nportus naufragorum.\n\nPatens caeli ianua,\nsalus infirmorum,\nvideamus Regem\nin aula sanctorum.\nAmen.",
+        "pr": "Per te, Máter grátsie,\ndúltchis spes reórum,\nfúldjens stélla máris,\npórtus naufragórum.\n\nPátens tchéli iánua,\nsálus infirmórum,\nvideámus Rédjem\nin‿áula sanktórum.\nÁmen."
       },
       {
         "pt": "É óleo derramado,\nVirgem, vosso nome,",
