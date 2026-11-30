@@ -225,8 +225,26 @@
   document.getElementById("maior").onclick = () => { tam = Math.min(2, +(tam + .1).toFixed(2)); aplicaTam(); };
   aplicaTam();
 
+  /* ---------- versão (aparece no rodapé) ---------- */
+  const VERSAO_SITE = "37";
+  const elVersao = document.getElementById("versao");
+  if (elVersao) elVersao.textContent = "versão " + VERSAO_SITE;
+
   /* ---------- modo offline ---------- */
   if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+    const tinhaControle = !!navigator.serviceWorker.controller;
+    let recarregou = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (tinhaControle && !recarregou) { recarregou = true; location.reload(); }
+    });
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" })
+        .then(r => r.update()).catch(() => {});
+    });
+    // ao voltar para o app (celular), procura atualização
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible")
+        navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {});
+    });
   }
 })();

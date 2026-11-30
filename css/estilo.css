@@ -266,6 +266,8 @@ main {
 .como-ler .atencao { background: rgba(224, 87, 74, .08); border-left: 3px solid var(--pronuncia); }
 
 /* ---------- rodapé ---------- */
+.rodape { flex-wrap: wrap; }
+.versao { flex-basis: 100%; text-align: center; opacity: .6; font-size: .9em; }
 .rodape {
   display: flex;
   justify-content: center;

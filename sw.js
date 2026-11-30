@@ -1,6 +1,6 @@
 // Ao mudar qualquer arquivo do site, aumente a versão abaixo
 // para que o aplicativo instalado baixe a atualização.
-const VERSAO = "vita-orationis-v36";
+const VERSAO = "vita-orationis-v37";
 
 const ARQUIVOS = [
   "./",
@@ -34,7 +34,9 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request.mode === "navigate"
+      ? new Request(e.request.url, { cache: "no-cache", credentials: "same-origin" })
+      : new Request(e.request, { cache: "no-cache" }))
       .then(r => {
         const copia = r.clone();
         caches.open(VERSAO).then(c => c.put(e.request, copia));
