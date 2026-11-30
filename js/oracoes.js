@@ -4058,5 +4058,789 @@ const ORACOES = [
         "incluir": "salve-rainha"
       }
     ]
+  },
+  {
+    "id": "oficio-almas",
+    "titulo": "Ofício das Benditas Almas do Purgatório",
+    "tituloLatim": "Officium pro Animabus in Purgatorio",
+    "nota": "Devoção particular pelos fiéis defuntos. O latim é tradução do português.",
+    "versos": [
+      {
+        "texto": "Intenção: oferecer esta oração em sufrágio pelas almas dos fiéis defuntos, especialmente por aquelas que mais necessitam de nossas orações, pelas almas esquecidas e por aquelas por quem ninguém reza."
+      },
+      {
+        "texto": "Nota: este é um exercício de piedade popular, não uma celebração oficial da Liturgia das Horas. As referências ao fogo e aos tormentos devem ser compreendidas no contexto da linguagem devocional tradicional, e não como definições literais do ensinamento da Igreja."
+      },
+      {
+        "secao": "Matinas",
+        "secaoLatim": "Ad Matutinum"
+      },
+      {
+        "pt": "Abrirei meus lábios\nEm tristes assuntos,\nPara sufragar\nAos fiéis defuntos.",
+        "la": "Aperiam labia mea\nde rebus lugubribus,\nut suffragari valeam\nfidelibus defunctis.",
+        "pr": "a-PÉ-ri-am LÁ-bi-a MÉ-a\nde RÉ-bus lu-GÚ-bri-bus,\nut suf-fra-GÁ-ri VÁ-le-am\nfi-DÉ-li-bus de-FÚNK-tis."
+      },
+      {
+        "pt": "Sede em meu favor,\nSalvador do mundo,\nE das almas santas,\nDo lago profundo.",
+        "la": "Esto mihi propitius,\nSalvator mundi,\net animabus sanctis\nde lacu profundo.",
+        "pr": "ÉS-to MÍ-ki pro-PÍ-tsi-us,\nsal-VÁ-tor MÚN-di,\net a-ni-MÁ-bus SÁNK-tis\nde LÁ-ku pro-FÚN-do."
+      },
+      {
+        "pt": "Nós vos pedimos\nPronta salvação,\nPreferindo aquelas\nDa nossa atenção.",
+        "la": "Petimus a te\npromptam salutem,\npraesertim illis\nquae curae nobis sunt.",
+        "pr": "PÉ-ti-mus a te\nPRÔMP-tam sa-LÚ-tem,\npre-ZÉR-tim ÍL-lis\nkue KÚ-re NÓ-bis sunt."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nElas já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\niam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\niam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "rotulo": "Hino"
+      },
+      {
+        "pt": "Deus vos salve, Cristo\nEm vossa Paixão,\nRedentor das almas\nDos filhos de Adão.",
+        "la": "Salve, Christe,\nin tua Passione,\nRedemptor animarum\nfiliorum Adae.",
+        "pr": "SÁL-ve, KRÍS-te,\nin TÚ-a pas-si-Ó-ne,\nre-DÊMP-tor a-ni-MÁ-rum\nfi-li-Ó-rum Á-de."
+      },
+      {
+        "pt": "Por tal benefício\nPúblico e notório,\nSocorrei as almas\nLá no Purgatório.",
+        "la": "Per tantum beneficium,\npublicum et notum,\nsubveni animabus\nquae sunt in Purgatorio.",
+        "pr": "per TÁN-tum be-ne-FÍ-tchi-um,\nPÚ-bli-kum et NÓ-tum,\nSÚB-ve-ni a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "pt": "Não entreis com elas,\nSenhor, em juízo,\nPara que não tenham\nTotal prejuízo.",
+        "la": "Ne intres cum illis,\nDomine, in iudicium,\nne patiantur\nplenum detrimentum.",
+        "pr": "ne ÍN-tres kum ÍL-lis,\nDÓ-mi-ne, in iu-DÍ-tchi-um,\nne PÁ-tsi-an-tur\nPLÉ-num de-tri-MÊN-tum."
+      },
+      {
+        "pt": "Porque na presença\nDo Crucificado,\nNenhum dos viventes\nÉ justificado.",
+        "la": "Quia in conspectu\nCrucifixi\nnemo viventium\niustificatur.",
+        "pr": "KUÍ-a in kons-PÉK-tu\nkru-tchi-FÍK-si\nNÉ-mo vi-VÊN-tsi-um\nius-ti-fi-KÁ-tur."
+      },
+      {
+        "pt": "Pelo sacrifício\nDa Sagrada Missa,\nNão useis com elas\nDa vossa justiça.",
+        "la": "Per sacrificium\nsacrae Missae\nne utaris cum illis\niustitia tua.",
+        "pr": "per sa-kri-FÍ-tchi-um\nSÁ-kre MÍS-se\nne Ú-ta-ris kum ÍL-lis\nius-TÍ-tsi-a TÚ-a."
+      },
+      {
+        "pt": "Com as tristes almas,\nMeu Senhor, usai\nDas misericórdias\nDe Deus, vosso Pai.",
+        "la": "Cum animabus tristibus,\nDomine mi, utere\nmisericordiis\nDei Patris tui.",
+        "pr": "kum a-ni-MÁ-bus TRÍS-ti-bus,\nDÓ-mi-ne mi, Ú-te-re\nmi-ze-ri-KÓR-di-is\nDÉ-i PÁ-tris TÚ-i."
+      },
+      {
+        "pt": "Vós sois o Cordeiro\nTodo ensanguentado,\nPara o bem das almas\nTão sacrificado.",
+        "la": "Tu es Agnus\ntotus cruentatus,\npro bono animarum\ntam immolatus.",
+        "pr": "tu es Á-nhus\nTÓ-tus kru-en-TÁ-tus,\npro BÓ-no a-ni-MÁ-rum\ntam im-mo-LÁ-tus."
+      },
+      {
+        "pt": "Supra o vosso Sangue,\nPrecioso e Santo,\nO dever das almas,\nQue padecem tanto.",
+        "la": "Suppleat Sanguis tuus,\npretiosus et sanctus,\ndebitum animarum\nquae tantum patiuntur.",
+        "pr": "SÚP-ple-at SÁN-güis TÚ-us,\npre-tsi-Ó-zus et SÁNK-tus,\nDÉ-bi-tum a-ni-MÁ-rum\nkue TÁN-tum pa-tsi-ÚN-tur."
+      },
+      {
+        "pt": "Peçamos a Deus\nA eterna luz,\nPara os que já dormem\nEm Cristo Jesus.",
+        "la": "Rogemus Deum\nlucem aeternam\npro iis qui dormiunt\nin Christo Iesu.",
+        "pr": "ro-DJÉ-mus DÉ-um\nLÚ-tchem e-TÉR-nam\npro Í-is kui DÓR-mi-unt\nin KRÍS-to IÉ-zu."
+      },
+      {
+        "pt": "Ouvi, meu bom Deus,\nO deprecatório,\nEm favor das almas\nLá no Purgatório.",
+        "la": "Audi, bone Deus mi,\nhanc deprecationem\npro animabus\nquae sunt in Purgatorio.",
+        "pr": "ÁU-di, BÓ-ne DÉ-us mi,\nank de-pre-ka-tsi-Ó-nem\npro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria…"
+      },
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Onipotente e misericordioso Deus e Senhor nosso, supremo dominador dos vivos e dos mortos,",
+        "la": "Omnipotens et misericors Deus et Domine noster, supreme dominator vivorum et mortuorum,",
+        "pr": "om-NÍ-po-tens et mi-ZÉ-ri-kors DÉ-us et DÓ-mi-ne NÓS-ter, su-PRÉ-me do-mi-NÁ-tor vi-VÓ-rum et mor-tu-Ó-rum,"
+      },
+      {
+        "pt": "pelos merecimentos infinitos do vosso Unigênito Filho, e também pelos grandes merecimentos da sempre Virgem Maria, sua Mãe, e por todos os merecimentos dos bem-aventurados,",
+        "la": "per infinita merita Unigeniti Filii tui, et per magna merita semper Virginis Mariae, Matris eius, et per omnia merita beatorum,",
+        "pr": "per in-fi-NÍ-ta MÉ-ri-ta u-ni-DJÉ-ni-ti FÍ-li-i TÚ-i, et per MÁ-nha MÉ-ri-ta SÊM-per VÍR-dji-nis ma-RÍ-e, MÁ-tris É-ius, et per ÔM-ni-a MÉ-ri-ta be-a-TÓ-rum,"
+      },
+      {
+        "pt": "concedei propício o perdão das penas que merecem as almas dos fiéis defuntos, pelas quais fazemos estas preces,",
+        "la": "concede propitius veniam poenarum quas merent animae fidelium defunctorum, pro quibus has preces fundimus,",
+        "pr": "kon-TCHÉ-de pro-PÍ-tsi-us VÉ-ni-am pe-NÁ-rum kuas MÉ-rent Á-ni-me fi-DÉ-li-um de-funk-TÓ-rum, pro KUÍ-bus as PRÉ-tches FÚN-di-mus,"
+      },
+      {
+        "pt": "para que, purificadas e acolhidas em vossa misericórdia, possam gozar da eterna glória, por todos os séculos dos séculos. Amém.",
+        "la": "ut, purgatae et in misericordia tua susceptae, aeterna gloria frui valeant, per omnia saecula saeculorum. Amen.",
+        "pr": "ut, pur-GÁ-te et in mi-ze-ri-KÓR-di-a TÚ-a su-SHÉP-te, e-TÉR-na GLÓ-ri-a FRÚ-i VÁ-le-ant, per ÔM-ni-a SÉ-ku-la se-ku-LÓ-rum. Á-men."
+      },
+      {
+        "secao": "Prima (Laudes)",
+        "secaoLatim": "Ad Primam"
+      },
+      {
+        "pt": "Sede em meu favor,\nSalvador do mundo,\nE das almas santas,\nDo lago profundo.",
+        "la": "Esto mihi propitius,\nSalvator mundi,\net animabus sanctis\nde lacu profundo.",
+        "pr": "ÉS-to MÍ-ki pro-PÍ-tsi-us,\nsal-VÁ-tor MÚN-di,\net a-ni-MÁ-bus SÁNK-tis\nde LÁ-ku pro-FÚN-do."
+      },
+      {
+        "pt": "Nós vos pedimos\nPronta salvação,\nPreferindo aquelas\nDa nossa atenção.",
+        "la": "Petimus a te\npromptam salutem,\npraesertim illis\nquae curae nobis sunt.",
+        "pr": "PÉ-ti-mus a te\nPRÔMP-tam sa-LÚ-tem,\npre-ZÉR-tim ÍL-lis\nkue KÚ-re NÓ-bis sunt."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nElas já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\niam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\niam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "rotulo": "Hino"
+      },
+      {
+        "pt": "Deus vos salve, Excelso\nSenhor compassivo,\nDas almas que penam\nEntre o fogo vivo.",
+        "la": "Salve, excelse\nDomine misericors\nanimarum quae puniuntur\nin igne vivo.",
+        "pr": "SÁL-ve, eks-TCHÉL-se\nDÓ-mi-ne mi-ZÉ-ri-kors\na-ni-MÁ-rum kue pu-ni-ÚN-tur\nin Í-nhe VÍ-vo."
+      },
+      {
+        "pt": "Segundo Batismo,\nLhes dai, meu Senhor,\nBatismo de fogo\nPurificador.",
+        "la": "Secundum baptisma\nda eis, Domine mi,\nbaptisma ignis\npurificantis.",
+        "pr": "se-KÚN-dum bap-TÍS-ma\nda É-is, DÓ-mi-ne mi,\nbap-TÍS-ma Í-nhis\npu-ri-fi-KÁN-tis."
+      },
+      {
+        "pt": "Como em Babilônia\nOs três inocentes,\nSó de vós se lembram\nNas chamas ardentes.",
+        "la": "Sicut in Babylone\ntres innocentes,\ntui solius memores sunt\nin flammis ardentibus.",
+        "pr": "SÍ-kut in ba-bi-LÓ-ne\ntres in-no-TCHÊN-tes,\nTÚ-i so-LÍ-us MÉ-mo-res sunt\nin FLÁM-mis ar-DÊN-ti-bus."
+      },
+      {
+        "pt": "Só a vossa clemência\nAs pode remir\nDo fogo que arde\nSem as consumir.",
+        "la": "Sola clementia tua\neas potest redimere\nab igne qui ardet\nnec eas consumit.",
+        "pr": "SÓ-la kle-MÊN-tsi-a TÚ-a\nÉ-as PÓ-test re-DÍ-me-re\nab Í-nhe kui ÁR-det\nnek É-as kon-SÚ-mit."
+      },
+      {
+        "pt": "Fogo que formastes\nCom tais predicados\nPara expiação\nDos nossos pecados.",
+        "la": "Ignis quem formasti\ntalibus virtutibus\nad expiationem\npeccatorum nostrorum.",
+        "pr": "Í-nhis kuem for-MÁS-ti\nTÁ-li-bus vir-TÚ-ti-bus\nad eks-pi-a-tsi-Ó-nem\npek-ka-TÓ-rum nos-TRÓ-rum."
+      },
+      {
+        "pt": "Muito mais ativo\nQue o calor do sol,\nPior que uma frágua,\nQue um vivo crisol.",
+        "la": "Multo acrior\nquam calor solis,\npeior quam fornax,\nquam ardens crucibulum.",
+        "pr": "MÚL-to Á-kri-or\nkuam KÁ-lor SÓ-lis,\nPÉ-ior kuam FÓR-naks,\nkuam ÁR-dens kru-TCHÍ-bu-lum."
+      },
+      {
+        "pt": "Supra o vosso Sangue,\nQue é tão meritório,\nO dever das almas\nLá no Purgatório.",
+        "la": "Suppleat Sanguis tuus,\nqui tam meritorius est,\ndebitum animarum\nquae sunt in Purgatorio.",
+        "pr": "SÚP-ple-at SÁN-güis TÚ-us,\nkui tam me-ri-TÓ-ri-us est,\nDÉ-bi-tum a-ni-MÁ-rum\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "pt": "Aplacai das chamas\nTambém o calor,\nDaquele tremendo\nFogo expiador.",
+        "la": "Mitiga flammarum\netiam ardorem\nillius tremendi\nignis expiantis.",
+        "pr": "MÍ-ti-ga flam-MÁ-rum\nÉ-tsi-am ar-DÓ-rem\nil-LÍ-us tre-MÊN-di\nÍ-nhis eks-pi-ÁN-tis."
+      },
+      {
+        "pt": "Peçamos a Deus\nA eterna luz,\nPara os que já dormem\nEm Cristo Jesus.",
+        "la": "Rogemus Deum\nlucem aeternam\npro iis qui dormiunt\nin Christo Iesu.",
+        "pr": "ro-DJÉ-mus DÉ-um\nLÚ-tchem e-TÉR-nam\npro Í-is kui DÓR-mi-unt\nin KRÍS-to IÉ-zu."
+      },
+      {
+        "pt": "Ouvi, meu bom Deus,\nO deprecatório,\nEm favor das almas\nLá no Purgatório.",
+        "la": "Audi, bone Deus mi,\nhanc deprecationem\npro animabus\nquae sunt in Purgatorio.",
+        "pr": "ÁU-di, BÓ-ne DÉ-us mi,\nank de-pre-ka-tsi-Ó-nem\npro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria…"
+      },
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Onipotente e misericordioso Deus e Senhor nosso, supremo dominador dos vivos e dos mortos,",
+        "la": "Omnipotens et misericors Deus et Domine noster, supreme dominator vivorum et mortuorum,",
+        "pr": "om-NÍ-po-tens et mi-ZÉ-ri-kors DÉ-us et DÓ-mi-ne NÓS-ter, su-PRÉ-me do-mi-NÁ-tor vi-VÓ-rum et mor-tu-Ó-rum,"
+      },
+      {
+        "pt": "pelos merecimentos infinitos do vosso Unigênito Filho, e também pelos grandes merecimentos da sempre Virgem Maria, sua Mãe, e por todos os merecimentos dos bem-aventurados,",
+        "la": "per infinita merita Unigeniti Filii tui, et per magna merita semper Virginis Mariae, Matris eius, et per omnia merita beatorum,",
+        "pr": "per in-fi-NÍ-ta MÉ-ri-ta u-ni-DJÉ-ni-ti FÍ-li-i TÚ-i, et per MÁ-nha MÉ-ri-ta SÊM-per VÍR-dji-nis ma-RÍ-e, MÁ-tris É-ius, et per ÔM-ni-a MÉ-ri-ta be-a-TÓ-rum,"
+      },
+      {
+        "pt": "concedei propício o perdão das penas que merecem as almas dos fiéis defuntos, pelas quais fazemos estas preces,",
+        "la": "concede propitius veniam poenarum quas merent animae fidelium defunctorum, pro quibus has preces fundimus,",
+        "pr": "kon-TCHÉ-de pro-PÍ-tsi-us VÉ-ni-am pe-NÁ-rum kuas MÉ-rent Á-ni-me fi-DÉ-li-um de-funk-TÓ-rum, pro KUÍ-bus as PRÉ-tches FÚN-di-mus,"
+      },
+      {
+        "pt": "para que, purificadas e acolhidas em vossa misericórdia, possam gozar da eterna glória, por todos os séculos dos séculos. Amém.",
+        "la": "ut, purgatae et in misericordia tua susceptae, aeterna gloria frui valeant, per omnia saecula saeculorum. Amen.",
+        "pr": "ut, pur-GÁ-te et in mi-ze-ri-KÓR-di-a TÚ-a su-SHÉP-te, e-TÉR-na GLÓ-ri-a FRÚ-i VÁ-le-ant, per ÔM-ni-a SÉ-ku-la se-ku-LÓ-rum. Á-men."
+      },
+      {
+        "secao": "Terça",
+        "secaoLatim": "Ad Tertiam"
+      },
+      {
+        "pt": "Sede em meu favor,\nSalvador do mundo,\nE das almas santas,\nDo lago profundo.",
+        "la": "Esto mihi propitius,\nSalvator mundi,\net animabus sanctis\nde lacu profundo.",
+        "pr": "ÉS-to MÍ-ki pro-PÍ-tsi-us,\nsal-VÁ-tor MÚN-di,\net a-ni-MÁ-bus SÁNK-tis\nde LÁ-ku pro-FÚN-do."
+      },
+      {
+        "pt": "Nós vos pedimos\nPronta salvação,\nPreferindo aquelas\nDa nossa atenção.",
+        "la": "Petimus a te\npromptam salutem,\npraesertim illis\nquae curae nobis sunt.",
+        "pr": "PÉ-ti-mus a te\nPRÔMP-tam sa-LÚ-tem,\npre-ZÉR-tim ÍL-lis\nkue KÚ-re NÓ-bis sunt."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nElas já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\niam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\niam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "rotulo": "Hino"
+      },
+      {
+        "pt": "Deus vos salve, Pai\nDe misericórdia,\nOnde resplandece\nA paz e a concórdia.",
+        "la": "Salve, Pater\nmisericordiae,\nin quo resplendet\npax et concordia.",
+        "pr": "SÁL-ve, PÁ-ter\nmi-ze-ri-KÓR-di-e,\nin kuo res-PLÊN-det\npaks et kon-KÓR-di-a."
+      },
+      {
+        "pt": "Por tal excelência\nQue em vós adoramos,\nSocorrei as almas,\nPor quem suplicamos.",
+        "la": "Per tantam excellentiam\nquam in te adoramus,\nsubveni animabus\npro quibus supplicamus.",
+        "pr": "per TÁN-tam eks-tchel-LÊN-tsi-am\nkuam in te a-do-RÁ-mus,\nSÚB-ve-ni a-ni-MÁ-bus\npro KUÍ-bus sup-pli-KÁ-mus."
+      },
+      {
+        "pt": "Tão aferrolhadas,\nComo Manassés,\nMover não podem\nSuas mãos nem pés.",
+        "la": "Tam vinctae,\nsicut Manasses,\nmovere non possunt\nmanus neque pedes.",
+        "pr": "tam VÍNK-te,\nSÍ-kut ma-NÁS-ses,\nmo-VÉ-re non PÓS-sunt\nMÁ-nus NÉ-kue PÉ-des."
+      },
+      {
+        "pt": "Privadas de verem\nAo grande Adonai,\nSeu eterno Rei,\nSeu divino Pai.",
+        "la": "Privatae visione\nmagni Adonai,\nRegis sui aeterni,\nPatris sui divini.",
+        "pr": "pri-VÁ-te vi-zi-Ó-ne\nMÁ-nhi a-do-NÁ-i,\nRÉ-djis SÚ-i e-TÉR-ni,\nPÁ-tris SÚ-i di-VÍ-ni."
+      },
+      {
+        "pt": "Mais penalizadas\nDo que Absalão,\nPor já não gozarem\nDe Deus a visão.",
+        "la": "Magis afflictae\nquam Absalom,\nquia nondum fruuntur\nDei visione.",
+        "pr": "MÁ-djis af-FLÍK-te\nkuam ÁB-sa-lom,\nKUÍ-a NÔN-dum fru-ÚN-tur\nDÉ-i vi-zi-Ó-ne."
+      },
+      {
+        "pt": "Como o Santo Jó,\nTão amargamente\nLágrimas derramam\nPara Deus somente.",
+        "la": "Sicut sanctus Iob,\ntam amare\nlacrimas fundunt\nad Deum solum.",
+        "pr": "SÍ-kut SÁNK-tus iob,\ntam a-MÁ-re\nLÁ-kri-mas FÚN-dunt\nad DÉ-um SÓ-lum."
+      },
+      {
+        "pt": "Qual o Rei Profeta,\nSeus olhos aflitos\nEstão já enfermos\nPor falta de espírito.",
+        "la": "Sicut Rex Propheta,\noculi earum afflicti\niam languent\nprae defectu spiritus.",
+        "pr": "SÍ-kut reks pro-FÉ-ta,\nÓ-ku-li e-Á-rum af-FLÍK-ti\niam LÁN-güent\npre de-FÉK-tu SPÍ-ri-tus."
+      },
+      {
+        "pt": "Médico divino,\nSó vossa virtude\nPode dar às almas\nEterna saúde.",
+        "la": "Medice divine,\nsola virtus tua\npotest animabus dare\naeternam salutem.",
+        "pr": "MÉ-di-tche di-VÍ-ne,\nSÓ-la VÍR-tus TÚ-a\nPÓ-test a-ni-MÁ-bus DÁ-re\ne-TÉR-nam sa-LÚ-tem."
+      },
+      {
+        "pt": "Peçamos a Deus\nA eterna luz,\nPara os que já dormem\nEm Cristo Jesus.",
+        "la": "Rogemus Deum\nlucem aeternam\npro iis qui dormiunt\nin Christo Iesu.",
+        "pr": "ro-DJÉ-mus DÉ-um\nLÚ-tchem e-TÉR-nam\npro Í-is kui DÓR-mi-unt\nin KRÍS-to IÉ-zu."
+      },
+      {
+        "pt": "Ouvi, meu bom Deus,\nO deprecatório,\nEm favor das almas\nLá no Purgatório.",
+        "la": "Audi, bone Deus mi,\nhanc deprecationem\npro animabus\nquae sunt in Purgatorio.",
+        "pr": "ÁU-di, BÓ-ne DÉ-us mi,\nank de-pre-ka-tsi-Ó-nem\npro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria…"
+      },
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Onipotente e misericordioso Deus e Senhor nosso, supremo dominador dos vivos e dos mortos,",
+        "la": "Omnipotens et misericors Deus et Domine noster, supreme dominator vivorum et mortuorum,",
+        "pr": "om-NÍ-po-tens et mi-ZÉ-ri-kors DÉ-us et DÓ-mi-ne NÓS-ter, su-PRÉ-me do-mi-NÁ-tor vi-VÓ-rum et mor-tu-Ó-rum,"
+      },
+      {
+        "pt": "pelos merecimentos infinitos do vosso Unigênito Filho, e também pelos grandes merecimentos da sempre Virgem Maria, sua Mãe, e por todos os merecimentos dos bem-aventurados,",
+        "la": "per infinita merita Unigeniti Filii tui, et per magna merita semper Virginis Mariae, Matris eius, et per omnia merita beatorum,",
+        "pr": "per in-fi-NÍ-ta MÉ-ri-ta u-ni-DJÉ-ni-ti FÍ-li-i TÚ-i, et per MÁ-nha MÉ-ri-ta SÊM-per VÍR-dji-nis ma-RÍ-e, MÁ-tris É-ius, et per ÔM-ni-a MÉ-ri-ta be-a-TÓ-rum,"
+      },
+      {
+        "pt": "concedei propício o perdão das penas que merecem as almas dos fiéis defuntos, pelas quais fazemos estas preces,",
+        "la": "concede propitius veniam poenarum quas merent animae fidelium defunctorum, pro quibus has preces fundimus,",
+        "pr": "kon-TCHÉ-de pro-PÍ-tsi-us VÉ-ni-am pe-NÁ-rum kuas MÉ-rent Á-ni-me fi-DÉ-li-um de-funk-TÓ-rum, pro KUÍ-bus as PRÉ-tches FÚN-di-mus,"
+      },
+      {
+        "pt": "para que, purificadas e acolhidas em vossa misericórdia, possam gozar da eterna glória, por todos os séculos dos séculos. Amém.",
+        "la": "ut, purgatae et in misericordia tua susceptae, aeterna gloria frui valeant, per omnia saecula saeculorum. Amen.",
+        "pr": "ut, pur-GÁ-te et in mi-ze-ri-KÓR-di-a TÚ-a su-SHÉP-te, e-TÉR-na GLÓ-ri-a FRÚ-i VÁ-le-ant, per ÔM-ni-a SÉ-ku-la se-ku-LÓ-rum. Á-men."
+      },
+      {
+        "secao": "Sexta",
+        "secaoLatim": "Ad Sextam"
+      },
+      {
+        "pt": "Sede em meu favor,\nSalvador do mundo,\nE das almas santas,\nDo lago profundo.",
+        "la": "Esto mihi propitius,\nSalvator mundi,\net animabus sanctis\nde lacu profundo.",
+        "pr": "ÉS-to MÍ-ki pro-PÍ-tsi-us,\nsal-VÁ-tor MÚN-di,\net a-ni-MÁ-bus SÁNK-tis\nde LÁ-ku pro-FÚN-do."
+      },
+      {
+        "pt": "Nós vos pedimos\nPronta salvação,\nPreferindo aquelas\nDa nossa atenção.",
+        "la": "Petimus a te\npromptam salutem,\npraesertim illis\nquae curae nobis sunt.",
+        "pr": "PÉ-ti-mus a te\nPRÔMP-tam sa-LÚ-tem,\npre-ZÉR-tim ÍL-lis\nkue KÚ-re NÓ-bis sunt."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nElas já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\niam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\niam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "rotulo": "Hino"
+      },
+      {
+        "pt": "Deus vos salve, nosso\nDivino Mecenas,\nProtetor das almas\nQue estão entre penas.",
+        "la": "Salve, noster\ndivine Maecenas,\nprotector animarum\nquae sunt in poenis.",
+        "pr": "SÁL-ve, NÓS-ter\ndi-VÍ-ne me-TCHÉ-nas,\npro-TÉK-tor a-ni-MÁ-rum\nkue sunt in PÉ-nis."
+      },
+      {
+        "pt": "Vós sois nosso irmão\nPela humanidade,\nNosso advogado\nCom a divindade.",
+        "la": "Tu es frater noster\nper humanitatem,\nadvocatus noster\napud divinitatem.",
+        "pr": "tu es FRÁ-ter NÓS-ter\nper u-ma-ni-TÁ-tem,\nad-vo-KÁ-tus NÓS-ter\nÁ-pud di-vi-ni-TÁ-tem."
+      },
+      {
+        "pt": "Derramai mil graças\nDessas vossas mãos\nSobre aquelas almas\nDos nossos irmãos.",
+        "la": "Effunde mille gratias\nde manibus tuis\nsuper illas animas\nfratrum nostrorum.",
+        "pr": "ef-FÚN-de MÍL-le GRÁ-tsi-as\nde MÁ-ni-bus TÚ-is\nSÚ-per ÍL-las Á-ni-mas\nFRÁ-trum nos-TRÓ-rum."
+      },
+      {
+        "pt": "Obrai, pois, com elas,\nJá com brevidade,\nUm gasto estupendo\nDe vossa bondade.",
+        "la": "Fac ergo cum illis,\niam sine mora,\nstupendam largitionem\nbonitatis tuae.",
+        "pr": "fak ÉR-go kum ÍL-lis,\niam SÍ-ne MÓ-ra,\nstu-PÊN-dam lar-dji-tsi-Ó-nem\nbo-ni-TÁ-tis TÚ-e."
+      },
+      {
+        "pt": "Apressai as horas,\nChegai os momentos\nDe finalizarem\nSeus grandes tormentos.",
+        "la": "Accelera horas,\nappropinqua momenta\nquibus finiantur\nmagna tormenta earum.",
+        "pr": "at-TCHÉ-le-ra Ó-ras,\nap-pro-PÍN-kua mo-MÊN-ta\nKUÍ-bus fi-ni-ÁN-tur\nMÁ-nha tor-MÊN-ta e-Á-rum."
+      },
+      {
+        "pt": "Não vos recordeis\nDos tempos passados,\nQuando cometeram\nSeus grandes pecados.",
+        "la": "Ne recorderis\ntemporum praeteritorum,\nquando commiserunt\npeccata sua magna.",
+        "pr": "ne re-kor-DÉ-ris\nTÊM-po-rum pre-te-ri-TÓ-rum,\nKUÁN-do kom-mi-ZÉ-runt\npek-KÁ-ta SÚ-a MÁ-nha."
+      },
+      {
+        "pt": "Supra o vosso Sangue,\nTão satisfatório,\nO dever das almas\nLá no Purgatório.",
+        "la": "Suppleat Sanguis tuus,\ntam satisfactorius,\ndebitum animarum\nquae sunt in Purgatorio.",
+        "pr": "SÚP-ple-at SÁN-güis TÚ-us,\ntam sa-tis-fak-TÓ-ri-us,\nDÉ-bi-tum a-ni-MÁ-rum\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "pt": "Acabai as vossas\nCorreções fraternas,\nPara que já gozem\nDelícias eternas.",
+        "la": "Perfice tuas\ncorrectiones fraternas,\nut iam fruantur\ndeliciis aeternis.",
+        "pr": "PÉR-fi-tche TÚ-as\nkor-rek-tsi-Ó-nes fra-TÉR-nas,\nut iam fru-ÁN-tur\nde-LÍ-tchi-is e-TÉR-nis."
+      },
+      {
+        "pt": "Peçamos a Deus\nA eterna luz,\nPara os que já dormem\nEm Cristo Jesus.",
+        "la": "Rogemus Deum\nlucem aeternam\npro iis qui dormiunt\nin Christo Iesu.",
+        "pr": "ro-DJÉ-mus DÉ-um\nLÚ-tchem e-TÉR-nam\npro Í-is kui DÓR-mi-unt\nin KRÍS-to IÉ-zu."
+      },
+      {
+        "pt": "Ouvi, meu bom Deus,\nO deprecatório,\nEm favor das almas\nLá no Purgatório.",
+        "la": "Audi, bone Deus mi,\nhanc deprecationem\npro animabus\nquae sunt in Purgatorio.",
+        "pr": "ÁU-di, BÓ-ne DÉ-us mi,\nank de-pre-ka-tsi-Ó-nem\npro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria…"
+      },
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Onipotente e misericordioso Deus e Senhor nosso, supremo dominador dos vivos e dos mortos,",
+        "la": "Omnipotens et misericors Deus et Domine noster, supreme dominator vivorum et mortuorum,",
+        "pr": "om-NÍ-po-tens et mi-ZÉ-ri-kors DÉ-us et DÓ-mi-ne NÓS-ter, su-PRÉ-me do-mi-NÁ-tor vi-VÓ-rum et mor-tu-Ó-rum,"
+      },
+      {
+        "pt": "pelos merecimentos infinitos do vosso Unigênito Filho, e também pelos grandes merecimentos da sempre Virgem Maria, sua Mãe, e por todos os merecimentos dos bem-aventurados,",
+        "la": "per infinita merita Unigeniti Filii tui, et per magna merita semper Virginis Mariae, Matris eius, et per omnia merita beatorum,",
+        "pr": "per in-fi-NÍ-ta MÉ-ri-ta u-ni-DJÉ-ni-ti FÍ-li-i TÚ-i, et per MÁ-nha MÉ-ri-ta SÊM-per VÍR-dji-nis ma-RÍ-e, MÁ-tris É-ius, et per ÔM-ni-a MÉ-ri-ta be-a-TÓ-rum,"
+      },
+      {
+        "pt": "concedei propício o perdão das penas que merecem as almas dos fiéis defuntos, pelas quais fazemos estas preces,",
+        "la": "concede propitius veniam poenarum quas merent animae fidelium defunctorum, pro quibus has preces fundimus,",
+        "pr": "kon-TCHÉ-de pro-PÍ-tsi-us VÉ-ni-am pe-NÁ-rum kuas MÉ-rent Á-ni-me fi-DÉ-li-um de-funk-TÓ-rum, pro KUÍ-bus as PRÉ-tches FÚN-di-mus,"
+      },
+      {
+        "pt": "para que, purificadas e acolhidas em vossa misericórdia, possam gozar da eterna glória, por todos os séculos dos séculos. Amém.",
+        "la": "ut, purgatae et in misericordia tua susceptae, aeterna gloria frui valeant, per omnia saecula saeculorum. Amen.",
+        "pr": "ut, pur-GÁ-te et in mi-ze-ri-KÓR-di-a TÚ-a su-SHÉP-te, e-TÉR-na GLÓ-ri-a FRÚ-i VÁ-le-ant, per ÔM-ni-a SÉ-ku-la se-ku-LÓ-rum. Á-men."
+      },
+      {
+        "secao": "Noa",
+        "secaoLatim": "Ad Nonam"
+      },
+      {
+        "pt": "Sede em meu favor,\nSalvador do mundo,\nE das almas santas,\nDo lago profundo.",
+        "la": "Esto mihi propitius,\nSalvator mundi,\net animabus sanctis\nde lacu profundo.",
+        "pr": "ÉS-to MÍ-ki pro-PÍ-tsi-us,\nsal-VÁ-tor MÚN-di,\net a-ni-MÁ-bus SÁNK-tis\nde LÁ-ku pro-FÚN-do."
+      },
+      {
+        "pt": "Nós vos pedimos\nPronta salvação,\nPreferindo aquelas\nDa nossa atenção.",
+        "la": "Petimus a te\npromptam salutem,\npraesertim illis\nquae curae nobis sunt.",
+        "pr": "PÉ-ti-mus a te\nPRÔMP-tam sa-LÚ-tem,\npre-ZÉR-tim ÍL-lis\nkue KÚ-re NÓ-bis sunt."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nElas já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\niam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\niam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "rotulo": "Hino"
+      },
+      {
+        "pt": "Deus vos salve, Cristo,\nPastor piedoso\nDas almas benditas\nDo lago penoso.",
+        "la": "Salve, Christe,\nPastor pie\nanimarum benedictarum\nlacus poenalis.",
+        "pr": "SÁL-ve, KRÍS-te,\nPÁS-tor PÍ-e\na-ni-MÁ-rum be-ne-dik-TÁ-rum\nLÁ-kus pe-NÁ-lis."
+      },
+      {
+        "pt": "Libertai as almas,\nPastor sempiterno,\nDaquele lugar\nJunto do inferno.",
+        "la": "Libera animas,\nPastor sempiterne,\nab illo loco\niuxta infernum.",
+        "pr": "LÍ-be-ra Á-ni-mas,\nPÁS-tor sem-pi-TÉR-ne,\nab ÍL-lo LÓ-ko\nIÚKS-ta in-FÉR-num."
+      },
+      {
+        "pt": "Qualquer dessas almas,\nQue pena terá!\nPorque no inferno\nQuem vos louvará?",
+        "la": "Quaelibet harum animarum\nquam poenam habebit!\nNam in inferno\nquis te laudabit?",
+        "pr": "kue-LÍ-bet Á-rum a-ni-MÁ-rum\nkuam PÉ-nam a-BÉ-bit!\nnam in in-FÉR-no\nkuis te lau-DÁ-bit?"
+      },
+      {
+        "pt": "Nestas tristes almas,\nSenhor, acabai\nOs justos castigos\nDe Deus, vosso Pai.",
+        "la": "In his animabus tristibus,\nDomine, fini\niusta supplicia\nDei Patris tui.",
+        "pr": "in is a-ni-MÁ-bus TRÍS-ti-bus,\nDÓ-mi-ne, FÍ-ni\nIÚS-ta sup-PLÍ-tchi-a\nDÉ-i PÁ-tris TÚ-i."
+      },
+      {
+        "pt": "Supra vosso Sangue,\nTão satisfatório,\nO dever das almas\nLá no Purgatório.",
+        "la": "Suppleat Sanguis tuus,\ntam satisfactorius,\ndebitum animarum\nquae sunt in Purgatorio.",
+        "pr": "SÚP-ple-at SÁN-güis TÚ-us,\ntam sa-tis-fak-TÓ-ri-us,\nDÉ-bi-tum a-ni-MÁ-rum\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "pt": "Quebrai, meu Jesus,\nPoderoso e forte,\nAquelas prisões\nDos laços da morte.",
+        "la": "Frange, Iesu mi,\npotens et fortis,\nillos carceres\nvinculorum mortis.",
+        "pr": "FRÁN-dje, IÉ-zu mi,\nPÓ-tens et FÓR-tis,\nÍL-los KÁR-tche-res\nvin-ku-LÓ-rum MÓR-tis."
+      },
+      {
+        "pt": "Seja o vosso braço\nO libertador\nDas almas que penam\nEm tanto rigor.",
+        "la": "Sit brachium tuum\nliberator\nanimarum quae puniuntur\nin tanto rigore.",
+        "pr": "sit BRÁ-ki-um TÚ-um\nli-be-RÁ-tor\na-ni-MÁ-rum kue pu-ni-ÚN-tur\nin TÁN-to ri-GÓ-re."
+      },
+      {
+        "pt": "Por vós finalize,\nJesus soberano,\nNestas tristes almas\nA pena do dano.",
+        "la": "Per te finiatur,\nIesu summe,\nin his animabus tristibus\npoena damni.",
+        "pr": "per te fi-ni-Á-tur,\nIÉ-zu SÚM-me,\nin is a-ni-MÁ-bus TRÍS-ti-bus\nPÉ-na DÁM-ni."
+      },
+      {
+        "pt": "Peçamos a Deus\nA eterna luz,\nPara os que já dormem\nEm Cristo Jesus.",
+        "la": "Rogemus Deum\nlucem aeternam\npro iis qui dormiunt\nin Christo Iesu.",
+        "pr": "ro-DJÉ-mus DÉ-um\nLÚ-tchem e-TÉR-nam\npro Í-is kui DÓR-mi-unt\nin KRÍS-to IÉ-zu."
+      },
+      {
+        "pt": "Ouvi, meu bom Deus,\nO deprecatório,\nEm favor das almas\nLá no Purgatório.",
+        "la": "Audi, bone Deus mi,\nhanc deprecationem\npro animabus\nquae sunt in Purgatorio.",
+        "pr": "ÁU-di, BÓ-ne DÉ-us mi,\nank de-pre-ka-tsi-Ó-nem\npro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria…"
+      },
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Onipotente e misericordioso Deus e Senhor nosso, supremo dominador dos vivos e dos mortos,",
+        "la": "Omnipotens et misericors Deus et Domine noster, supreme dominator vivorum et mortuorum,",
+        "pr": "om-NÍ-po-tens et mi-ZÉ-ri-kors DÉ-us et DÓ-mi-ne NÓS-ter, su-PRÉ-me do-mi-NÁ-tor vi-VÓ-rum et mor-tu-Ó-rum,"
+      },
+      {
+        "pt": "pelos merecimentos infinitos do vosso Unigênito Filho, e também pelos grandes merecimentos da sempre Virgem Maria, sua Mãe, e por todos os merecimentos dos bem-aventurados,",
+        "la": "per infinita merita Unigeniti Filii tui, et per magna merita semper Virginis Mariae, Matris eius, et per omnia merita beatorum,",
+        "pr": "per in-fi-NÍ-ta MÉ-ri-ta u-ni-DJÉ-ni-ti FÍ-li-i TÚ-i, et per MÁ-nha MÉ-ri-ta SÊM-per VÍR-dji-nis ma-RÍ-e, MÁ-tris É-ius, et per ÔM-ni-a MÉ-ri-ta be-a-TÓ-rum,"
+      },
+      {
+        "pt": "concedei propício o perdão das penas que merecem as almas dos fiéis defuntos, pelas quais fazemos estas preces,",
+        "la": "concede propitius veniam poenarum quas merent animae fidelium defunctorum, pro quibus has preces fundimus,",
+        "pr": "kon-TCHÉ-de pro-PÍ-tsi-us VÉ-ni-am pe-NÁ-rum kuas MÉ-rent Á-ni-me fi-DÉ-li-um de-funk-TÓ-rum, pro KUÍ-bus as PRÉ-tches FÚN-di-mus,"
+      },
+      {
+        "pt": "para que, purificadas e acolhidas em vossa misericórdia, possam gozar da eterna glória, por todos os séculos dos séculos. Amém.",
+        "la": "ut, purgatae et in misericordia tua susceptae, aeterna gloria frui valeant, per omnia saecula saeculorum. Amen.",
+        "pr": "ut, pur-GÁ-te et in mi-ze-ri-KÓR-di-a TÚ-a su-SHÉP-te, e-TÉR-na GLÓ-ri-a FRÚ-i VÁ-le-ant, per ÔM-ni-a SÉ-ku-la se-ku-LÓ-rum. Á-men."
+      },
+      {
+        "secao": "Vésperas",
+        "secaoLatim": "Ad Vesperas"
+      },
+      {
+        "pt": "Sede em meu favor,\nSalvador do mundo,\nE das almas santas,\nDo lago profundo.",
+        "la": "Esto mihi propitius,\nSalvator mundi,\net animabus sanctis\nde lacu profundo.",
+        "pr": "ÉS-to MÍ-ki pro-PÍ-tsi-us,\nsal-VÁ-tor MÚN-di,\net a-ni-MÁ-bus SÁNK-tis\nde LÁ-ku pro-FÚN-do."
+      },
+      {
+        "pt": "Nós vos pedimos\nPronta salvação,\nPreferindo aquelas\nDa nossa atenção.",
+        "la": "Petimus a te\npromptam salutem,\npraesertim illis\nquae curae nobis sunt.",
+        "pr": "PÉ-ti-mus a te\nPRÔMP-tam sa-LÚ-tem,\npre-ZÉR-tim ÍL-lis\nkue KÚ-re NÓ-bis sunt."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nElas já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\niam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\niam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "rotulo": "Hino"
+      },
+      {
+        "pt": "Deus vos salve, Filho\nDo Onipotente,\nCom as tristes almas,\nSempre tão clemente.",
+        "la": "Salve, Fili\nOmnipotentis,\ncum animabus tristibus\nsemper tam clemens.",
+        "pr": "SÁL-ve, FÍ-li\nom-ni-po-TÊN-tis,\nkum a-ni-MÁ-bus TRÍS-ti-bus\nSÊM-per tam KLÉ-mens."
+      },
+      {
+        "pt": "Tende compaixão\nDessas tristes almas,\nQue estão padecendo\nRigorosas chamas.",
+        "la": "Miserere\nharum animarum tristium,\nquae patiuntur\nflammas rigorosas.",
+        "pr": "mi-ze-RÉ-re\nÁ-rum a-ni-MÁ-rum TRÍS-ti-um,\nkue pa-tsi-ÚN-tur\nFLÁM-mas ri-go-RÓ-zas."
+      },
+      {
+        "pt": "Bem como as escuras\nDo rico avarento,\nPadecem as almas\nOutro igual tormento.",
+        "la": "Sicut in tenebris\ndives avarus,\npatiuntur animae\nsimile tormentum.",
+        "pr": "SÍ-kut in TÉ-ne-bris\nDÍ-ves a-VÁ-rus,\npa-tsi-ÚN-tur Á-ni-me\nSÍ-mi-le tor-MÊN-tum."
+      },
+      {
+        "pt": "Assim como cervos\nDos vales e montes,\nQuando sequiosos\nProcuram as fontes.",
+        "la": "Sicut cervi\nvallium et montium,\ncum sitiunt,\nfontes requirunt;",
+        "pr": "SÍ-kut TCHÉR-vi\nVÁL-li-um et MÔN-tsi-um,\nkum SÍ-tsi-unt,\nFÔN-tes re-KUÍ-runt;"
+      },
+      {
+        "pt": "Assim mesmo as almas\nQuerem excessivas\nSó a vós, meu Deus,\nFontes d’águas vivas.",
+        "la": "ita et animae\nvehementer desiderant\nte solum, Deus meus,\nfontem aquae vivae.",
+        "pr": "Í-ta et Á-ni-me\nve-e-MÊN-ter de-ZÍ-de-rant\nte SÓ-lum, DÉ-us MÉ-us,\nFÔN-tem Á-kue VÍ-ve."
+      },
+      {
+        "pt": "Mandai-lhes propício\nAs águas da graça,\nPara melhorarem\nDaquela desgraça.",
+        "la": "Mitte eis propitius\naquas gratiae,\nut releventur\nab illa miseria.",
+        "pr": "MÍT-te É-is pro-PÍ-tsi-us\nÁ-kuas GRÁ-tsi-e,\nut re-le-VÊN-tur\nab ÍL-la mi-ZÉ-ri-a."
+      },
+      {
+        "pt": "O perdão das almas,\nSenhor, alcançai\nDas misericórdias\nDe Deus, vosso Pai.",
+        "la": "Veniam animarum,\nDomine, impetra\na misericordiis\nDei Patris tui.",
+        "pr": "VÉ-ni-am a-ni-MÁ-rum,\nDÓ-mi-ne, ÍM-pe-tra\na mi-ze-ri-KÓR-di-is\nDÉ-i PÁ-tris TÚ-i."
+      },
+      {
+        "pt": "Vosso Sangue seja\nPropiciatório,\nDe Deus para as almas\nLá no Purgatório.",
+        "la": "Sanguis tuus sit\npropitiatorium\napud Deum pro animabus\nquae sunt in Purgatorio.",
+        "pr": "SÁN-güis TÚ-us sit\npro-pi-tsi-a-TÓ-ri-um\nÁ-pud DÉ-um pro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "pt": "Peçamos a Deus\nA eterna luz,\nPara os que já dormem\nEm Cristo Jesus.",
+        "la": "Rogemus Deum\nlucem aeternam\npro iis qui dormiunt\nin Christo Iesu.",
+        "pr": "ro-DJÉ-mus DÉ-um\nLÚ-tchem e-TÉR-nam\npro Í-is kui DÓR-mi-unt\nin KRÍS-to IÉ-zu."
+      },
+      {
+        "pt": "Ouvi, meu bom Deus,\nO deprecatório,\nEm favor das almas\nLá no Purgatório.",
+        "la": "Audi, bone Deus mi,\nhanc deprecationem\npro animabus\nquae sunt in Purgatorio.",
+        "pr": "ÁU-di, BÓ-ne DÉ-us mi,\nank de-pre-ka-tsi-Ó-nem\npro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria…"
+      },
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Onipotente e misericordioso Deus e Senhor nosso, supremo dominador dos vivos e dos mortos,",
+        "la": "Omnipotens et misericors Deus et Domine noster, supreme dominator vivorum et mortuorum,",
+        "pr": "om-NÍ-po-tens et mi-ZÉ-ri-kors DÉ-us et DÓ-mi-ne NÓS-ter, su-PRÉ-me do-mi-NÁ-tor vi-VÓ-rum et mor-tu-Ó-rum,"
+      },
+      {
+        "pt": "pelos merecimentos infinitos do vosso Unigênito Filho, e também pelos grandes merecimentos da sempre Virgem Maria, sua Mãe, e por todos os merecimentos dos bem-aventurados,",
+        "la": "per infinita merita Unigeniti Filii tui, et per magna merita semper Virginis Mariae, Matris eius, et per omnia merita beatorum,",
+        "pr": "per in-fi-NÍ-ta MÉ-ri-ta u-ni-DJÉ-ni-ti FÍ-li-i TÚ-i, et per MÁ-nha MÉ-ri-ta SÊM-per VÍR-dji-nis ma-RÍ-e, MÁ-tris É-ius, et per ÔM-ni-a MÉ-ri-ta be-a-TÓ-rum,"
+      },
+      {
+        "pt": "concedei propício o perdão das penas que merecem as almas dos fiéis defuntos, pelas quais fazemos estas preces,",
+        "la": "concede propitius veniam poenarum quas merent animae fidelium defunctorum, pro quibus has preces fundimus,",
+        "pr": "kon-TCHÉ-de pro-PÍ-tsi-us VÉ-ni-am pe-NÁ-rum kuas MÉ-rent Á-ni-me fi-DÉ-li-um de-funk-TÓ-rum, pro KUÍ-bus as PRÉ-tches FÚN-di-mus,"
+      },
+      {
+        "pt": "para que, purificadas e acolhidas em vossa misericórdia, possam gozar da eterna glória, por todos os séculos dos séculos. Amém.",
+        "la": "ut, purgatae et in misericordia tua susceptae, aeterna gloria frui valeant, per omnia saecula saeculorum. Amen.",
+        "pr": "ut, pur-GÁ-te et in mi-ze-ri-KÓR-di-a TÚ-a su-SHÉP-te, e-TÉR-na GLÓ-ri-a FRÚ-i VÁ-le-ant, per ÔM-ni-a SÉ-ku-la se-ku-LÓ-rum. Á-men."
+      },
+      {
+        "secao": "Completas",
+        "secaoLatim": "Ad Completorium"
+      },
+      {
+        "pt": "Converta-nos Deus,\nA nós todos juntos,\nPara sufragarmos\nOs fiéis defuntos.",
+        "la": "Convertat nos Deus,\nomnes simul,\nut suffragemur\nfidelibus defunctis.",
+        "pr": "kon-VÉR-tat nos DÉ-us,\nÔM-nes SÍ-mul,\nut suf-fra-DJÉ-mur\nfi-DÉ-li-bus de-FÚNK-tis."
+      },
+      {
+        "pt": "Sede em meu favor,\nSalvador do mundo,\nE das almas santas,\nDo lago profundo.",
+        "la": "Esto mihi propitius,\nSalvator mundi,\net animabus sanctis\nde lacu profundo.",
+        "pr": "ÉS-to MÍ-ki pro-PÍ-tsi-us,\nsal-VÁ-tor MÚN-di,\net a-ni-MÁ-bus SÁNK-tis\nde LÁ-ku pro-FÚN-do."
+      },
+      {
+        "pt": "Nós vos pedimos\nPronta salvação,\nPreferindo aquelas\nDa nossa atenção.",
+        "la": "Petimus a te\npromptam salutem,\npraesertim illis\nquae curae nobis sunt.",
+        "pr": "PÉ-ti-mus a te\nPRÔMP-tam sa-LÚ-tem,\npre-ZÉR-tim ÍL-lis\nkue KÚ-re NÓ-bis sunt."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nElas já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\niam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\niam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "rotulo": "Hino"
+      },
+      {
+        "pt": "Deus vos salve, Esposo\nDas almas fiéis\nQue estão padecendo\nTormentos cruéis.",
+        "la": "Salve, Sponse\nanimarum fidelium\nquae patiuntur\ntormenta crudelia.",
+        "pr": "SÁL-ve, SPÔN-se\na-ni-MÁ-rum fi-DÉ-li-um\nkue pa-tsi-ÚN-tur\ntor-MÊN-ta kru-DÉ-li-a."
+      },
+      {
+        "pt": "Olhai compassivo\nPara as fadigas\nDessas que não são\nVossas inimigas.",
+        "la": "Respice misericors\nlabores\nharum quae non sunt\ninimicae tuae.",
+        "pr": "RÉS-pi-tche mi-ZÉ-ri-kors\nla-BÓ-res\nÁ-rum kue non sunt\ni-ni-MÍ-tche TÚ-e."
+      },
+      {
+        "pt": "Mesmo assim vos amam\nEm tal padecer,\nSem aqueles toques\nDe doce prazer.",
+        "la": "Etiam sic te amant\nin tali passione,\nsine illis tactibus\ndulcis delectationis.",
+        "pr": "É-tsi-am sik te Á-mant\nin TÁ-li pas-si-Ó-ne,\nSÍ-ne ÍL-lis tak-TÍ-bus\nDÚL-tchis de-lek-ta-tsi-Ó-nis."
+      },
+      {
+        "pt": "Como as virgens loucas\nForam imprudentes,\nPerdoai as suas\nAções negligentes.",
+        "la": "Sicut virgines fatuae\nimprudentes fuerunt,\nignosce earum\nactionibus negligentibus.",
+        "pr": "SÍ-kut VÍR-dji-nes FÁ-tu-e\nim-pru-DÊN-tes fu-É-runt,\ni-NHÓ-she e-Á-rum\nak-tsi-Ó-ni-bus ne-gli-DJÊN-ti-bus."
+      },
+      {
+        "pt": "Celebrai depressa\nAs núpcias eternas\nCom aquelas almas\nHumildes e ternas.",
+        "la": "Celebra cito\nnuptias aeternas\ncum illis animabus\nhumilibus et teneris.",
+        "pr": "TCHÉ-le-bra TCHÍ-to\nNÚP-tsi-as e-TÉR-nas\nkum ÍL-lis a-ni-MÁ-bus\nu-MÍ-li-bus et TÉ-ne-ris."
+      },
+      {
+        "pt": "Conduzi-as logo\nÀ feliz herança\nDa vossa suprema\nBem-aventurança.",
+        "la": "Duc eas mox\nad felicem hereditatem\ntuae supremae\nbeatitudinis.",
+        "pr": "duk É-as moks\nad fe-LÍ-tchem e-re-di-TÁ-tem\nTÚ-e su-PRÉ-me\nbe-a-ti-TÚ-di-nis."
+      },
+      {
+        "pt": "Transportai-as já,\nSem mais dilação,\nPara os tabernáculos\nDa santa Sião.",
+        "la": "Transfer eas iam,\nsine ulla dilatione,\nin tabernacula\nsanctae Sion.",
+        "pr": "TRÁNS-fer É-as iam,\nSÍ-ne ÚL-la di-la-tsi-Ó-ne,\nin ta-ber-NÁ-ku-la\nSÁNK-te SÍ-on."
+      },
+      {
+        "pt": "Por vós gozem elas\nSem maior detença\nOs doces efeitos\nDa vossa presença.",
+        "la": "Per te fruantur\nsine longiore mora\ndulcibus effectibus\npraesentiae tuae.",
+        "pr": "per te fru-ÁN-tur\nSÍ-ne lon-dji-Ó-re MÓ-ra\nDÚL-tchi-bus ef-FÉK-ti-bus\npre-ZÊN-tsi-e TÚ-e."
+      },
+      {
+        "pt": "Peçamos a Deus\nA eterna luz,\nPara os que já dormem\nEm Cristo Jesus.",
+        "la": "Rogemus Deum\nlucem aeternam\npro iis qui dormiunt\nin Christo Iesu.",
+        "pr": "ro-DJÉ-mus DÉ-um\nLÚ-tchem e-TÉR-nam\npro Í-is kui DÓR-mi-unt\nin KRÍS-to IÉ-zu."
+      },
+      {
+        "pt": "Ouvi, meu bom Deus,\nO deprecatório,\nEm favor das almas\nLá no Purgatório.",
+        "la": "Audi, bone Deus mi,\nhanc deprecationem\npro animabus\nquae sunt in Purgatorio.",
+        "pr": "ÁU-di, BÓ-ne DÉ-us mi,\nank de-pre-ka-tsi-Ó-nem\npro a-ni-MÁ-bus\nkue sunt in pur-ga-TÓ-ri-o."
+      },
+      {
+        "rubrica": "Pai Nosso… Ave Maria…"
+      },
+      {
+        "rotulo": "Oração"
+      },
+      {
+        "pt": "Onipotente e misericordioso Deus e Senhor nosso, supremo dominador dos vivos e dos mortos,",
+        "la": "Omnipotens et misericors Deus et Domine noster, supreme dominator vivorum et mortuorum,",
+        "pr": "om-NÍ-po-tens et mi-ZÉ-ri-kors DÉ-us et DÓ-mi-ne NÓS-ter, su-PRÉ-me do-mi-NÁ-tor vi-VÓ-rum et mor-tu-Ó-rum,"
+      },
+      {
+        "pt": "pelos merecimentos infinitos do vosso Unigênito Filho, e também pelos grandes merecimentos da sempre Virgem Maria, sua Mãe, e por todos os merecimentos dos bem-aventurados,",
+        "la": "per infinita merita Unigeniti Filii tui, et per magna merita semper Virginis Mariae, Matris eius, et per omnia merita beatorum,",
+        "pr": "per in-fi-NÍ-ta MÉ-ri-ta u-ni-DJÉ-ni-ti FÍ-li-i TÚ-i, et per MÁ-nha MÉ-ri-ta SÊM-per VÍR-dji-nis ma-RÍ-e, MÁ-tris É-ius, et per ÔM-ni-a MÉ-ri-ta be-a-TÓ-rum,"
+      },
+      {
+        "pt": "concedei propício o perdão das penas que merecem as almas dos fiéis defuntos, pelas quais fazemos estas preces,",
+        "la": "concede propitius veniam poenarum quas merent animae fidelium defunctorum, pro quibus has preces fundimus,",
+        "pr": "kon-TCHÉ-de pro-PÍ-tsi-us VÉ-ni-am pe-NÁ-rum kuas MÉ-rent Á-ni-me fi-DÉ-li-um de-funk-TÓ-rum, pro KUÍ-bus as PRÉ-tches FÚN-di-mus,"
+      },
+      {
+        "pt": "para que, purificadas e acolhidas em vossa misericórdia, possam gozar da eterna glória, por todos os séculos dos séculos. Amém.",
+        "la": "ut, purgatae et in misericordia tua susceptae, aeterna gloria frui valeant, per omnia saecula saeculorum. Amen.",
+        "pr": "ut, pur-GÁ-te et in mi-ze-ri-KÓR-di-a TÚ-a su-SHÉP-te, e-TÉR-na GLÓ-ri-a FRÚ-i VÁ-le-ant, per ÔM-ni-a SÉ-ku-la se-ku-LÓ-rum. Á-men."
+      },
+      {
+        "secao": "Oferecimento",
+        "secaoLatim": "Commendatio"
+      },
+      {
+        "pt": "Nós vos oferecemos,\nÓ bom Deus propício,\nPelas tristes almas,\nEste breve ofício.",
+        "la": "Offerimus tibi,\no bone Deus propitie,\npro animabus tristibus\nhoc breve officium.",
+        "pr": "of-FÉ-ri-mus TÍ-bi,\no BÓ-ne DÉ-us pro-PÍ-tsi-e,\npro a-ni-MÁ-bus TRÍS-ti-bus\nok BRÉ-ve of-FÍ-tchi-um."
+      },
+      {
+        "pt": "Vós que sabeis tudo\nQuanto nós pensamos,\nBem sabeis que almas\nHoje sufragamos.",
+        "la": "Tu qui scis omnia\nquae cogitamus,\nbene scis pro quibus animabus\nhodie suffragamur.",
+        "pr": "tu kui shis ÔM-ni-a\nkue ko-dji-TÁ-mus,\nBÉ-ne shis pro KUÍ-bus a-ni-MÁ-bus\nÓ-di-e suf-fra-GÁ-mur."
+      },
+      {
+        "pt": "Participem todas\nPor vossa bondade,\nConforme a justiça\nE a caridade.",
+        "la": "Participes sint omnes\nper bonitatem tuam,\nsecundum iustitiam\net caritatem.",
+        "pr": "par-TÍ-tchi-pes sint ÔM-nes\nper bo-ni-TÁ-tem TÚ-am,\nse-KÚN-dum ius-TÍ-tsi-am\net ka-ri-TÁ-tem."
+      },
+      {
+        "pt": "Para que por vós,\nJesus, Sumo Bem,\nEm paz já descansem\nPara sempre. Amém.",
+        "la": "ut per te,\nIesu, summum Bonum,\nin pace iam requiescant\nin aeternum. Amen.",
+        "pr": "ut per te,\nIÉ-zu, SÚM-mum BÓ-num,\nin PÁ-tche iam re-kui-ÉS-kant\nin e-TÉR-num. Á-men."
+      },
+      {
+        "secao": "Orações finais",
+        "secaoLatim": "Orationes finales"
+      },
+      {
+        "rotulo": "Requiem aeternam"
+      },
+      {
+        "pt": "Dai-lhes, Senhor, o descanso eterno,\ne brilhe para eles a luz perpétua.",
+        "la": "Requiem aeternam dona eis, Domine,\net lux perpetua luceat eis.",
+        "pr": "RÉ-kui-em e-TÉR-nam DÓ-na É-is, DÓ-mi-ne,\net luks per-PÉ-tu-a LÚ-tche-at É-is.",
+        "vr": "V"
+      },
+      {
+        "pt": "Descansem em paz. Amém.",
+        "la": "Requiescant in pace. Amen.",
+        "pr": "re-kui-ÉS-kant in PÁ-tche. Á-men.",
+        "vr": "R"
+      },
+      {
+        "rotulo": "Oração de Santa Gertrudes"
+      },
+      {
+        "pt": "Eterno Pai, eu vos ofereço o preciosíssimo Sangue de vosso divino Filho Jesus, em união com todas as Santas Missas celebradas hoje em todo o mundo,",
+        "la": "Pater aeterne, offero tibi pretiosissimum Sanguinem divini Filii tui Iesu, in unione cum omnibus sanctis Missis hodie in toto mundo celebratis,",
+        "pr": "PÁ-ter e-TÉR-ne, ÓF-fe-ro TÍ-bi pre-tsi-o-ZÍS-si-mum SÁN-güi-nem di-VÍ-ni FÍ-li-i TÚ-i IÉ-zu, in u-ni-Ó-ne kum ÔM-ni-bus SÁNK-tis MÍS-sis Ó-di-e in TÓ-to MÚN-do tche-le-BRÁ-tis,"
+      },
+      {
+        "pt": "pelas almas do Purgatório, pelos pecadores em toda parte, pelos pecadores da Igreja universal, pelos de minha casa e pelos meus vizinhos. Amém.",
+        "la": "pro animabus in Purgatorio, pro peccatoribus ubique, pro peccatoribus in universali Ecclesia, pro iis qui sunt in domo mea et pro vicinis meis. Amen.",
+        "pr": "pro a-ni-MÁ-bus in pur-ga-TÓ-ri-o, pro pek-ka-TÓ-ri-bus u-BÍ-kue, pro pek-ka-TÓ-ri-bus in u-ni-ver-SÁ-li ek-KLÉ-zi-a, pro Í-is kui sunt in DÓ-mo MÉ-a et pro vi-TCHÍ-nis MÉ-is. Á-men."
+      },
+      {
+        "rotulo": "Intenção final"
+      },
+      {
+        "pt": "Senhor Deus, recebei estas orações em favor de todos os fiéis defuntos. Lembrai-vos daqueles que partiram desta vida e concedei-lhes, por vossa misericórdia, o perdão, a purificação e a entrada na alegria eterna.",
+        "la": "Domine Deus, suscipe has preces pro omnibus fidelibus defunctis. Recordare eorum qui ex hac vita migraverunt, et concede eis, pro tua misericordia, veniam, purificationem et ingressum in gaudium aeternum.",
+        "pr": "DÓ-mi-ne DÉ-us, SÚ-shi-pe as PRÉ-tches pro ÔM-ni-bus fi-DÉ-li-bus de-FÚNK-tis. re-kor-DÁ-re e-Ó-rum kui eks ak VÍ-ta mi-gra-VÉ-runt, et kon-TCHÉ-de É-is, pro TÚ-a mi-ze-ri-KÓR-di-a, VÉ-ni-am, pu-ri-fi-ka-tsi-Ó-nem et in-GRÉS-sum in GÁU-di-um e-TÉR-num."
+      },
+      {
+        "pt": "Pela intercessão da Santíssima Virgem Maria, de São José e de todos os santos, acolhei em vosso Reino aqueles que adormeceram na esperança da ressurreição.",
+        "la": "Intercedente beatissima Virgine Maria, sancto Ioseph et omnibus Sanctis, suscipe in regnum tuum eos qui in spe resurrectionis obdormierunt.",
+        "pr": "in-ter-tche-DÊN-te be-a-TÍS-si-ma VÍR-dji-ne ma-RÍ-a, SÁNK-to IÓ-zef et ÔM-ni-bus SÁNK-tis, SÚ-shi-pe in RÉ-nhum TÚ-um É-os kui in spe re-zur-rek-tsi-Ó-nis ob-dor-mi-É-runt."
+      },
+      {
+        "pt": "Que as almas dos fiéis defuntos, pela misericórdia de Deus, descansem em paz. Amém.",
+        "la": "Fidelium animae per misericordiam Dei requiescant in pace. Amen.",
+        "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i re-kui-ÉS-kant in PÁ-tche. Á-men."
+      }
+    ]
   }
 ];
