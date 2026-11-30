@@ -330,6 +330,18 @@ const ORACOES = [
         pt: "Ó clemente, ó piedosa, ó doce sempre Virgem Maria.",
         la: "O clemens, O pia, O dulcis Virgo Maria.",
         pr: "O klémens, o pía, o dúltchis Vírdjo María."
+      },
+      {
+        pt: "Rogai por nós, santa Mãe de Deus.",
+        la: "Ora pro nobis, sancta Dei Genetrix.",
+        pr: "Óra pro nóbis, sánkta Déi Djenétriks.",
+        vr: "V"
+      },
+      {
+        pt: "Para que sejamos dignos das promessas de Cristo.",
+        la: "Ut digni efficiamur promissionibus Christi.",
+        pr: "Ut dínhi effitchiámur promissiónibus Krísti.",
+        vr: "R"
       }
     ]
   },
