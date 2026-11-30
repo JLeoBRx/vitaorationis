@@ -3888,5 +3888,67 @@ const ORACOES = [
         "pr": "TÚ-us TÓ-tus‿É-go sum, et‿ÔM-ni-a MÉ-a TÚ-a sunt."
       }
     ]
+  },
+  {
+    "id": "oremus-pontifice",
+    "titulo": "Oração pelo Papa",
+    "tituloLatim": "Oremus pro Pontifice",
+    "versos": [
+      {
+        "pt": "Oremos pelo nosso Pontífice Leão.",
+        "la": "Oremus pro Pontifice nostro Leone.",
+        "pr": "o-RÉ-mus pro pon-TÍ-fi-tche NÓS-tro le-Ó-ne.",
+        "vr": "V"
+      },
+      {
+        "pt": "Que o Senhor o conserve, lhe dê vida, o faça feliz na terra e não o entregue à vontade de seus inimigos.",
+        "la": "Dominus conservet eum, et vivificet eum, et beatum faciat eum in terra, et non tradat eum in animam inimicorum eius.",
+        "pr": "DÓ-mi-nus kon-SÉR-vet É-um, et vi-VÍ-fi-tchet É-um, et be-Á-tum FÁ-tchi-at É-um in TÉR-ra, et non TRÁ-dat É-um in Á-ni-mam i-ni-mi-KÓ-rum É-ius.",
+        "vr": "R"
+      },
+      {
+        "pt": "Tu és Pedro.",
+        "la": "Tu es Petrus.",
+        "pr": "tu es PÉ-trus.",
+        "vr": "V"
+      },
+      {
+        "pt": "E sobre esta pedra edificarei a minha Igreja.",
+        "la": "Et super hanc petram aedificabo Ecclesiam meam.",
+        "pr": "et SÚ-per ank PÉ-tram e-di-fi-KÁ-bo e-KLÉ-zi-am MÉ-am.",
+        "vr": "R"
+      },
+      {
+        "pt": "Oremos.",
+        "la": "Oremus.",
+        "pr": "o-RÉ-mus."
+      },
+      {
+        "pt": "Ó Deus, pastor e guia de todos os fiéis, olhai benignamente para o vosso servo Leão, que quisestes colocar à frente da vossa Igreja como pastor.",
+        "la": "Deus, omnium fidelium pastor et rector, famulum tuum Leonem, quem pastorem Ecclesiae tuae praeesse voluisti, propitius respice:",
+        "pr": "DÉ-us, ÔM-ni-um fi-DÉ-li-um PÁS-tor et RÉK-tor, FÁ-mu-lum TÚ-um le-Ó-nem, kuem pas-TÓ-rem e-KLÉ-zi-e TÚ-e pre-ÉS-se vo-lu-ÍS-ti, pro-PÍ-tsi-us RÉS-pi-tche:"
+      },
+      {
+        "pt": "Concedei-lhe, nós vos pedimos, que, por sua palavra e exemplo, faça progredir na virtude aqueles que lhe foram confiados,",
+        "la": "da ei, quaesumus, verbo et exemplo, quibus praeest, proficere:",
+        "pr": "da É-i, KUÉ-zu-mus, VÉR-bo‿et ek-SÊM-plo, KUÍ-bus PRÉ-est, pro-FÍ-tche-re:"
+      },
+      {
+        "pt": "para que alcance a vida eterna juntamente com o rebanho que lhe foi confiado.",
+        "la": "ut ad vitam, una cum grege sibi credito, perveniat sempiternam.",
+        "pr": "ut ad VÍ-tam, Ú-na kum GRÉ-dje SÍ-bi KRÉ-di-to, per-VÉ-ni-at sem-pi-TÉR-nam."
+      },
+      {
+        "pt": "Por Cristo, nosso Senhor.",
+        "la": "Per Christum, Dominum nostrum.",
+        "pr": "per KRÍS-tum, DÓ-mi-num NÓS-trum."
+      },
+      {
+        "pt": "Amém.",
+        "la": "Amen.",
+        "pr": "Á-men.",
+        "vr": "R"
+      }
+    ]
   }
 ];
