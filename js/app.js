@@ -60,6 +60,29 @@
     </div>`;
   }
 
+  // indicações como "Ave Maria…" viram botões que abrem a oração completa ali mesmo
+  const ATALHOS = {
+    "Pelo Sinal da Santa Cruz": "sinal-da-cruz",
+    "Pai Nosso": "pai-nosso",
+    "Ave Maria": "ave-maria",
+    "Glória ao Pai": "gloria",
+    "Credo": "credo",
+    "Salve Rainha": "salve-rainha"
+  };
+  function rubricaComAtalhos(t) {
+    if (!t.trim().endsWith("…")) return null;
+    const nomes = t.split("…").map(x => x.trim()).filter(Boolean);
+    if (!nomes.length || !nomes.every(n => ATALHOS[n])) return null;
+    return `<div class="atalhos">${nomes.map(n => {
+      const x = ORACOES.find(p => p.id === ATALHOS[n]);
+      if (!x) return `<p class="rubrica">${esc(n)}…</p>`;
+      return `<details class="mostra">
+        <summary>${esc(n)}…</summary>
+        <div class="mostra-corpo">${x.versos.map((w, j) => verso(w, j, x)).join("")}</div>
+      </details>`;
+    }).join("")}</div>`;
+  }
+
   const SINAL = { V: "℣", R: "℟" };
 
   function verso(v, i, o) {
@@ -70,6 +93,7 @@
     if (v.texto) return `<p class="explica">${esc(v.texto)}</p>`;
     if (v.rotulo) return `<p class="rotulo">${esc(v.rotulo)}</p>`;
     if (v.rubrica && v.vezes === true) return `<p class="rubrica vezes">${esc(v.rubrica)}</p>`;
+    if (v.rubrica) { const at = rubricaComAtalhos(v.rubrica); if (at) return at; }
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `

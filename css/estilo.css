@@ -209,6 +209,27 @@ main {
 .medita .evangelho { font-style: italic; }
 .medita .rotulo { margin-top: 1rem; }
 
+/* indicações que abrem a oração completa ("Ave Maria…") */
+.atalhos { margin: -.4rem 0 1.4rem; display: flex; flex-direction: column; gap: .4rem; }
+.mostra summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  color: var(--suave);
+  font-style: italic;
+  font-size: .85em;
+  border-bottom: 1px dashed var(--suave);
+}
+.mostra summary::-webkit-details-marker { display: none; }
+.mostra summary::before { content: "▸ "; font-style: normal; color: var(--latim); }
+.mostra[open] summary::before { content: "▾ "; }
+.mostra[open] summary { color: var(--latim); border-bottom-color: var(--latim); }
+.mostra-corpo {
+  margin: .8rem 0 .4rem;
+  padding: .2rem 0 .1rem .9rem;
+  border-left: 2px solid var(--linha);
+}
+
 /* ---------- página "Como ler" ---------- */
 .fonte button.ativo { color: var(--latim); border-color: var(--latim); }
 .como-ler { line-height: 1.55; }
