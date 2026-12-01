@@ -105,7 +105,7 @@
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `
-      <div class="verso${v.vr ? " com-vr" : ""}">
+      <div class="verso${v.vr ? " com-vr" : ""}${v.destaque ? " destaque" : ""}">
         ${s}
         <p class="pt">${linhas(v.pt)}</p>
         <p class="la" lang="la">${linhas(v.la)}</p>
@@ -226,7 +226,7 @@
   aplicaTam();
 
   /* ---------- versão (aparece no rodapé) ---------- */
-  const VERSAO_SITE = "40";
+  const VERSAO_SITE = "41";
   const elVersao = document.getElementById("versao");
   if (elVersao) elVersao.textContent = "versão " + VERSAO_SITE;
 

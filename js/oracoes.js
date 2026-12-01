@@ -4942,5 +4942,75 @@ const ORACOES = [
         "pr": "il-LÚ-mi-na, kus-TÓ-di, RÉ-dje et gu-BÉR-na. Á-men."
       }
     ]
+  },
+  {
+    "id": "suplica",
+    "titulo": "Súplica",
+    "tituloLatim": "Supplicatio",
+    "nota": "Oração pessoal. O latim é tradução do português.",
+    "versos": [
+      {
+        "pt": "Minha Mãe, Rainha e Senhora, Nossa Senhora das Graças;",
+        "la": "Mater mea, Regina et Domina, Domina nostra Gratiarum;",
+        "pr": "MÁ-ter MÉ-a, re-DJÍ-na et DÓ-mi-na, DÓ-mi-na NÓS-tra gra-tsi-Á-rum;"
+      },
+      {
+        "pt": "todos os santos anjos, especialmente o meu santo Anjo da Guarda;",
+        "la": "omnes sancti Angeli, praesertim sancte Angele Custos meus;",
+        "pr": "ÔM-nes SÁNK-ti ÁN-dje-li, pre-ZÉR-tim SÁNK-te ÁN-dje-le KÚS-tos MÉ-us;"
+      },
+      {
+        "pt": "todos os santos e santas de Deus, especialmente São Francisco de Assis, Santa Clara de Assis, São Padre Pio, São João da Cruz, Santa Teresa de Ávila, Santa Teresinha do Menino Jesus,",
+        "la": "omnes Sancti et Sanctae Dei, praesertim sancte Francisce Assisiensis, sancta Clara Assisiensis, sancte Pie a Pietrelcina, sancte Ioannes a Cruce, sancta Teresia Abulensis, sancta Teresia a Iesu Infante,",
+        "pr": "ÔM-nes SÁNK-ti et SÁNK-te DÉ-i, pre-ZÉR-tim SÁNK-te fran-TCHÍ-she as-si-zi-ÊN-sis, SÁNK-ta KLÁ-ra as-si-zi-ÊN-sis, SÁNK-te PÍ-e a pi-e-trel-TCHÍ-na, SÁNK-te io-ÁN-nes a KRÚ-tche, SÁNK-ta te-RÉ-zi-a a-bu-LÊN-sis, SÁNK-ta te-RÉ-zi-a a IÉ-zu in-FÁN-te,"
+      },
+      {
+        "pt": "São João Maria Vianney, Santo Antônio de Pádua, São John Henry Newman, São Carlo Acutis, Santa Filomena e Santa Gemma Galgani;",
+        "la": "sancte Ioannes Maria Vianney, sancte Antoni Patavine, sancte Ioannes Henrice Neuman, sancte Carole Acutis, sancta Philumena et sancta Gemma Galgani;",
+        "pr": "SÁNK-te io-ÁN-nes ma-RÍ-a vi-ÁN-ne-i, SÁNK-te an-TÓ-ni pa-ta-VÍ-ne, SÁNK-te io-ÁN-nes en-RÍ-tche NÉ-u-man, SÁNK-te KÁ-ro-le a-KÚ-tis, SÁNK-ta fi-lu-MÉ-na et SÁNK-ta DJÊM-ma gal-GÁ-ni;"
+      },
+      {
+        "pt": "todos os santos mártires, bem como os santos anônimos e desconhecidos, que contemplam a face de Deus;",
+        "la": "omnes sancti Martyres, necnon sancti ignoti et incogniti, qui faciem Dei contemplantur;",
+        "pr": "ÔM-nes SÁNK-ti MÁR-ti-res, NÉK-non SÁNK-ti i-NHÓ-ti et in-KÓ-nhi-ti, kui FÁ-tchi-em DÉ-i kon-tem-PLÁN-tur;"
+      },
+      {
+        "pt": "São José e todas as santas almas do Purgatório:",
+        "la": "sancte Ioseph et omnes sanctae animae in Purgatorio:",
+        "pr": "SÁNK-te IÓ-zef et ÔM-nes SÁNK-te Á-ni-me in pur-ga-TÓ-ri-o:"
+      },
+      {
+        "pt": "Rogai por mim!",
+        "la": "Orate pro me!",
+        "pr": "o-RÁ-te pro me!",
+        "destaque": true
+      },
+      {
+        "pt": "Pelas mãos santíssimas da Virgem Maria, apresentai minhas súplicas à Santíssima Trindade: Deus Pai, Deus Filho e Deus Espírito Santo.",
+        "la": "Per sanctissimas manus Virginis Mariae, preces meas offerte sanctissimae Trinitati: Deo Patri, Deo Filio et Deo Spiritui Sancto.",
+        "pr": "per sank-TÍS-si-mas MÁ-nus VÍR-dji-nis ma-RÍ-e, PRÉ-tches MÉ-as of-FÉR-te sank-TÍS-si-me tri-ni-TÁ-ti: DÉ-o PÁ-tri, DÉ-o FÍ-li-o et DÉ-o spi-RÍ-tu-i SÁNK-to."
+      },
+      {
+        "pt": "Que, apesar de minha miséria, fraqueza e indignidade, pela infinita misericórdia divina, eu alcance a graça de me tornar santo.",
+        "la": "Ut, non obstante miseria, infirmitate et indignitate mea, per infinitam misericordiam divinam, gratiam consequar ut sanctus fiam.",
+        "pr": "ut, non obs-TÁN-te mi-ZÉ-ri-a, in-fir-mi-TÁ-te et in-di-nhi-TÁ-te MÉ-a, per in-fi-NÍ-tam mi-ze-ri-KÓR-di-am di-VÍ-nam, GRÁ-tsi-am KÔN-se-kuar ut SÁNK-tus FÍ-am."
+      },
+      {
+        "pt": "Senhor, fazei-me santo, ainda que me custe a vida.",
+        "la": "Domine, fac me sanctum, etiam si mihi vita constet.",
+        "pr": "DÓ-mi-ne, fak me SÁNK-tum, É-tsi-am si MÍ-ki VÍ-ta KÔNS-tet.",
+        "destaque": true
+      },
+      {
+        "pt": "Que eu não anteponha coisa alguma à vossa vontade, não me aparte jamais de vossa graça e, perseverando até o fim, alcance a santidade para a qual me chamastes.",
+        "la": "Ut nihil voluntati tuae anteponam, numquam a gratia tua recedam, et, usque in finem perseverans, sanctitatem consequar ad quam me vocasti.",
+        "pr": "ut NÍ-kil vo-lun-TÁ-ti TÚ-e an-te-PÓ-nam, NÚM-kuam a GRÁ-tsi-a TÚ-a re-TCHÉ-dam, et, ÚS-kue in FÍ-nem per-se-VÉ-rans, sank-ti-TÁ-tem KÔN-se-kuar ad kuam me vo-KÁS-ti."
+      },
+      {
+        "pt": "Amém.",
+        "la": "Amen.",
+        "pr": "Á-men."
+      }
+    ]
   }
 ];

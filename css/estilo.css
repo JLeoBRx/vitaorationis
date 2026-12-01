@@ -175,6 +175,9 @@ main {
 /* R forte (vibrante) na pronúncia */
 .rf { font-weight: 700; text-decoration: underline; text-underline-offset: .18em; color: #ff6b5e; }
 
+/* frases em destaque */
+.verso.destaque .pt, .verso.destaque .la { font-weight: 700; }
+
 /* ligadura entre palavras ditas juntas */
 .liga {
   display: inline-block;
