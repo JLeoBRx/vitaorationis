@@ -4919,5 +4919,28 @@ const ORACOES = [
         "vr": "R"
       }
     ]
+  },
+  {
+    "id": "santo-anjo",
+    "titulo": "Santo Anjo do Senhor",
+    "tituloLatim": "Angele Dei",
+    "curta": true,
+    "versos": [
+      {
+        "pt": "Santo Anjo do Senhor, meu zeloso guardador,",
+        "la": "Angele Dei, qui custos es mei,",
+        "pr": "ÁN-dje-le DÉ-i, kui KÚS-tos es MÉ-i,"
+      },
+      {
+        "pt": "se a ti me confiou a piedade divina,",
+        "la": "me tibi commissum pietate superna",
+        "pr": "me TÍ-bi kom-MÍS-sum pi-e-TÁ-te su-PÉR-na"
+      },
+      {
+        "pt": "sempre me rege, me guarda, me governa e ilumina. Amém.",
+        "la": "illumina, custodi, rege et guberna. Amen.",
+        "pr": "il-LÚ-mi-na, kus-TÓ-di, RÉ-dje et gu-BÉR-na. Á-men."
+      }
+    ]
   }
 ];
