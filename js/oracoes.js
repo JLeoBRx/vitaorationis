@@ -562,277 +562,274 @@ const ORACOES = [
         "pr": "SÁNK-ta TRÍ-ni-tas, Ú-nus DÉ-us, mi-ze-RÉ-re NÓ-bis."
       },
       {
-        "rubrica": "A cada invocação seguinte responde-se: rogai por nós · ora pro nobis · óra pro nóbis"
+        "pt": "Santa Maria, rogai por nós.",
+        "la": "Sancta Maria, ora pro nobis.",
+        "pr": "SÁNK-ta ma-RÍ-a, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Santa Maria,",
-        "la": "Sancta Maria,",
-        "pr": "SÁNK-ta ma-RÍ-a,"
+        "pt": "Santa Mãe de Deus, rogai por nós.",
+        "la": "Sancta Dei Genetrix, ora pro nobis.",
+        "pr": "SÁNK-ta DÉ-i dje-NÉ-triks, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Santa Mãe de Deus,",
-        "la": "Sancta Dei Genetrix,",
-        "pr": "SÁNK-ta DÉ-i dje-NÉ-triks,"
+        "pt": "Santa Virgem das virgens, rogai por nós.",
+        "la": "Sancta Virgo virginum, ora pro nobis.",
+        "pr": "SÁNK-ta VÍR-djo VÍR-dji-num, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Santa Virgem das virgens,",
-        "la": "Sancta Virgo virginum,",
-        "pr": "SÁNK-ta VÍR-djo VÍR-dji-num,"
+        "pt": "Mãe de Cristo, rogai por nós.",
+        "la": "Mater Christi, ora pro nobis.",
+        "pr": "MÁ-ter KRÍS-ti, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe de Cristo,",
-        "la": "Mater Christi,",
-        "pr": "MÁ-ter KRÍS-ti,"
+        "pt": "Mãe da Igreja, rogai por nós.",
+        "la": "Mater Ecclesiae, ora pro nobis.",
+        "pr": "MÁ-ter e-KLÉ-zi-e, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe da Igreja,",
-        "la": "Mater Ecclesiae,",
-        "pr": "MÁ-ter e-KLÉ-zi-e,"
+        "pt": "Mãe de misericórdia, rogai por nós.",
+        "la": "Mater misericordiae, ora pro nobis.",
+        "pr": "MÁ-ter mi-ze-ri-KÓR-di-e, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe de misericórdia,",
-        "la": "Mater misericordiae,",
-        "pr": "MÁ-ter mi-ze-ri-KÓR-di-e,"
+        "pt": "Mãe da divina graça, rogai por nós.",
+        "la": "Mater divinae gratiae, ora pro nobis.",
+        "pr": "MÁ-ter di-VÍ-ne GRÁ-tsi-e, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe da divina graça,",
-        "la": "Mater divinae gratiae,",
-        "pr": "MÁ-ter di-VÍ-ne GRÁ-tsi-e,"
+        "pt": "Mãe da esperança, rogai por nós.",
+        "la": "Mater spei, ora pro nobis.",
+        "pr": "MÁ-ter SPÉ-i, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe da esperança,",
-        "la": "Mater spei,",
-        "pr": "MÁ-ter SPÉ-i,"
+        "pt": "Mãe puríssima, rogai por nós.",
+        "la": "Mater purissima, ora pro nobis.",
+        "pr": "MÁ-ter pu-RÍS-si-ma, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe puríssima,",
-        "la": "Mater purissima,",
-        "pr": "MÁ-ter pu-RÍS-si-ma,"
+        "pt": "Mãe castíssima, rogai por nós.",
+        "la": "Mater castissima, ora pro nobis.",
+        "pr": "MÁ-ter kas-TÍS-si-ma, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe castíssima,",
-        "la": "Mater castissima,",
-        "pr": "MÁ-ter kas-TÍS-si-ma,"
+        "pt": "Mãe sempre virgem, rogai por nós.",
+        "la": "Mater inviolata, ora pro nobis.",
+        "pr": "MÁ-ter in-vi-o-LÁ-ta, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe sempre virgem,",
-        "la": "Mater inviolata,",
-        "pr": "MÁ-ter in-vi-o-LÁ-ta,"
+        "pt": "Mãe imaculada, rogai por nós.",
+        "la": "Mater intemerata, ora pro nobis.",
+        "pr": "MÁ-ter in-te-me-RÁ-ta, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe imaculada,",
-        "la": "Mater intemerata,",
-        "pr": "MÁ-ter in-te-me-RÁ-ta,"
+        "pt": "Mãe amável, rogai por nós.",
+        "la": "Mater amabilis, ora pro nobis.",
+        "pr": "MÁ-ter a-MÁ-bi-lis, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe amável,",
-        "la": "Mater amabilis,",
-        "pr": "MÁ-ter a-MÁ-bi-lis,"
+        "pt": "Mãe admirável, rogai por nós.",
+        "la": "Mater admirabilis, ora pro nobis.",
+        "pr": "MÁ-ter ad-mi-RÁ-bi-lis, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe admirável,",
-        "la": "Mater admirabilis,",
-        "pr": "MÁ-ter ad-mi-RÁ-bi-lis,"
+        "pt": "Mãe do bom conselho, rogai por nós.",
+        "la": "Mater boni consilii, ora pro nobis.",
+        "pr": "MÁ-ter BÓ-ni kon-SÍ-li-i, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe do bom conselho,",
-        "la": "Mater boni consilii,",
-        "pr": "MÁ-ter BÓ-ni kon-SÍ-li-i,"
+        "pt": "Mãe do Criador, rogai por nós.",
+        "la": "Mater Creatoris, ora pro nobis.",
+        "pr": "MÁ-ter kre-a-TÓ-ris, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe do Criador,",
-        "la": "Mater Creatoris,",
-        "pr": "MÁ-ter kre-a-TÓ-ris,"
+        "pt": "Mãe do Salvador, rogai por nós.",
+        "la": "Mater Salvatoris, ora pro nobis.",
+        "pr": "MÁ-ter sal-va-TÓ-ris, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Mãe do Salvador,",
-        "la": "Mater Salvatoris,",
-        "pr": "MÁ-ter sal-va-TÓ-ris,"
+        "pt": "Virgem prudentíssima, rogai por nós.",
+        "la": "Virgo prudentissima, ora pro nobis.",
+        "pr": "VÍR-djo pru-den-TÍS-si-ma, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Virgem prudentíssima,",
-        "la": "Virgo prudentissima,",
-        "pr": "VÍR-djo pru-den-TÍS-si-ma,"
+        "pt": "Virgem venerável, rogai por nós.",
+        "la": "Virgo veneranda, ora pro nobis.",
+        "pr": "VÍR-djo ve-ne-RÁN-da, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Virgem venerável,",
-        "la": "Virgo veneranda,",
-        "pr": "VÍR-djo ve-ne-RÁN-da,"
+        "pt": "Virgem louvável, rogai por nós.",
+        "la": "Virgo praedicanda, ora pro nobis.",
+        "pr": "VÍR-djo pre-di-KÁN-da, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Virgem louvável,",
-        "la": "Virgo praedicanda,",
-        "pr": "VÍR-djo pre-di-KÁN-da,"
+        "pt": "Virgem poderosa, rogai por nós.",
+        "la": "Virgo potens, ora pro nobis.",
+        "pr": "VÍR-djo PÓ-tens, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Virgem poderosa,",
-        "la": "Virgo potens,",
-        "pr": "VÍR-djo PÓ-tens,"
+        "pt": "Virgem clemente, rogai por nós.",
+        "la": "Virgo clemens, ora pro nobis.",
+        "pr": "VÍR-djo KLÉ-mens, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Virgem clemente,",
-        "la": "Virgo clemens,",
-        "pr": "VÍR-djo KLÉ-mens,"
+        "pt": "Virgem fiel, rogai por nós.",
+        "la": "Virgo fidelis, ora pro nobis.",
+        "pr": "VÍR-djo fi-DÉ-lis, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Virgem fiel,",
-        "la": "Virgo fidelis,",
-        "pr": "VÍR-djo fi-DÉ-lis,"
+        "pt": "Espelho de justiça, rogai por nós.",
+        "la": "Speculum iustitiae, ora pro nobis.",
+        "pr": "SPÉ-ku-lum ius-TÍ-tsi-e, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Espelho de justiça,",
-        "la": "Speculum iustitiae,",
-        "pr": "SPÉ-ku-lum ius-TÍ-tsi-e,"
+        "pt": "Sede da sabedoria, rogai por nós.",
+        "la": "Sedes sapientiae, ora pro nobis.",
+        "pr": "SÉ-des sa-pi-ÊN-tsi-e, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Sede da sabedoria,",
-        "la": "Sedes sapientiae,",
-        "pr": "SÉ-des sa-pi-ÊN-tsi-e,"
+        "pt": "Causa da nossa alegria, rogai por nós.",
+        "la": "Causa nostrae laetitiae, ora pro nobis.",
+        "pr": "KÁU-za NÓS-tre le-TÍ-tsi-e, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Causa da nossa alegria,",
-        "la": "Causa nostrae laetitiae,",
-        "pr": "KÁU-za NÓS-tre le-TÍ-tsi-e,"
+        "pt": "Vaso espiritual, rogai por nós.",
+        "la": "Vas spirituale, ora pro nobis.",
+        "pr": "vas spi-ri-tu-Á-le, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Vaso espiritual,",
-        "la": "Vas spirituale,",
-        "pr": "vas spi-ri-tu-Á-le,"
+        "pt": "Vaso honorífico, rogai por nós.",
+        "la": "Vas honorabile, ora pro nobis.",
+        "pr": "vas o-no-RÁ-bi-le, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Vaso honorífico,",
-        "la": "Vas honorabile,",
-        "pr": "vas o-no-RÁ-bi-le,"
+        "pt": "Vaso insigne de devoção, rogai por nós.",
+        "la": "Vas insigne devotionis, ora pro nobis.",
+        "pr": "vas in-SÍ-nhe de-vo-tsi-Ó-nis, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Vaso insigne de devoção,",
-        "la": "Vas insigne devotionis,",
-        "pr": "vas in-SÍ-nhe de-vo-tsi-Ó-nis,"
+        "pt": "Rosa mística, rogai por nós.",
+        "la": "Rosa mystica, ora pro nobis.",
+        "pr": "RÓ-za MÍS-ti-ka, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rosa mística,",
-        "la": "Rosa mystica,",
-        "pr": "RÓ-za MÍS-ti-ka,"
+        "pt": "Torre de Davi, rogai por nós.",
+        "la": "Turris Davidica, ora pro nobis.",
+        "pr": "TÚR-ris da-VÍ-di-ka, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Torre de Davi,",
-        "la": "Turris Davidica,",
-        "pr": "TÚR-ris da-VÍ-di-ka,"
+        "pt": "Torre de marfim, rogai por nós.",
+        "la": "Turris eburnea, ora pro nobis.",
+        "pr": "TÚR-ris e-BÚR-ne-a, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Torre de marfim,",
-        "la": "Turris eburnea,",
-        "pr": "TÚR-ris e-BÚR-ne-a,"
+        "pt": "Casa de ouro, rogai por nós.",
+        "la": "Domus aurea, ora pro nobis.",
+        "pr": "DÓ-mus ÁU-re-a, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Casa de ouro,",
-        "la": "Domus aurea,",
-        "pr": "DÓ-mus ÁU-re-a,"
+        "pt": "Arca da aliança, rogai por nós.",
+        "la": "Foederis arca, ora pro nobis.",
+        "pr": "FÉ-de-ris ÁR-ka, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Arca da aliança,",
-        "la": "Foederis arca,",
-        "pr": "FÉ-de-ris ÁR-ka,"
+        "pt": "Porta do céu, rogai por nós.",
+        "la": "Ianua caeli, ora pro nobis.",
+        "pr": "IÁ-nu-a TCHÉ-li, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Porta do céu,",
-        "la": "Ianua caeli,",
-        "pr": "IÁ-nu-a TCHÉ-li,"
+        "pt": "Estrela da manhã, rogai por nós.",
+        "la": "Stella matutina, ora pro nobis.",
+        "pr": "STÉL-la ma-tu-TÍ-na, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Estrela da manhã,",
-        "la": "Stella matutina,",
-        "pr": "STÉL-la ma-tu-TÍ-na,"
+        "pt": "Saúde dos enfermos, rogai por nós.",
+        "la": "Salus infirmorum, ora pro nobis.",
+        "pr": "SÁ-lus in-fir-MÓ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Saúde dos enfermos,",
-        "la": "Salus infirmorum,",
-        "pr": "SÁ-lus in-fir-MÓ-rum,"
+        "pt": "Refúgio dos pecadores, rogai por nós.",
+        "la": "Refugium peccatorum, ora pro nobis.",
+        "pr": "re-FÚ-dji-um pek-ka-TÓ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Refúgio dos pecadores,",
-        "la": "Refugium peccatorum,",
-        "pr": "re-FÚ-dji-um pek-ka-TÓ-rum,"
+        "pt": "Conforto dos migrantes, rogai por nós.",
+        "la": "Solacium migrantium, ora pro nobis.",
+        "pr": "so-LÁ-tsi-um mi-GRÁN-tsi-um, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Conforto dos migrantes,",
-        "la": "Solacium migrantium,",
-        "pr": "so-LÁ-tsi-um mi-GRÁN-tsi-um,"
+        "pt": "Consoladora dos aflitos, rogai por nós.",
+        "la": "Consolatrix afflictorum, ora pro nobis.",
+        "pr": "kon-so-LÁ-triks a-flik-TÓ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Consoladora dos aflitos,",
-        "la": "Consolatrix afflictorum,",
-        "pr": "kon-so-LÁ-triks a-flik-TÓ-rum,"
+        "pt": "Auxílio dos cristãos, rogai por nós.",
+        "la": "Auxilium Christianorum, ora pro nobis.",
+        "pr": "auk-SÍ-li-um kris-ti-a-NÓ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Auxílio dos cristãos,",
-        "la": "Auxilium Christianorum,",
-        "pr": "auk-SÍ-li-um kris-ti-a-NÓ-rum,"
+        "pt": "Rainha dos Anjos, rogai por nós.",
+        "la": "Regina Angelorum, ora pro nobis.",
+        "pr": "re-DJÍ-na an-dje-LÓ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha dos Anjos,",
-        "la": "Regina Angelorum,",
-        "pr": "re-DJÍ-na an-dje-LÓ-rum,"
+        "pt": "Rainha dos Patriarcas, rogai por nós.",
+        "la": "Regina Patriarcharum, ora pro nobis.",
+        "pr": "re-DJÍ-na pa-tri-ar-KÁ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha dos Patriarcas,",
-        "la": "Regina Patriarcharum,",
-        "pr": "re-DJÍ-na pa-tri-ar-KÁ-rum,"
+        "pt": "Rainha dos Profetas, rogai por nós.",
+        "la": "Regina Prophetarum, ora pro nobis.",
+        "pr": "re-DJÍ-na pro-fe-TÁ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha dos Profetas,",
-        "la": "Regina Prophetarum,",
-        "pr": "re-DJÍ-na pro-fe-TÁ-rum,"
+        "pt": "Rainha dos Apóstolos, rogai por nós.",
+        "la": "Regina Apostolorum, ora pro nobis.",
+        "pr": "re-DJÍ-na a-pos-to-LÓ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha dos Apóstolos,",
-        "la": "Regina Apostolorum,",
-        "pr": "re-DJÍ-na a-pos-to-LÓ-rum,"
+        "pt": "Rainha dos Mártires, rogai por nós.",
+        "la": "Regina Martyrum, ora pro nobis.",
+        "pr": "re-DJÍ-na MÁR-ti-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha dos Mártires,",
-        "la": "Regina Martyrum,",
-        "pr": "re-DJÍ-na MÁR-ti-rum,"
+        "pt": "Rainha dos Confessores, rogai por nós.",
+        "la": "Regina Confessorum, ora pro nobis.",
+        "pr": "re-DJÍ-na kon-fes-SÓ-rum, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha dos Confessores,",
-        "la": "Regina Confessorum,",
-        "pr": "re-DJÍ-na kon-fes-SÓ-rum,"
+        "pt": "Rainha das Virgens, rogai por nós.",
+        "la": "Regina Virginum, ora pro nobis.",
+        "pr": "re-DJÍ-na VÍR-dji-num, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha das Virgens,",
-        "la": "Regina Virginum,",
-        "pr": "re-DJÍ-na VÍR-dji-num,"
+        "pt": "Rainha de todos os Santos, rogai por nós.",
+        "la": "Regina Sanctorum omnium, ora pro nobis.",
+        "pr": "re-DJÍ-na sank-TÓ-rum ÔM-ni-um, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha de todos os Santos,",
-        "la": "Regina Sanctorum omnium,",
-        "pr": "re-DJÍ-na sank-TÓ-rum ÔM-ni-um,"
+        "pt": "Rainha concebida sem pecado original, rogai por nós.",
+        "la": "Regina sine labe originali concepta, ora pro nobis.",
+        "pr": "re-DJÍ-na SÍ-ne LÁ-be o-ri-dji-NÁ-le kon-TCHÉP-ta, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha concebida sem pecado original,",
-        "la": "Regina sine labe originali concepta,",
-        "pr": "re-DJÍ-na SÍ-ne LÁ-be o-ri-dji-NÁ-le kon-TCHÉP-ta,"
+        "pt": "Rainha assunta ao céu, rogai por nós.",
+        "la": "Regina in caelum assumpta, ora pro nobis.",
+        "pr": "re-DJÍ-na in TCHÉ-lum as-SÚMP-ta, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha assunta ao céu,",
-        "la": "Regina in caelum assumpta,",
-        "pr": "re-DJÍ-na in TCHÉ-lum as-SÚMP-ta,"
+        "pt": "Rainha do sacratíssimo Rosário, rogai por nós.",
+        "la": "Regina sacratissimi Rosarii, ora pro nobis.",
+        "pr": "re-DJÍ-na sa-kra-TÍS-si-mi ro-ZÁ-ri-i, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha do sacratíssimo Rosário,",
-        "la": "Regina sacratissimi Rosarii,",
-        "pr": "re-DJÍ-na sa-kra-TÍS-si-mi ro-ZÁ-ri-i,"
+        "pt": "Rainha da família, rogai por nós.",
+        "la": "Regina familiae, ora pro nobis.",
+        "pr": "re-DJÍ-na fa-MÍ-li-e, Ó-ra pro NÓ-bis."
       },
       {
-        "pt": "Rainha da família,",
-        "la": "Regina familiae,",
-        "pr": "re-DJÍ-na fa-MÍ-li-e,"
-      },
-      {
-        "pt": "Rainha da paz,",
-        "la": "Regina pacis,",
-        "pr": "re-DJÍ-na PÁ-tchis,"
+        "pt": "Rainha da paz, rogai por nós.",
+        "la": "Regina pacis, ora pro nobis.",
+        "pr": "re-DJÍ-na PÁ-tchis, Ó-ra pro NÓ-bis."
       },
       {
         "pt": "Cordeiro de Deus, que tirais o pecado do mundo, perdoai-nos, Senhor.",
