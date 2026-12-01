@@ -4839,5 +4839,85 @@ const ORACOES = [
         "pr": "fi-DÉ-li-um Á-ni-me per mi-ze-ri-KÓR-di-am DÉ-i re-kui-ÉS-kant in PÁ-tche. Á-men."
       }
     ]
+  },
+  {
+    "id": "bencao-mesa",
+    "titulo": "Bênção da Mesa",
+    "tituloLatim": "Benedictio Mensae",
+    "curta": true,
+    "versos": [
+      {
+        "pt": "Abençoai.",
+        "la": "Benedicite.",
+        "pr": "be-ne-DÍ-tchi-te.",
+        "vr": "V"
+      },
+      {
+        "pt": "Abençoai.",
+        "la": "Benedicite.",
+        "pr": "be-ne-DÍ-tchi-te.",
+        "vr": "R"
+      },
+      {
+        "pt": "Os olhos de todos esperam em Vós, Senhor.",
+        "la": "Oculi omnium in te sperant, Domine.",
+        "pr": "Ó-ku-li ÔM-ni-um in te SPÉ-rant, DÓ-mi-ne.",
+        "vr": "V"
+      },
+      {
+        "pt": "E Vós lhes dais o alimento no tempo oportuno.",
+        "la": "Et tu das illis escam in tempore opportuno.",
+        "pr": "et tu das ÍL-lis ÉS-kam in TÊM-po-re op-por-TÚ-no.",
+        "vr": "R"
+      },
+      {
+        "pt": "Abri a Vossa mão.",
+        "la": "Aperis tu manum tuam.",
+        "pr": "Á-pe-ris tu MÁ-num TÚ-am.",
+        "vr": "V"
+      },
+      {
+        "pt": "E saciai todos os seres vivos com a Vossa bênção.",
+        "la": "Et imples omne animal benedictione.",
+        "pr": "et ÍM-ples ÔM-ne Á-ni-mal be-ne-dik-tsi-Ó-ne.",
+        "vr": "R"
+      },
+      {
+        "pt": "Oremos.",
+        "la": "Oremus.",
+        "pr": "o-RÉ-mus."
+      },
+      {
+        "pt": "Abençoai, Senhor, a nós e a estes dons que vamos receber de Vossa generosidade. Por Cristo, nosso Senhor.",
+        "la": "Benedic, Domine, nos et haec tua dona, quae de tua largitate sumus sumpturi. Per Christum Dominum nostrum.",
+        "pr": "BÉ-ne-dik, DÓ-mi-ne, nos et ek TÚ-a DÓ-na, kue de TÚ-a lar-dji-TÁ-te SÚ-mus sump-TÚ-ri. per KRÍS-tum DÓ-mi-num NÓS-trum."
+      },
+      {
+        "pt": "Amém.",
+        "la": "Amen.",
+        "pr": "Á-men.",
+        "vr": "R"
+      }
+    ]
+  },
+  {
+    "id": "acao-gracas-mesa",
+    "titulo": "Ação de Graças após as refeições",
+    "tituloLatim": "Gratiarum actio post mensam",
+    "curta": true,
+    "versos": [
+      {
+        "pt": "Nós Vos damos graças, Deus todo-poderoso, por todos os Vossos benefícios.",
+        "la": "Agimus tibi gratias, omnipotens Deus, pro universis beneficiis tuis.",
+        "pr": "Á-dji-mus TÍ-bi GRÁ-tsi-as, om-NÍ-po-tens DÉ-us, pro u-ni-VÉR-sis be-ne-FÍ-tchi-is TÚ-is.",
+        "vr": "V"
+      },
+      {
+        "pt": "Vós que viveis e reinais pelos séculos dos séculos. Amém.",
+        "la": "Qui vivis et regnas in saecula saeculorum. Amen.",
+        "pr": "kui VÍ-vis et RÉ-nhas in SÉ-ku-la se-ku-LÓ-rum. Á-men.",
+        "vr": "R"
+      }
+    ]
   }
 ];
