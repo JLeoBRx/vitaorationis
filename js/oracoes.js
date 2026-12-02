@@ -3973,13 +3973,9 @@ const ORACOES = [
         "pr": "PÉ-ti-te, et at-tchi-pi-É-tis; KUÉ-ri-te, et in-ve-ni-É-tis; pul-SÁ-te, et a-pe-ri-É-tur VÓ-bis."
       },
       {
-        "pt": "Eu bato, procuro e peço esta graça que me é tão necessária:",
-        "la": "Ego pulso, quaero et peto hanc gratiam mihi tam necessariam:",
-        "pr": "É-go PÚL-so, KUÉ-ro‿et PÉ-to ank GRÁ-tsi-am MÍ-ki tam ne-tches-SÁ-ri-am:"
-      },
-      {
-        "rubrica": "(pedir a graça)",
-        "vezes": true
+        "pt": "Eu bato, procuro e peço esta graça que me é tão necessária, pela intenção de Maria, minha Mãe e Senhora.",
+        "la": "Ego pulso, quaero et peto hanc gratiam mihi tam necessariam, ad intentionem Mariae, Matris et Dominae meae.",
+        "pr": "É-go PÚL-so, KUÉ-ro et PÉ-to ank GRÁ-tsi-am MÍ-ki tam ne-tches-SÁ-ri-am, ad in-ten-tsi-Ó-nem ma-RÍ-e, MÁ-tris et DÓ-mi-ne MÉ-e."
       },
       {
         "pt": "Tudo para maior glória de Deus e bem de vossos filhos. Amém.",
