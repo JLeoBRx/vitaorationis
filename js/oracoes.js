@@ -1193,7 +1193,7 @@ const ORACOES = [
       {
         "pt": "Ave, Maria, Esposa do Espírito Santo;\nAve, Maria, templo da Santíssima Trindade;",
         "la": "Ave, Maria, Sponsa Spiritus Sancti;\nAve, Maria, Templum totius Trinitatis;",
-        "pr": "Á-ve, ma-RI-a, SPÓN-sa SPI-ri-tus SÁNK-ti;\nÁ-ve, ma-RI-a, TÉM-plum to-TSI-us tri-ni-TÁ-tis;"
+        "pr": "Á-ve, ma-RI-a, SPÓN-sa SPI-ri-tus SÁNK-ti;\nÁ-ve, ma-RI-a, TÉM-plum to-TI-us tri-ni-TÁ-tis;"
       },
       {
         "pt": "Ave, Maria, Senhora minha, meu bem, meu amor, Rainha do meu coração,",
@@ -1287,7 +1287,7 @@ const ORACOES = [
       {
         "pt": "Deus vos salve, filha de Deus Pai!\nDeus vos salve, mãe de Deus Filho!\nDeus vos salve, esposa do Espírito Santo!\nDeus vos salve, sacrário da Santíssima Trindade!",
         "la": "Ave, Filia Dei Patris!\nAve, Mater Dei Filii!\nAve, Sponsa Spiritus Sancti!\nAve, Sacrarium totius Trinitatis!",
-        "pr": "Á-ve, FI-li-a DÉ-i PÁ-tris!\nÁ-ve, MÁ-ter DÉ-i FI-li-i!\nÁ-ve, SPÓN-sa SPI-ri-tus SÁNK-ti!\nÁ-ve, sa-KRÁ-ri-um to-TSI-us tri-ni-TÁ-tis!"
+        "pr": "Á-ve, FI-li-a DÉ-i PÁ-tris!\nÁ-ve, MÁ-ter DÉ-i FI-li-i!\nÁ-ve, SPÓN-sa SPI-ri-tus SÁNK-ti!\nÁ-ve, sa-KRÁ-ri-um to-TI-us tri-ni-TÁ-tis!"
       },
       {
         "secao": "Matinas",
@@ -2966,7 +2966,7 @@ const ORACOES = [
       {
         "pt": "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
         "la": "Sanctus Deus, Sanctus Fortis, Sanctus Immortalis, miserere nobis et totius mundi.",
-        "pr": "SÁNK-tus DÉ-us, SÁNK-tus FÓR-tis, SÁNK-tus im-mor-TÁ-lis, mi-ze-RÉ-re NÓ-bis et to-TSI-us MUN-di."
+        "pr": "SÁNK-tus DÉ-us, SÁNK-tus FÓR-tis, SÁNK-tus im-mor-TÁ-lis, mi-ze-RÉ-re NÓ-bis et to-TI-us MUN-di."
       },
       {
         "rubrica": "(3 vezes)",
@@ -2982,12 +2982,12 @@ const ORACOES = [
       {
         "pt": "Eterno Pai, eu Vos ofereço o Corpo e Sangue, Alma e Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
         "la": "Pater aeterne, offero tibi Corpus et Sanguinem, Animam et Divinitatem dilectissimi Filii tui, Domini nostri Iesu Christi, in propitiationem pro peccatis nostris et totius mundi.",
-        "pr": "PÁ-ter e-TÉR-ne, ÓF-fe-ro TI-bi KÓR-pus et SÁN-güi-nem, Á-ni-mam et di-vi-ni-TÁ-tem di-lek-TIS-si-mi FI-li-i TU-i, DÓ-mi-ni NÓS-tri IÉ-zu KRIS-ti, in pro-pi-tsi-a-tsi-Ó-nem pro pek-KÁ-tis NÓS-tris et to-TSI-us MUN-di."
+        "pr": "PÁ-ter e-TÉR-ne, ÓF-fe-ro TI-bi KÓR-pus et SÁN-güi-nem, Á-ni-mam et di-vi-ni-TÁ-tem di-lek-TIS-si-mi FI-li-i TU-i, DÓ-mi-ni NÓS-tri IÉ-zu KRIS-ti, in pro-pi-tsi-a-tsi-Ó-nem pro pek-KÁ-tis NÓS-tris et to-TI-us MUN-di."
       },
       {
         "pt": "Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
         "la": "Pro dolorosa eius passione, miserere nobis et totius mundi.",
-        "pr": "pro do-lo-RÓ-za É-ius pas-si-Ó-ne, mi-ze-RÉ-re NÓ-bis et to-TSI-us MUN-di."
+        "pr": "pro do-lo-RÓ-za É-ius pas-si-Ó-ne, mi-ze-RÉ-re NÓ-bis et to-TI-us MUN-di."
       },
       {
         "rubrica": "(10 vezes)",
