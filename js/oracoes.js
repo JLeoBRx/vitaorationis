@@ -4192,7 +4192,7 @@ const ORACOES = [
       {
         "pt": "Deus vos salve, Excelso\nSenhor compassivo,\nDas almas que penam\nEntre o fogo vivo.",
         "la": "Salve, excelse\nDomine misericors\nanimarum quae puniuntur\nin igne vivo.",
-        "pr": "SÁL-ve, eks-TCHÉL-se\nDÓ-mi-ne mi-ZÉ-ri-kors\na-ni-MÁ-rum küe pu-ni-UN-tur\nin I-nhe VI-vo."
+        "pr": "SÁL-ve, ek-SHÉL-se\nDÓ-mi-ne mi-ZÉ-ri-kors\na-ni-MÁ-rum küe pu-ni-UN-tur\nin I-nhe VI-vo."
       },
       {
         "pt": "Segundo Batismo,\nLhes dai, meu Senhor,\nBatismo de fogo\nPurificador.",
@@ -4295,7 +4295,7 @@ const ORACOES = [
       {
         "pt": "Por tal excelência\nQue em vós adoramos,\nSocorrei as almas,\nPor quem suplicamos.",
         "la": "Per tantam excellentiam\nquam in te adoramus,\nsubveni animabus\npro quibus supplicamus.",
-        "pr": "per TÁN-tam eks-tchel-LÉN-tsi-am\nküam in te a-do-RÁ-mus,\nSUB-ve-ni a-ni-MÁ-bus\npro KÜI-bus sup-pli-KÁ-mus."
+        "pr": "per TÁN-tam ek-shel-LÉN-tsi-am\nküam in te a-do-RÁ-mus,\nSUB-ve-ni a-ni-MÁ-bus\npro KÜI-bus sup-pli-KÁ-mus."
       },
       {
         "pt": "Tão aferrolhadas,\nComo Manassés,\nMover não podem\nSuas mãos nem pés.",
