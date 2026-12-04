@@ -2783,8 +2783,8 @@ const ORACOES = [
       },
       {
         "pt": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno; levai as almas todas para o céu e socorrei principalmente as que mais precisarem da vossa misericórdia.",
-        "la": "O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, perduc in caelum omnes animas, praesertim illas quae misericordiae tuae maxime indigent.",
-        "pr": "o mi IÉ-zu, di-MÍT-te NÓ-bis DÉ-bi-ta NÓS-tra, LÍ-be-ra nos ab‿Í-nhe in-FÉR-ni, per-DÚK in TCHÉ-lum ÔM-nes Á-ni-mas, pre-ZÉR-tim ÍL-las kue mi-ze-ri-KÓR-di-e TÚ-e MÁK-si-me in-DÍ-djent."
+        "la": "O pie Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, perduc in caelum omnes animas, praesertim illas, quae maxime indigent misericordiae tuae.",
+        "pr": "o PÍ-e IÉ-zu, di-MÍT-te NÓ-bis DÉ-bi-ta NÓS-tra, LÍ-be-ra nos ab Í-nhe in-FÉR-ni, PÉR-duk in TCHÉ-lum ÔM-nes Á-ni-mas, pre-ZÉR-tim ÍL-las, kue MÁK-si-me in-DÍ-djent mi-ze-ri-KÓR-di-e TÚ-e."
       }
     ],
     "versos": [
