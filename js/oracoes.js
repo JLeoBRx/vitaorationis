@@ -1419,7 +1419,7 @@ const ORACOES = [
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rêku-IÉS-kant‿in PÁ-tchê.",
+        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rê-küi-ÉS-kant‿in PÁ-tchê.",
         "vr": "V"
       },
       {
@@ -1553,7 +1553,7 @@ const ORACOES = [
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rêku-IÉS-kant‿in PÁ-tchê.",
+        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rê-küi-ÉS-kant‿in PÁ-tchê.",
         "vr": "V"
       },
       {
@@ -1687,7 +1687,7 @@ const ORACOES = [
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rêku-IÉS-kant‿in PÁ-tchê.",
+        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rê-küi-ÉS-kant‿in PÁ-tchê.",
         "vr": "V"
       },
       {
@@ -1821,7 +1821,7 @@ const ORACOES = [
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rêku-IÉS-kant‿in PÁ-tchê.",
+        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rê-küi-ÉS-kant‿in PÁ-tchê.",
         "vr": "V"
       },
       {
@@ -1955,7 +1955,7 @@ const ORACOES = [
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rêku-IÉS-kant‿in PÁ-tchê.",
+        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rê-küi-ÉS-kant‿in PÁ-tchê.",
         "vr": "V"
       },
       {
@@ -2089,7 +2089,7 @@ const ORACOES = [
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rêku-IÉS-kant‿in PÁ-tchê.",
+        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rê-küi-ÉS-kant‿in PÁ-tchê.",
         "vr": "V"
       },
       {
@@ -2235,7 +2235,7 @@ const ORACOES = [
       {
         "pt": "As almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
         "la": "Fidelium animae per misericordiam Dei requiescant in pace.",
-        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rêku-IÉS-kant‿in PÁ-tchê.",
+        "pr": "fi-DÉ-li-um Á-ni-mê pêr mi-zê-ri-KÓR-di-am DÊ-i rê-küi-ÉS-kant‿in PÁ-tchê.",
         "vr": "V"
       },
       {
