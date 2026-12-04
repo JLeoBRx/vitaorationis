@@ -226,7 +226,7 @@
   aplicaTam();
 
   /* ---------- versão (aparece no rodapé) ---------- */
-  const VERSAO_SITE = "47";
+  const VERSAO_SITE = "48";
   const elVersao = document.getElementById("versao");
   if (elVersao) elVersao.textContent = "versão " + VERSAO_SITE;
 
