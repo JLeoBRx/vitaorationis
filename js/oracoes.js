@@ -2862,7 +2862,8 @@ const ORACOES = [
       },
       {
         "pt": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno; levai as almas todas para o céu e socorrei principalmente as que mais precisarem da vossa misericórdia.",
-        "la": "O pie Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, perduc in caelum omnes animas, praesertim illas, quae maxime indigent misericordiae tuae."
+        "la": "O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, conduc in caelum omnes animas, praesertim illas, quae maxime indigent misericordia tua.",
+        "liga": [12]
       }
     ],
     "versos": [
