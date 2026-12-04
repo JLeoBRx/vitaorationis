@@ -133,27 +133,27 @@ const ORACOES = [
       {
         pt: "Ave Maria, cheia de graça,",
         la: "Ave Maria, gratia plena,",
-        pr: "Á-ve ma-RÍ-a, GRÁ-tsi-a PLÉ-na,"
+        pr: "Á-ve ma-RÍ-a, GRÁ-tsi-a PLÊ-na,"
       },
       {
         pt: "o Senhor é convosco;",
         la: "Dominus tecum.",
-        pr: "DÓ-mi-nus TÉ-kum."
+        pr: "DÓ-mi-nus TÉ-kûm."
       },
       {
         pt: "bendita sois vós entre as mulheres,",
         la: "Benedicta tu in mulieribus,",
-        pr: "be-ne-DÍK-ta tu‿in mu-li-É-ri-bus,"
+        pr: "be-nê-DÍK-ta TÚ‿in mu-li-É-ri-bus,"
       },
       {
         pt: "e bendito é o fruto do vosso ventre, Jesus.",
         la: "et benedictus fructus ventris tui, Iesus.",
-        pr: "et be-ne-DÍK-tus FRÚK-tus VÉN-tris TÚ-i, IÉ-zus."
+        pr: "ét be-nê-DÍK-tus FRÚK-tus VÊN-tris TÚ-i, IÉ-zus."
       },
       {
         pt: "Santa Maria, Mãe de Deus,",
         la: "Sancta Maria, Mater Dei,",
-        pr: "SÁNK-ta ma-RÍ-a, MÁ-ter DÉ-i,"
+        pr: "SÃNK-ta ma-RÍ-a, MÁ-ter DÊ-i,"
       },
       {
         pt: "rogai por nós, pecadores,",
@@ -163,12 +163,12 @@ const ORACOES = [
       {
         pt: "agora e na hora da nossa morte.",
         la: "nunc et in hora mortis nostrae.",
-        pr: "nunk‿et‿in Ó-ra MÓR-tis NÓS-tre."
+        pr: "nunk‿ét‿in Ó-ra MÓR-tis NÓS-trê."
       },
       {
         pt: "Amém.",
         la: "Amen.",
-        pr: "Á-men."
+        pr: "Á-mên."
       }
     ]
   },
