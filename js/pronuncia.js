@@ -1910,7 +1910,7 @@ const PRONUNCIA = {
   "tenebris": { editor: "TÉ-né-bris" },
   "teneris": { editor: "TÉ-né-ris" },
   "tenerrimum": { editor: "té-NÉR-ri-mum" },
-  "tentationem": { editor: "tén-ta-tsi-Ó-ném" },
+  "tentationem": { editor: "tên-ta-tsi-Ô-nêm" },
   "tentationi": { editor: "tén-ta-tsi-Ó-ni" },
   "teque": { editor: "TÉ-küé" },
   "teresia": { editor: "té-RÉ-zi-a" },
