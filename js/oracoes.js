@@ -148,7 +148,7 @@ const ORACOES = [
       {
         pt: "e bendito é o fruto do vosso ventre, Jesus.",
         la: "et benedictus fructus ventris tui, Iesus.",
-        pr: "et be-ne-DÍK-tus FRÚK-tus VÊN-tris TÚ-i, IÉ-zus."
+        pr: "et be-ne-DÍK-tus FRÚK-tus VÉN-tris TÚ-i, IÉ-zus."
       },
       {
         pt: "Santa Maria, Mãe de Deus,",
