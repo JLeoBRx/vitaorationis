@@ -1105,7 +1105,7 @@ const PRONUNCIA = {
   "maris": { editor: "MA-ris" },
   "martyres": { editor: "MAR-ti-rés" },
   "martyrum": { editor: "MAR-ti-rum" },
-  "mater": { editor: "MA-tér", collins: "MA-tér" },
+  "mater": { editor: "MA-têr", collins: "MA-tér" },
   "maternarum": { editor: "ma-tér-NA-rum" },
   "maternas": { editor: "ma-TÉR-nas" },
   "matre": { editor: "MA-tré" },
