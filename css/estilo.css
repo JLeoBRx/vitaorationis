@@ -268,6 +268,17 @@ main {
 .como-ler .teste { background: rgba(232, 193, 90, .08); border-left: 3px solid var(--latim); }
 .como-ler .atencao { background: rgba(224, 87, 74, .08); border-left: 3px solid var(--pronuncia); }
 
+/* ---------- dicionário ---------- */
+.link-dic { color: var(--latim); font-size: .9em; }
+#dic-busca {
+  width: 100%; margin: .4rem 0 1rem; padding: .6rem .8rem; border-radius: 8px;
+  border: 1px solid var(--linha); background: var(--fundo-2); color: var(--texto); font: inherit;
+}
+.dicionario td.la { color: var(--latim); font-style: italic; }
+.dicionario td.pr { color: var(--pronuncia); }
+.dicionario .vazio { color: var(--suave); }
+#modo { min-width: 4.2rem; }
+
 /* ---------- rodapé ---------- */
 .rodape { flex-wrap: wrap; }
 .versao { flex-basis: 100%; text-align: center; opacity: .6; font-size: .9em; }
@@ -290,3 +301,11 @@ main {
 .legenda .pt { background: var(--texto); }
 .legenda .la { background: var(--latim); }
 .legenda .pr { background: var(--pronuncia); }
+
+/* celular estreito: título numa linha só com os quatro botões */
+@media (max-width: 430px) {
+  .marca { font-size: .9rem; letter-spacing: .12em; }
+  .fonte { gap: .25rem; }
+  .fonte button { padding: .3rem .45rem; }
+  #modo { min-width: 0; }
+}

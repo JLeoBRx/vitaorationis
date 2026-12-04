@@ -18,6 +18,7 @@
   <header class="topo">
     <h1 class="marca">Vita Orationis</h1>
     <div class="fonte">
+      <button type="button" id="modo" title="Versão da pronúncia">Editor</button>
       <button type="button" id="ajuda" aria-label="Como ler o latim" aria-expanded="false">?</button>
       <button type="button" id="menor" aria-label="Diminuir letra">A−</button>
       <button type="button" id="maior" aria-label="Aumentar letra">A+</button>
@@ -34,6 +35,7 @@
   <main id="como-ler" class="como-ler" hidden>
     <button type="button" class="fechar" id="fechar-ajuda">‹ Voltar às orações</button>
     <h2>Como ler o latim</h2>
+    <p><a class="link-dic" href="#dicionario">Abrir o dicionário de pronúncia ›</a></p>
     <p class="intro">A linha <span class="cor-pr">vermelha</span> escreve o latim eclesiástico (a pronúncia italiana, usada na Igreja) com letras do português. Ela chega perto, mas alguns sons não têm letra própria. Estas regras completam o que ela não mostra.</p>
 
     <h3>Como ler a linha vermelha</h3>
@@ -145,6 +147,14 @@
     </table>
   </main>
 
+  <main id="dicionario" class="como-ler dicionario" hidden>
+    <button type="button" class="fechar" id="fechar-dic">‹ Voltar</button>
+    <h2>Dicionário de pronúncia</h2>
+    <p class="intro">Cada palavra latina tem uma pronúncia só, usada em todas as orações. <b>Editor</b>: a versão do site, com base no latim do Pe. Paulo Ricardo. <b>Collins</b>: pelo sistema de J. F. Collins (vogal longa fechada, breve aberta) — quando estiver em branco, o site usa a do Editor. O botão no topo troca a versão em todo o site.</p>
+    <input type="search" id="dic-busca" placeholder="Buscar palavra latina…" autocomplete="off">
+    <div id="dic-lista"></div>
+  </main>
+
   <footer class="rodape">
     <span class="legenda"><i class="pt"></i>português</span>
     <span class="legenda"><i class="la"></i>latim</span>
@@ -154,6 +164,7 @@
 
   <script src="js/oracoes.js"></script>
   <script src="js/intencoes.js"></script>
+  <script src="js/pronuncia.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

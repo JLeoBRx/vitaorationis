@@ -91,6 +91,29 @@
     }).join("")}</div>`;
   }
 
+  /* ---------- pronúncia montada pelo dicionário (js/pronuncia.js) ---------- */
+  let MODO = "editor";
+  try { MODO = localStorage.getItem("pronuncia") === "collins" ? "collins" : "editor"; } catch (e) {}
+  const PALAVRA = /[A-Za-zÀ-ÿæœÆŒ]+/g;
+  function formaDe(w) {
+    const e = (typeof PRONUNCIA !== "undefined") && PRONUNCIA[w.toLowerCase()];
+    if (!e) return w;                       // palavra fora do dicionário: mostra o latim
+    return (MODO === "collins" && e.collins) || e.editor;
+  }
+  function montaPr(v) {
+    if (v.pr) return v.pr;                  // pronúncia fixa, escrita à mão
+    const liga = new Set(v.liga || []);
+    let out = "", ult = 0, n = 0;
+    for (const m of v.la.matchAll(PALAVRA)) {
+      let entre = v.la.slice(ult, m.index);
+      if (n > 0 && liga.has(n - 1) && /^[ \t]+$/.test(entre)) entre = "‿";
+      out += entre + formaDe(m[0]);
+      ult = m.index + m[0].length; n++;
+    }
+    return out + v.la.slice(ult);
+  }
+
+  const REG = [];   // versos desenhados, para remontar a pronúncia ao trocar Editor/Collins
   const SINAL = { V: "℣", R: "℟" };
 
   function verso(v, i, o) {
@@ -105,11 +128,11 @@
     if (v.rubrica) return `<p class="rubrica">${esc(v.rubrica)}</p>`;
     const s = v.vr ? `<span class="vr" aria-label="${v.vr === "V" ? "versículo" : "resposta"}">${SINAL[v.vr]}</span>` : "";
     return `
-      <div class="verso${v.vr ? " com-vr" : ""}${v.destaque ? " destaque" : ""}">
+      <div class="verso${v.vr ? " com-vr" : ""}${v.destaque ? " destaque" : ""}" data-v="${REG.push(v) - 1}">
         ${s}
         <p class="pt">${linhas(v.pt)}</p>
         <p class="la" lang="la">${linhas(v.la)}</p>
-        <p class="pr">${pronuncia(v.pr)}</p>
+        <p class="pr">${pronuncia(montaPr(v))}</p>
       </div>`;
   }
 
@@ -140,6 +163,7 @@
     </section>`).join("");
 
   const secoes = [...conteudo.querySelectorAll(".oracao")];
+
 
   function abre(sec, aberta) {
     sec.querySelector(".cabeca").setAttribute("aria-expanded", aberta);
@@ -185,6 +209,51 @@
   abrePeloEndereco();
   atualizaBotao();
 
+  /* ---------- versão da pronúncia: Editor / Collins ---------- */
+  const botaoModo = document.getElementById("modo");
+  function mostraModo() {
+    botaoModo.textContent = MODO === "collins" ? "Collins" : "Editor";
+    botaoModo.classList.toggle("ativo", MODO === "collins");
+  }
+  botaoModo.addEventListener("click", () => {
+    MODO = MODO === "collins" ? "editor" : "collins";
+    try { localStorage.setItem("pronuncia", MODO); } catch (e) {}
+    mostraModo();
+    document.querySelectorAll(".verso[data-v]").forEach(el => {
+      const v = REG[+el.dataset.v], pr = el.querySelector(".pr");
+      if (v && pr) pr.innerHTML = pronuncia(montaPr(v));
+    });
+    montaDicionario();
+  });
+  mostraModo();
+
+  /* ---------- página "Dicionário" ---------- */
+  const dicPag = document.getElementById("dicionario");
+  const dicLista = document.getElementById("dic-lista");
+  const dicBusca = document.getElementById("dic-busca");
+  function contaUsos() {
+    const c = {};
+    const soma = v => { if (v && v.la) for (const m of v.la.matchAll(PALAVRA)) { const k = m[0].toLowerCase(); c[k] = (c[k] || 0) + 1; } };
+    ORACOES.forEach(o => { o.versos.forEach(soma); (o.dezena || []).forEach(soma); });
+    if (typeof INTENCOES !== "undefined") Object.values(INTENCOES).forEach(soma);
+    return c;
+  }
+  let USOS = null;
+  function montaDicionario() {
+    if (dicPag.hidden) return;
+    USOS = USOS || contaUsos();
+    const q = (dicBusca.value || "").trim().toLowerCase();
+    const chaves = Object.keys(PRONUNCIA).filter(k => !q || k.includes(q)).sort((a, b) => a.localeCompare(b));
+    const mostra = f => f ? pronuncia(f) : '<span class="vazio">—</span>';
+    dicLista.innerHTML = `<p class="nota">${chaves.length} palavras</p>` +
+      `<table><tr><th>Latim</th><th>Editor</th><th>Collins</th><th>Usos</th></tr>` +
+      chaves.slice(0, 400).map(k => {
+        const e = PRONUNCIA[k];
+        return `<tr><td class="la">${esc(k)}</td><td class="pr">${mostra(e.editor)}</td><td class="pr">${mostra(e.collins)}</td><td>${USOS[k] || 0}</td></tr>`;
+      }).join("") + `</table>` + (chaves.length > 400 ? `<p class="nota">Mostrando 400; use a busca para achar outras.</p>` : "");
+  }
+  dicBusca.addEventListener("input", montaDicionario);
+
   /* ---------- página "Como ler" ---------- */
   document.querySelectorAll(".como-ler .cor-pr").forEach(el => {
     if (!el.children.length) el.innerHTML = rForte(el.innerHTML).replace(/-/g, "");
@@ -202,7 +271,15 @@
     botaoAjuda.classList.toggle("ativo", sim);
     window.scrollTo(0, sim ? 0 : rolagem);
   }
-  function confereAjuda() { mostraAjuda(location.hash === "#como-ler"); }
+  function confereAjuda() {
+    const h = location.hash;
+    if (h === "#dicionario") {
+      comoLer.hidden = true; principal.hidden = true; dicPag.hidden = false;
+      window.scrollTo(0, 0); montaDicionario(); return;
+    }
+    dicPag.hidden = true;
+    mostraAjuda(h === "#como-ler");
+  }
 
   // o botão usa o endereço (#como-ler) para que o "voltar" do celular funcione
   botaoAjuda.addEventListener("click", () => {
@@ -210,6 +287,7 @@
     else history.back();
   });
   document.getElementById("fechar-ajuda").addEventListener("click", () => history.back());
+  document.getElementById("fechar-dic").addEventListener("click", () => history.back());
   window.addEventListener("hashchange", confereAjuda);
   confereAjuda();
 
@@ -226,7 +304,7 @@
   aplicaTam();
 
   /* ---------- versão (aparece no rodapé) ---------- */
-  const VERSAO_SITE = "55";
+  const VERSAO_SITE = "56";
   const elVersao = document.getElementById("versao");
   if (elVersao) elVersao.textContent = "versão " + VERSAO_SITE;
 

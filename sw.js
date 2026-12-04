@@ -1,6 +1,6 @@
 // Ao mudar qualquer arquivo do site, aumente a versão abaixo
 // para que o aplicativo instalado baixe a atualização.
-const VERSAO = "vita-orationis-v55";
+const VERSAO = "vita-orationis-v56";
 
 const ARQUIVOS = [
   "./",
@@ -8,6 +8,7 @@ const ARQUIVOS = [
   "./css/estilo.css",
   "./js/oracoes.js",
   "./js/intencoes.js",
+  "./js/pronuncia.js",
   "./js/app.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
