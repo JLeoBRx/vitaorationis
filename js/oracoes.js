@@ -64,64 +64,64 @@ const ORACOES = [
     ]
   },
   {
-    id: "pai-nosso",
-    titulo: "Pai Nosso",
-    tituloLatim: "Pater Noster",
-    versos: [
+    "id": "pai-nosso",
+    "titulo": "Pai Nosso",
+    "tituloLatim": "Pater Noster",
+    "versos": [
       {
-        pt: "Pai nosso, que estais nos céus,",
-        la: "Pater noster, qui es in caelis,",
-        pr: "PÁ-ter NÓS-ter, kui‿ÉS in TCHÉ-lis,"
+        "pt": "Pai nosso, que estais nos céus,",
+        "la": "Pater noster, qui es in caelis,",
+        "pr": "PÁ-têr NÓS-têr, küí‿ÉS in TCHÉ-lis,"
       },
       {
-        pt: "santificado seja o vosso nome;",
-        la: "sanctificetur nomen tuum.",
-        pr: "sank-ti-fi-TCHÉ-tur NÓ-men TÚ-um."
+        "pt": "santificado seja o vosso nome;",
+        "la": "sanctificetur nomen tuum.",
+        "pr": "sãnk-ti-fi-TCHÉ-tur NÔ-mên TÛ-ûm."
       },
       {
-        pt: "venha a nós o vosso reino;",
-        la: "Adveniat regnum tuum.",
-        pr: "ad-VÉ-ni-at RÉ-nhum TÚ-um."
+        "pt": "venha a nós o vosso reino;",
+        "la": "Adveniat regnum tuum.",
+        "pr": "ad-VÊ-ni-at RÊ-nhum TÛ-ûm."
       },
       {
-        pt: "seja feita a vossa vontade,",
-        la: "Fiat voluntas tua,",
-        pr: "FÍ-at vo-LÚN-tas TÚ-a,"
+        "pt": "seja feita a vossa vontade,",
+        "la": "Fiat voluntas tua,",
+        "pr": "FÍ-át vô-LÛN-tas TÚ-a,"
       },
       {
-        pt: "assim na terra como no céu.",
-        la: "sicut in caelo et in terra.",
-        pr: "SÍ-cut‿in TCHÉ-lo‿et‿in TÉR-ra."
+        "pt": "assim na terra como no céu.",
+        "la": "sicut in caelo et in terra.",
+        "pr": "SÍ-kut‿in TCHÉ-lo‿ét‿in TÉR-ra."
       },
       {
-        pt: "O pão nosso de cada dia nos dai hoje;",
-        la: "Panem nostrum quotidianum da nobis hodie;",
-        pr: "PÁ-nem NÓS-trum kuo-ti-di-Á-num da NÓ-bis Ó-di-e;"
+        "pt": "O pão nosso de cada dia nos dai hoje;",
+        "la": "Panem nostrum quotidianum da nobis hodie;",
+        "pr": "PÁ-nêm NÓS-trum kuô-ti-di-Â-num DÁ NÓ-bis Ó-di-ê;"
       },
       {
-        pt: "perdoai-nos as nossas ofensas,",
-        la: "et dimitte nobis debita nostra,",
-        pr: "et di-MÍT-te NÓ-bis DÉ-bi-ta NÓS-tra,"
+        "pt": "perdoai-nos as nossas ofensas,",
+        "la": "et dimitte nobis debita nostra,",
+        "pr": "ét di-MÍT-tê NÓ-bis DÉ-bi-ta NÓS-tra,"
       },
       {
-        pt: "assim como nós perdoamos a quem nos tem ofendido;",
-        la: "sicut et nos dimittimus debitoribus nostris;",
-        pr: "SÍ-cut‿et nos di-MÍT-ti-mus de-bi-TÓ-ri-bus NÓS-tris;"
+        "pt": "assim como nós perdoamos a quem nos tem ofendido;",
+        "la": "sicut et nos dimittimus debitoribus nostris;",
+        "pr": "SÍ-kut‿ét nôs di-MÍT-ti-mus de-bi-TÓ-ri-bus NÓS-tris;"
       },
       {
-        pt: "e não nos deixeis cair em tentação,",
-        la: "et ne nos inducas in tentationem,",
-        pr: "et ne nos‿in-DÚ-cas‿in ten-ta-tsi-Ó-nem,"
+        "pt": "e não nos deixeis cair em tentação,",
+        "la": "et ne nos inducas in tentationem,",
+        "pr": "ét nê nôs in-DÚ-kas‿in ten-ta-tsi-Ó-nêm,"
       },
       {
-        pt: "mas livrai-nos do mal.",
-        la: "sed libera nos a malo.",
-        pr: "sed LÍ-be-ra nos‿a MÁ-lo."
+        "pt": "mas livrai-nos do mal.",
+        "la": "sed libera nos a malo.",
+        "pr": "sêd LÍ-bê-ra nôs‿a MÁ-lo."
       },
       {
-        pt: "Amém.",
-        la: "Amen.",
-        pr: "Á-men."
+        "pt": "Amém.",
+        "la": "Amen.",
+        "pr": "Á-mên."
       }
     ]
   },
