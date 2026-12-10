@@ -304,7 +304,7 @@
   aplicaTam();
 
   /* ---------- versão (aparece no rodapé) ---------- */
-  const VERSAO_SITE = "72";
+  const VERSAO_SITE = "73";
   const elVersao = document.getElementById("versao");
   if (elVersao) elVersao.textContent = "versão " + VERSAO_SITE;
 
@@ -316,6 +316,8 @@
       if (tinhaControle && !recarregou) { recarregou = true; location.reload(); }
     });
     window.addEventListener("load", () => {
+      // pede ao aparelho para não apagar os arquivos guardados (uso sem internet)
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
       navigator.serviceWorker.register("sw.js", { updateViaCache: "none" })
         .then(r => r.update()).catch(() => {});
     });
