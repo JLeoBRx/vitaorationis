@@ -4987,5 +4987,139 @@ const ORACOES = [
         "la": "Amen."
       }
     ]
+  },
+  {
+    "id": "antifonas-o",
+    "titulo": "Antífonas Ó",
+    "tituloLatim": "Antiphonae O",
+    "nota": "Rezam-se de 17 a 23 de dezembro, antes e depois do Magnificat das Vésperas, uma por dia. As iniciais dos títulos, lidas do último para o primeiro (Emmanuel, Rex, Oriens, Clavis, Radix, Adonai, Sapientia), formam ERO CRAS: “Amanhã estarei aqui”. Tradução fiel do latim feita para este site.",
+    "versos": [
+      {
+        "secao": "17 de dezembro",
+        "secaoLatim": "O Sapientia"
+      },
+      {
+        "pt": "Ó Sabedoria, que saístes da boca do Altíssimo,\natingindo de um extremo ao outro\ne dispondo todas as coisas com força e suavidade:",
+        "la": "O Sapientia, quae ex ore Altissimi prodiisti,\nattingens a fine usque ad finem,\nfortiter suaviterque disponens omnia:",
+        "liga": [
+          3,
+          7,
+          15
+        ]
+      },
+      {
+        "pt": "vinde ensinar-nos o caminho da prudência.",
+        "la": "veni ad docendum nos viam prudentiae."
+      },
+      {
+        "secao": "18 de dezembro",
+        "secaoLatim": "O Adonai"
+      },
+      {
+        "pt": "Ó Adonai, Guia da casa de Israel,\nque aparecestes a Moisés na chama de fogo da sarça\ne lhe destes a Lei no Sinai:",
+        "la": "O Adonai, et Dux domus Israel,\nqui Moysi in igne flammae rubi apparuisti,\net ei in Sina legem dedisti:",
+        "liga": [
+          4,
+          8,
+          13
+        ]
+      },
+      {
+        "pt": "vinde resgatar-nos com braço estendido.",
+        "la": "veni ad redimendum nos in brachio extento.",
+        "liga": [
+          3
+        ]
+      },
+      {
+        "secao": "19 de dezembro",
+        "secaoLatim": "O Radix Iesse"
+      },
+      {
+        "pt": "Ó Raiz de Jessé, que vos ergueis como sinal para os povos,\ndiante de quem os reis fecharão a boca\ne a quem as nações suplicarão:",
+        "la": "O Radix Iesse, qui stas in signum populorum,\nsuper quem continebunt reges os suum,\nquem Gentes deprecabuntur:",
+        "liga": [
+          1,
+          4,
+          11
+        ]
+      },
+      {
+        "pt": "vinde libertar-nos, não tardeis mais.",
+        "la": "veni ad liberandum nos, iam noli tardare."
+      },
+      {
+        "secao": "20 de dezembro",
+        "secaoLatim": "O Clavis David"
+      },
+      {
+        "pt": "Ó Chave de Davi e Cetro da casa de Israel,\nque abris e ninguém fecha,\nfechais e ninguém abre:",
+        "la": "O Clavis David, et sceptrum domus Israel;\nqui aperis, et nemo claudit;\nclaudis, et nemo aperit:",
+        "liga": [
+          5
+        ]
+      },
+      {
+        "pt": "vinde e tirai da prisão o cativo,\nsentado nas trevas e na sombra da morte.",
+        "la": "veni, et educ vinctum de domo carceris,\nsedentem in tenebris, et umbra mortis.",
+        "liga": [
+          1,
+          7,
+          10
+        ]
+      },
+      {
+        "secao": "21 de dezembro",
+        "secaoLatim": "O Oriens"
+      },
+      {
+        "pt": "Ó Sol nascente, esplendor da luz eterna\ne sol de justiça:",
+        "la": "O Oriens, splendor lucis aeternae,\net sol iustitiae:",
+        "liga": [
+          3
+        ]
+      },
+      {
+        "pt": "vinde e iluminai os que estão sentados nas trevas e na sombra da morte.",
+        "la": "veni, et illumina sedentes in tenebris, et umbra mortis.",
+        "liga": [
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "secao": "22 de dezembro",
+        "secaoLatim": "O Rex Gentium"
+      },
+      {
+        "pt": "Ó Rei das nações e Desejado delas,\npedra angular, que de dois fazeis um só:",
+        "la": "O Rex Gentium, et desideratus earum,\nlapisque angularis, qui facis utraque unum:",
+        "liga": [
+          4,
+          9
+        ]
+      },
+      {
+        "pt": "vinde e salvai o homem, que formastes do barro.",
+        "la": "veni, et salva hominem, quem de limo formasti."
+      },
+      {
+        "secao": "23 de dezembro",
+        "secaoLatim": "O Emmanuel"
+      },
+      {
+        "pt": "Ó Emanuel, nosso Rei e Legislador,\nesperança das nações e seu Salvador:",
+        "la": "O Emmanuel, Rex et legifer noster,\nexspectatio Gentium, et Salvator earum:",
+        "liga": [
+          2,
+          9
+        ]
+      },
+      {
+        "pt": "vinde salvar-nos, Senhor nosso Deus.",
+        "la": "veni ad salvandum nos, Domine, Deus noster."
+      }
+    ]
   }
 ];
