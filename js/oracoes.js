@@ -5121,5 +5121,431 @@ const ORACOES = [
         "la": "veni ad salvandum nos, Domine, Deus noster."
       }
     ]
+  },
+  {
+    "id": "declaracao-autentica",
+    "titulo": "Declaração Autêntica",
+    "tituloLatim": "Protestatio Authentica",
+    "nota": "São Francisco de Sales, Introdução à Vida Devota (Filoteia), 1ª parte, cap. XX (texto de 1619). O português é tradução do francês original; o latim é tradução do português.",
+    "versos": [
+      {
+        "rubrica": "Em lugar de N., diga a própria idade."
+      },
+      {
+        "pt": "Eu, abaixo assinado, constituído e posto na presença do Deus eterno e de toda a corte celeste,",
+        "la": "Ego infrascriptus, in praesentia Dei aeterni et totius curiae caelestis constitutus et statutus,",
+        "liga": [
+          5
+        ]
+      },
+      {
+        "pt": "tendo considerado a imensa misericórdia de sua divina bondade para comigo, criatura muito indigna e miserável, que ela criou do nada, conservou, sustentou, livrou de tantos perigos e cumulou de tantos benefícios;",
+        "la": "considerata immensa misericordia divinae bonitatis suae erga me, creaturam indignissimam et miseram, quam ex nihilo creavit, conservavit, sustentavit, a tot periculis liberavit, et tot beneficiis cumulavit;"
+      },
+      {
+        "pt": "mas sobretudo tendo considerado aquela incompreensível doçura e clemência com que este Deus tão bom me suportou tão benignamente em minhas iniquidades, tantas vezes e tão amavelmente me inspirou, convidando-me a emendar-me, e tão pacientemente me esperou para a penitência e o arrependimento, até este ano N. de minha idade,",
+        "la": "sed praesertim considerata incomprehensibili illa dulcedine et clementia, qua hic Deus optimus me tam benigne in iniquitatibus meis toleravit, toties et tam amanter mihi inspiravit, ad emendationem me invitans, et tam patienter ad paenitentiam et resipiscentiam exspectavit, usque ad hunc annum N. aetatis meae,",
+        "liga": [
+          5,
+          14,
+          15,
+          25,
+          37
+        ]
+      },
+      {
+        "pt": "não obstante todas as minhas ingratidões, deslealdades e infidelidades, com as quais, adiando minha conversão e desprezando suas graças, tão impudentemente o ofendi;",
+        "la": "non obstantibus omnibus ingratitudinibus, perfidiis et infidelitatibus meis, quibus, conversionem meam differens et gratias eius contemnens, eum tam impudenter offendi;",
+        "liga": [
+          0,
+          5
+        ]
+      },
+      {
+        "pt": "depois de ter considerado ainda que, no dia do meu sagrado batismo, fui tão feliz e santamente votado e dedicado a meu Deus para ser seu filho,",
+        "la": "postquam etiam consideravi quod die sacri baptismatis mei tam feliciter et sancte Deo meo consecratus et dicatus sum, ut filius eius essem,"
+      },
+      {
+        "pt": "e que, contra a profissão então feita em meu nome, tantas e tantas vezes tão miseravelmente e tão detestavelmente profanei e violei meu espírito, aplicando-o e empregando-o contra a divina Majestade;",
+        "la": "et quod, contra professionem tunc in nomine meo factam, toties et toties tam misere et detestabiliter spiritum meum profanavi et violavi, eum contra divinam Maiestatem applicans et adhibens;",
+        "liga": [
+          13,
+          18,
+          26
+        ]
+      },
+      {
+        "pt": "por fim, voltando agora a mim mesmo, prostrado de coração e de espírito diante do trono da justiça divina,",
+        "la": "denique, nunc in me ipsum reversus, corde et spiritu ante thronum divinae iustitiae prostratus,",
+        "liga": [
+          6
+        ]
+      },
+      {
+        "pt": "reconheço, admito e confesso ser legitimamente atingido e convicto do crime de lesa-majestade divina e culpado da morte e paixão de Jesus Cristo,",
+        "la": "me agnosco, fateor et confiteor legitime deprehensum et convictum criminis laesae maiestatis divinae, ac reum mortis et passionis Iesu Christi,"
+      },
+      {
+        "pt": "por causa dos pecados que cometi, pelos quais Ele morreu e sofreu o tormento da cruz; de modo que sou digno, por conseguinte, de ser para sempre perdido e condenado.",
+        "la": "propter peccata quae commisi, pro quibus mortuus est et tormentum crucis sustinuit; ita ut dignus sim qui in aeternum perdar et damner.",
+        "liga": [
+          7,
+          12,
+          16,
+          17
+        ]
+      },
+      {
+        "pt": "Mas voltando-me para o trono da infinita misericórdia deste mesmo Deus eterno, depois de ter detestado de todo o meu coração e com todas as minhas forças as iniquidades de minha vida passada,",
+        "la": "Sed ad thronum infinitae misericordiae eiusdem Dei aeterni me convertens, postquam ex toto corde meo et ex omnibus viribus meis iniquitates vitae praeteritae detestatus sum,",
+        "liga": [
+          0,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pt": "peço e requeiro humildemente graça, perdão e misericórdia, com plena absolvição de meu crime, em virtude da morte e paixão deste mesmo Senhor e Redentor de minha alma,",
+        "la": "gratiam, veniam et misericordiam, cum plena criminis mei absolutione, humiliter peto et exposco, in virtute mortis et passionis eiusdem Domini et Redemptoris animae meae,",
+        "liga": [
+          10,
+          11,
+          19
+        ]
+      },
+      {
+        "pt": "nas quais me apoio como no único fundamento de minha esperança,",
+        "la": "quibus tamquam unico spei meae fundamento innitens,"
+      },
+      {
+        "pt": "reconheço de novo e renovo a sagrada profissão de fidelidade feita de minha parte a meu Deus em meu batismo,",
+        "la": "iterum agnosco et renovo sacram fidelitatis professionem a parte mea Deo meo in baptismo factam,",
+        "liga": [
+          1,
+          11
+        ]
+      },
+      {
+        "pt": "renunciando ao demônio, ao mundo e à carne, detestando suas desventuradas sugestões, vaidades e concupiscências, por todo o tempo de minha vida presente e por toda a eternidade.",
+        "la": "renuntians diabolo, mundo et carni, detestans infelices eorum suggestiones, vanitates et concupiscentias, toto vitae meae praesentis tempore et in omnem aeternitatem.",
+        "liga": [
+          2,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "pt": "E convertendo-me a meu Deus benigno e piedoso, desejo, proponho, delibero e resolvo irrevogavelmente servi-lo e amá-lo agora e eternamente,",
+        "la": "Et ad Deum meum benignum et misericordem me convertens, cupio, propono, delibero et irrevocabiliter statuo ipsi servire et ipsum amare, nunc et in aeternum,",
+        "liga": [
+          0,
+          11,
+          12,
+          16,
+          17,
+          21,
+          22
+        ]
+      },
+      {
+        "pt": "dando-lhe, para esses fins, dedicando e consagrando meu espírito com todas as suas faculdades, minha alma com todas as suas potências, meu coração com todas as suas afeições, meu corpo com todos os seus sentidos;",
+        "la": "ad hos fines ei dans, dedicans et consecrans spiritum meum cum omnibus facultatibus suis, animam meam cum omnibus potentiis suis, cor meum cum omnibus affectibus suis, corpus meum cum omnibus sensibus suis;"
+      },
+      {
+        "pt": "protestando nunca mais abusar de parte alguma do meu ser contra a sua divina vontade e soberana Majestade,",
+        "la": "protestans me numquam amplius abusurum esse ulla parte mei contra divinam eius voluntatem et summam Maiestatem,"
+      },
+      {
+        "pt": "à qual me sacrifico e imolo em espírito, para lhe ser para sempre criatura leal, obediente e fiel, sem jamais querer retratar-me nem arrepender-me disso.",
+        "la": "cui me in spiritu offero et immolo, ut ei in aeternum sim fida, oboediens et fidelis creatura, ita ut numquam id revocare aut me eius paenitere velim.",
+        "liga": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          9,
+          17,
+          21
+        ]
+      },
+      {
+        "pt": "Mas, ai de mim, se por sugestão do inimigo ou por alguma fraqueza humana me acontecer contrariar em qualquer coisa esta minha resolução e consagração,",
+        "la": "Sed heu, si ex suggestione inimici vel ob aliquam humanam infirmitatem mihi contigerit in quavis re huic meo proposito et consecrationi contravenire,",
+        "liga": [
+          2,
+          6,
+          7,
+          18
+        ]
+      },
+      {
+        "pt": "protesto desde agora, e me proponho, mediante a graça do Espírito Santo, levantar-me assim que me aperceber, convertendo-me de novo à misericórdia divina, sem retardamento nem dilação alguma.",
+        "la": "protestor iam nunc et mihi propono, adiuvante gratia Spiritus Sancti, statim ac animadvertero resurgere, ad divinam misericordiam denuo me convertens, sine ulla mora aut dilatione.",
+        "liga": [
+          11,
+          22
+        ]
+      },
+      {
+        "pt": "Esta é a minha vontade, a minha intenção e a minha resolução inviolável e irrevogável, que reconheço e confirmo sem reserva nem exceção,",
+        "la": "Haec est voluntas mea, intentio mea et propositum meum inviolabile et irrevocabile, quod agnosco et confirmo sine ulla reservatione aut exceptione,",
+        "liga": [
+          5,
+          9,
+          10,
+          13,
+          18,
+          19
+        ]
+      },
+      {
+        "pt": "na mesma sagrada presença de meu Deus e à vista da Igreja militante, minha Mãe, que recebe esta minha declaração na pessoa daquele que, como ministro dela, me escuta neste ato.",
+        "la": "in eadem sacra praesentia Dei mei et in conspectu Ecclesiae militantis, Matris meae, quae hanc meam declarationem accipit in persona eius qui, tamquam eiusdem minister, me in hoc actu audit.",
+        "liga": [
+          0,
+          5,
+          6,
+          25,
+          27
+        ]
+      },
+      {
+        "pt": "Dignai-vos, ó meu Deus eterno, todo-poderoso e todo bom, Pai, Filho e Espírito Santo, confirmar em mim esta resolução e aceitar este meu sacrifício cordial e interior em odor de suavidade;",
+        "la": "Dignare, Deus meus aeterne, omnipotens et summe bone, Pater, Fili et Spiritus Sancte, confirmare in me hoc propositum, et hoc sacrificium meum cordiale et interius in odorem suavitatis accipere;",
+        "liga": [
+          9,
+          13,
+          22,
+          23,
+          25
+        ]
+      },
+      {
+        "pt": "e assim como vos aprouve dar-me a inspiração e a vontade de fazê-lo, dai-me também a força e a graça necessária para levá-lo à perfeição.",
+        "la": "et sicut tibi placuit mihi inspirationem et voluntatem id faciendi dare, da mihi etiam fortitudinem et gratiam necessariam ad illud perficiendum.",
+        "liga": [
+          18
+        ]
+      },
+      {
+        "pt": "Ó meu Deus, vós sois meu Deus, Deus de meu coração, Deus de minha alma, Deus de meu espírito; assim vos reconheço e adoro agora e por toda a eternidade.",
+        "la": "O Deus meus, tu es Deus meus, Deus cordis mei, Deus animae meae, Deus spiritus mei; sic te agnosco et adoro nunc et in omnem aeternitatem.",
+        "liga": [
+          3,
+          18,
+          19,
+          22,
+          23
+        ]
+      },
+      {
+        "pt": "Viva Jesus!",
+        "la": "Vivat Iesus!"
+      }
+    ]
+  },
+  {
+    "id": "consagracao-a-jesus-por-maria",
+    "titulo": "Consagração a Jesus Cristo por Maria",
+    "tituloLatim": "Consecratio Iesu Christo per Mariam",
+    "nota": "São Luís Maria Grignion de Montfort, Tratado da Verdadeira Devoção à Santíssima Virgem, nn. 216–225: Consagração de si mesmo a Jesus Cristo, a Sabedoria Encarnada, pelas mãos de Maria. O português é tradução do francês original; o latim é tradução do português.",
+    "versos": [
+      {
+        "rubrica": "Em lugar de N., diga o próprio nome."
+      },
+      {
+        "pt": "Ó Sabedoria eterna e encarnada! Ó amabilíssimo e adorável Jesus, verdadeiro Deus e verdadeiro homem, Filho único do Pai eterno e de Maria, sempre Virgem,",
+        "la": "O Sapientia aeterna et incarnata! O amabilissime et adorande Iesu, Deus verus et homo verus, Fili unice Patris aeterni et Mariae semper Virginis,",
+        "liga": [
+          2,
+          3,
+          6,
+          7,
+          18
+        ]
+      },
+      {
+        "pt": "adoro-Vos profundamente no seio e nos esplendores de Vosso Pai, durante a eternidade, e no seio virginal de Maria, Vossa digníssima Mãe, no tempo de Vossa encarnação.",
+        "la": "te adoro profunde in sinu et splendoribus Patris tui in aeternitate, et in sinu virginali Mariae, dignissimae Matris tuae, in tempore incarnationis tuae.",
+        "liga": [
+          2,
+          4,
+          8,
+          9,
+          11
+        ]
+      },
+      {
+        "pt": "Dou-Vos graças por Vos terdes aniquilado a Vós mesmo, tomando a forma de escravo, para me arrancar da cruel escravidão do demônio.",
+        "la": "Gratias tibi ago quod temetipsum exinanisti, formam servi accipiens, ut me a crudeli daemonis servitute eriperes.",
+        "liga": [
+          1,
+          10
+        ]
+      },
+      {
+        "pt": "Louvo-Vos e glorifico-Vos por Vos terdes dignado submeter-Vos a Maria, Vossa santa Mãe, em todas as coisas, a fim de me tornar, por meio dela, Vosso fiel escravo.",
+        "la": "Laudo te et glorifico quod Mariae, sanctae Matri tuae, in omnibus subici voluisti, ut me per eam fidelem servum tuum efficeres.",
+        "liga": [
+          1,
+          9,
+          15
+        ]
+      },
+      {
+        "pt": "Mas, ai de mim! ingrato e infiel que sou, não Vos guardei as promessas que tão solenemente Vos fiz em meu Batismo.",
+        "la": "Sed heu! ingratus et infidelis qui sum, promissa quae in Baptismo meo tam solemniter tibi feci non servavi.",
+        "liga": [
+          3,
+          8
+        ]
+      },
+      {
+        "pt": "Não cumpri minhas obrigações; não mereço ser chamado Vosso filho nem Vosso escravo,",
+        "la": "Obligationes meas non implevi; non sum dignus qui filius tuus aut servus tuus vocer,",
+        "liga": [
+          2
+        ]
+      },
+      {
+        "pt": "e como não há em mim nada que não mereça Vossa repulsa e Vossa ira, não ouso mais, por mim mesmo, aproximar-me de Vossa santíssima e augusta Majestade.",
+        "la": "et cum nihil sit in me quod repulsam tuam et iram tuam non mereatur, non iam audeo per meipsum ad sanctissimam et augustam Maiestatem tuam accedere.",
+        "liga": [
+          3,
+          9,
+          14,
+          21
+        ]
+      },
+      {
+        "pt": "Por isso recorro à intercessão de Vossa santíssima Mãe, que me destes por medianeira junto a Vós;",
+        "la": "Quapropter ad intercessionem sanctissimae Matris tuae confugio, quam mihi mediatricem apud te dedisti;",
+        "liga": [
+          1
+        ]
+      },
+      {
+        "pt": "e é por este meio que espero obter de Vós a contrição e o perdão de meus pecados, a aquisição e a conservação da Sabedoria.",
+        "la": "et per hoc medium spero me a te obtenturum contritionem et veniam peccatorum meorum, acquisitionem et conservationem Sapientiae.",
+        "liga": [
+          5
+        ]
+      },
+      {
+        "pt": "Eu Vos saúdo, pois, ó Maria Imaculada, tabernáculo vivo da Divindade, onde a Sabedoria eterna, escondida, quer ser adorada pelos Anjos e pelos homens.",
+        "la": "Ave igitur, o Maria immaculata, tabernaculum vivum Divinitatis, ubi Sapientia aeterna abscondita ab Angelis et hominibus adorari vult.",
+        "liga": [
+          11,
+          12
+        ]
+      },
+      {
+        "pt": "Eu Vos saúdo, ó Rainha do Céu e da terra, a cujo império está submetido tudo o que está abaixo de Deus.",
+        "la": "Ave, o Regina caeli et terrae, cuius imperio subiectum est omne quod infra Deum est.",
+        "liga": [
+          3,
+          9
+        ]
+      },
+      {
+        "pt": "Eu Vos saúdo, ó refúgio seguro dos pecadores, cuja misericórdia não faltou a ninguém; atendei os desejos que tenho da divina Sabedoria, e recebei para isso os votos e as ofertas que minha baixeza Vos apresenta.",
+        "la": "Ave, o refugium certum peccatorum, cuius misericordia nemini defuit; exaudi desideria quae de divina Sapientia habeo, et accipe ad hoc vota et oblationes quas humilitas mea tibi offert.",
+        "liga": [
+          16,
+          17,
+          20,
+          21
+        ]
+      },
+      {
+        "pt": "Eu, N., pecador infiel, renovo e ratifico hoje em Vossas mãos os votos de meu Batismo.",
+        "la": "Ego N., peccator infidelis, hodie in manibus tuis vota Baptismi mei renovo et ratifico.",
+        "liga": [
+          4,
+          11
+        ]
+      },
+      {
+        "pt": "Renuncio para sempre a Satanás, às suas pompas e às suas obras, e entrego-me inteiramente a Jesus Cristo, a Sabedoria encarnada, para levar minha cruz em seu seguimento todos os dias de minha vida.",
+        "la": "Renuntio in aeternum Satanae, pompis eius et operibus eius, et me totum trado Iesu Christo, Sapientiae incarnatae, ut crucem meam post ipsum portem omnibus diebus vitae meae.",
+        "liga": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "pt": "E para que lhe seja mais fiel do que fui até agora, escolho-Vos hoje, ó Maria, em presença de toda a corte celeste, por minha Mãe e Senhora.",
+        "la": "Et ut ei fidelior sim quam hucusque fui, te hodie, o Maria, in praesentia totius curiae caelestis, in Matrem et Dominam meam eligo.",
+        "liga": [
+          0,
+          1
+        ]
+      },
+      {
+        "pt": "Entrego-Vos e consagro-Vos, na qualidade de escravo, meu corpo e minha alma, meus bens interiores e exteriores, e o próprio valor de minhas boas obras passadas, presentes e futuras, deixando-Vos pleno e inteiro direito de dispor de mim e de tudo o que me pertence, sem exceção, segundo o Vosso beneplácito, para a maior glória de Deus, no tempo e na eternidade.",
+        "la": "Tibi trado et consecro, tamquam servus, corpus meum et animam meam, bona mea interiora et exteriora, et ipsum valorem bonorum operum meorum praeteritorum, praesentium et futurorum, plenum et integrum ius tibi relinquens de me et de omnibus quae ad me pertinent disponendi, sine ulla exceptione, secundum beneplacitum tuum, ad maiorem Dei gloriam, in tempore et in aeternitate.",
+        "liga": [
+          1,
+          8,
+          13,
+          14,
+          16,
+          27,
+          33,
+          37,
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "pt": "Recebei, ó Virgem benigna, esta pequena oferta de minha escravidão, em honra e em união da submissão que a Sabedoria eterna quis ter à Vossa maternidade; em homenagem ao poder que ambos tendes sobre este pequeno verme e miserável pecador; em ação de graças pelos privilégios com que a santa Trindade Vos favoreceu.",
+        "la": "Accipe, o Virgo benigna, hanc parvam oblationem servitutis meae, in honorem et unionem subiectionis quam aeterna Sapientia maternitati tuae habere dignata est; in recognitionem potestatis quam ambo habetis in hunc parvum vermiculum et miserum peccatorem; in gratiarum actionem pro privilegiis quibus te sancta Trinitas ornavit.",
+        "liga": [
+          11,
+          20
+        ]
+      },
+      {
+        "pt": "Protesto que quero doravante, como Vosso verdadeiro escravo, buscar Vossa honra e obedecer-Vos em todas as coisas.",
+        "la": "Protestor me velle deinceps, tamquam verum servum tuum, honorem tuum quaerere et tibi in omnibus oboedire.",
+        "liga": [
+          10,
+          12,
+          13
+        ]
+      },
+      {
+        "pt": "Ó Mãe admirável, apresentai-me a Vosso querido Filho, na qualidade de escravo eterno, para que, tendo-me resgatado por Vós, Ele me receba por Vós.",
+        "la": "O Mater admirabilis, praesenta me dilecto Filio tuo, tamquam servum aeternum, ut, postquam me per te redemit, per te me recipiat."
+      },
+      {
+        "pt": "Ó Mãe de misericórdia, concedei-me a graça de obter a verdadeira Sabedoria de Deus, e para isso colocai-me no número daqueles que amais, que ensinais, que conduzis, que alimentais e protegeis como Vossos filhos e Vossos escravos.",
+        "la": "O Mater misericordiae, concede mihi gratiam obtinendi veram Dei Sapientiam, et ad hoc pone me in numero eorum quos amas, quos doces, quos ducis, quos nutris et proteges tamquam filios et servos tuos.",
+        "liga": [
+          10,
+          14
+        ]
+      },
+      {
+        "pt": "Ó Virgem fiel, tornai-me em todas as coisas um discípulo, imitador e escravo tão perfeito da Sabedoria encarnada, Jesus Cristo, Vosso Filho, que eu chegue, por Vossa intercessão e a Vosso exemplo, à plenitude de sua idade sobre a terra e de sua glória nos Céus.",
+        "la": "O Virgo fidelis, redde me in omnibus tam perfectum discipulum, imitatorem et servum Sapientiae incarnatae, Iesu Christi, Filii tui, ut, intercessione tua et exemplo tuo, perveniam ad plenitudinem aetatis eius in terra et gloriae eius in caelis.",
+        "liga": [
+          4,
+          5,
+          21,
+          22,
+          31
+        ]
+      },
+      {
+        "pt": "Amém.",
+        "la": "Amen."
+      }
+    ]
   }
 ];
